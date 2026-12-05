@@ -159,6 +159,22 @@ coherence bound, they show that the same rank-$64$ Werner state in
 Eq.~\eqref{eq:p10-faisal-state} also has zero distillable secret key
 (Theorem 1.1)
 \sourcecite{ref:p10-blakaj-et-al}{BHP+26}.
+
+  \item Faisal's version 2 extends the construction to every local dimension
+$d\geq3$ \sourcecite{ref:p10-faisal-v2}{Fai26b}, Theorem 1.
+In particular, Theorem 2(c) and Section VII.1 give the two-qutrit state
+\begin{equation}
+  \rho_3=\frac{1579I-543F}{12582}
+  \quad\text{on }\mathbb C^3\otimes\mathbb C^3,
+  \label{eq:p10-faisal-qutrit-state}
+\end{equation}
+with the swap operator $F$ from Eq.~\eqref{eq:p10-werner-candidates}.
+The state in Eq.~\eqref{eq:p10-faisal-qutrit-state} has rank $9$ and
+partial transpose with the negative eigenvalue $-25/6291$.
+For every copy number, every normalized two-qubit output obtained by a
+separable operation with nonzero success probability is separable.
+Its fidelity with any Bell state is therefore at most $1/2$, so this fixed
+state is undistillable under two-way LOCC for all copy numbers.
 \end{itemize}
 
 \subsection*{References}
@@ -248,39 +264,39 @@ Eq.~\eqref{eq:p10-faisal-state} also has zero distillable secret key
   “NPT states with zero distillable secret key,”
   arXiv:2611.37775v1 (2026), preprint, version 1, submitted 27 November 2026.
   \href{https://arxiv.org/abs/2611.37775v1}{arXiv:2611.37775v1}.
+
+  \item[\textup{[Fai26b]}]\label{ref:p10-faisal-v2}
+  I. Faisal,
+  “Bound Entanglement with Negative Partial Transpose Exists in Every Local
+  Dimension at Least Three,” Preprint (2026). arXiv:2611.34921v2.
+  \href{https://doi.org/10.48550/arXiv.2611.34921}{doi:10.48550/arXiv.2611.34921};
+  \href{https://arxiv.org/abs/2611.34921v2}{arXiv:2611.34921v2}.
 \end{enumerate}
 
 \subsection*{Comment}
 
 The Solved designation records the affirmative resolution of the
-unrestricted existence question in Eq.~\eqref{eq:p10-npt-undistillability}
-by Theorem 1 of Faisal's arXiv preprint
-\sourcecite{ref:p10-faisal}{Fai26}, version 1.
-The rank-five refinement in Eq.~\eqref{eq:p10-rank-five-frontier}
-remains open.
+unrestricted existence question in Eq.~\eqref{eq:p10-npt-undistillability}.
+Faisal's version 2 strengthens this result to every local dimension
+$d\geq3$ \sourcecite{ref:p10-faisal-v2}{Fai26b}, Theorems 1 and 2(c).
 
-The symmetric and antisymmetric subspaces of
-$\mathbb C^8\otimes\mathbb C^8$ have dimensions $36$ and $28$.
-The state in Eq.~\eqref{eq:p10-faisal-state} has eigenvalues
-$20/1448$ and $26/1448$ on these subspaces, respectively, and is therefore
-of full rank $64$. Its partial transpose has eigenvalue $-1/1448$
-on $\sum_{i=1}^8\lvert ii\rangle$.
-
-The nested low-rank frontier asks whether the counterexample in
+The rank-nine state in Eq.~\eqref{eq:p10-faisal-qutrit-state}, together
+with the low-rank obstruction in Eq.~\eqref{eq:p10-rank-four-result},
+gives $5\leq r_{\min}\leq9$ for the least possible joint density-matrix
+rank. The exact minimum remains open and is the subject of the separate
+\href{https://qiqc-op.com/problem/op_8418fbac4739a7b6/}{minimum-rank problem}.
+The rank-five frontier asks whether an NPT state satisfying
 Eq.~\eqref{eq:p10-npt-undistillability} can additionally satisfy
 \begin{equation}
   \operatorname{rank}(\rho_{AB})=5.
   \label{eq:p10-rank-five-frontier}
 \end{equation}
-
-Rank five remains the lowest rank not excluded by
-Eq.~\eqref{eq:p10-rank-four-result}. The rank-$64$ construction neither
-supplies nor excludes a rank-five example. For the rank-five family of
-\sourcecite{ref:p10-chen-djokovic}{CD16}, the quantifier gap in
-Eq.~\eqref{eq:p10-quantifier-gap} remains: one fixed parameter must work
-for every copy number. The all-copy distillability boundary across the
-entire Werner interval in Eq.~\eqref{eq:p10-werner-candidates} is also
-not determined by this single example.
+Equation~\eqref{eq:p10-rank-five-frontier} remains unresolved.
+For the rank-five family of \sourcecite{ref:p10-chen-djokovic}{CD16},
+the quantifier gap in Eq.~\eqref{eq:p10-quantifier-gap} persists.
+One fixed parameter must work for every copy number.
+The all-copy distillability boundary across the entire Werner interval
+in Eq.~\eqref{eq:p10-werner-candidates} also remains undetermined.
 
 \subsection*{Field}
 

@@ -1,31 +1,36 @@
 % Problem record op_953280faa99bec1d. This TeX file is derived from
 % database/problems_json/op_953280faa99bec1d.json by scripts/sync-tex.mjs; edit the JSON record
 % and rerun the script rather than editing this file.
-\section{Qutrit magic-distillation thresholds beyond the ternary Golay code}
+\section{Optimal threshold for qutrit Strange-state distillation}
 \label{sec:op_953280faa99bec1d}
 
 \paragraph{Problem.}
-Does any finite qutrit stabilizer-code protocol distill depolarized Strange states above the ternary Golay code's threshold?
+Determine the supremal depolarizing-noise threshold $\varepsilon_{\mathrm{opt}}$ for distilling qutrit Strange states with finite stabilizer-code protocols.
 
 Let
-
 \begin{equation}
-|S\rangle=\frac{|1\rangle-|2\rangle}{\sqrt2},
-\qquad
-\rho_S(\varepsilon)=(1-\varepsilon)|S\rangle\langle S|+\varepsilon\frac{I_3}{3},\qquad 0\leq\varepsilon\leq1.
-\label{eq:9532-1}
+  \ket{S}=\frac{\ket{1}-\ket{2}}{\sqrt2},
+  \qquad
+  \rho_S(\varepsilon)=(1-\varepsilon)\ket{S}\bra{S}
+       +\varepsilon\frac{I_3}{3},
+  \qquad 0\leq\varepsilon\leq1.
+  \label{eq:9532-1}
 \end{equation}
-
-For a finite $n$-to-$1$ qutrit stabilizer-code protocol $\mathcal P$, let $F_{\mathcal P}(\varepsilon)$ be the output mixing parameter after accepted syndrome projection, Clifford decoding and correction, and twirling back to the family in Eq.~\eqref{eq:9532-1}. Define
-
+Let $\mathcal C_{\mathrm{fin}}$ be the class of finite $n$-to-$1$ qutrit stabilizer-code protocols, with no fixed upper bound on $n$. A protocol $\mathcal P$ acts on $\rho_S(\varepsilon)^{\otimes n}$ by accepted syndrome projection, Clifford correction and decoding, and Clifford twirling back to the family in Eq.~\eqref{eq:9532-1}. Write $F_{\mathcal P}(\varepsilon)$ for its output mixing parameter. Define its threshold by
 \begin{equation}
-\varepsilon_*(\mathcal P)=\sup\left\{a\in[0,1]:
-\lim_{r\to\infty}F_{\mathcal P}^{\circ r}(\varepsilon)=0
-\text{ for every }0<\varepsilon<a\right\},
-\label{eq:9532-2}
+  \varepsilon_*(\mathcal P):=\sup\left\{a\in[0,1]:
+  \lim_{r\to\infty}F_{\mathcal P}^{\circ r}(\varepsilon)=0
+  \text{ for every }0<\varepsilon<a\right\},
+  \label{eq:9532-2}
 \end{equation}
-
-requiring nonzero acceptance probability at every finite iteration. If $\varepsilon_G\approx0.38715$ is the threshold of the $[[11,1,5]]_3$ ternary Golay protocol, does some finite protocol satisfy $\varepsilon_*(\mathcal P)>\varepsilon_G$ as defined in Eq.~\eqref{eq:9532-2}?
+requiring nonzero acceptance probability at every finite iteration. Each threshold in Eq.~\eqref{eq:9532-2} is obtained by repeating one fixed protocol. The quantity to determine is
+\begin{equation}
+  \varepsilon_{\mathrm{opt}}:=
+  \sup_{\mathcal P\in\mathcal C_{\mathrm{fin}}}
+      \varepsilon_*(\mathcal P).
+  \label{eq:9532-optimal}
+\end{equation}
+The supremum in Eq.~\eqref{eq:9532-optimal} need not be attained by a single finite code. Lower bounds may come from one code or from a sequence of finite codes whose thresholds approach the optimal value.
 
 \subsection*{Status}
 
@@ -33,31 +38,23 @@ Unsolved
 
 \subsection*{Source}
 
-The question is explicitly posed or retained as open in the cited primary literature \sourcecite{ref:9532-prakash20}{Prakash20}.  The statement is rewritten here to make its hypotheses and success criterion self-contained.
+Prakash asks for Strange-state distillation codes with thresholds above the ternary Golay benchmark and for a sequence approaching the Wigner-positivity boundary \sourcecite{ref:9532-prakash20}{Prakash20}, Section~7. Prakash and Singhal retain the best-attainable-threshold question \sourcecite{ref:9532-prakash26}{Prakash26}, Introduction and Section~V. Equation~\eqref{eq:9532-optimal} formulates these questions as an optimization over finite stabilizer-code protocols.
 
 \subsection*{Progress}
 
 \begin{itemize}
-  \item This question directly concerns whether the quantum ternary Golay code is a fundamental threshold benchmark or only the best construction currently known. It is an explicit literature question, not an assertion that Golay optimality has been conjectured or proved.
+  \item The $[[11,1,5]]_3$ ternary Golay protocol $\mathcal P_G$ distills Strange states with cubic suppression of small depolarizing noise. Its threshold is $\varepsilon_G:=\varepsilon_*(\mathcal P_G)\approx0.38715$, giving an achievable lower bound on $\varepsilon_{\mathrm{opt}}$ \sourcecite{ref:9532-prakash20}{Prakash20}, Section~5.
 
-  \item Original formulation and benchmark. Prakash's 2020 paper introduces ternary Golay distillation of the Strange state with cubic suppression of small depolarizing noise and threshold approximately $0.38715$. Section 7 explicitly asks: “Do other codes exist with better thresholds?” The paper uses more than one noise convention; the definition above fixes the convention in which the benchmark is $0.38715$ \sourcecite{ref:9532-prakash20}{Prakash20}, Sections 3, 5, and 7. The comparison in the question is with the exact threshold $\epsilon_G$, not with its rounded decimal representation.
+  \item Stabilizer operations preserve nonnegative discrete Wigner functions. The states in Eq.~\eqref{eq:9532-1} have nonnegative Wigner functions for $\varepsilon\geq3/4$, so they cannot be distilled to $\ket{S}$. Together with the Golay construction, this gives
+\begin{equation}
+  \varepsilon_G\leq\varepsilon_{\mathrm{opt}}\leq\frac34.
+  \label{eq:9532-bounds}
+\end{equation}
+The upper bound in Eq.~\eqref{eq:9532-bounds} is the Wigner-positivity limit \sourcecite{ref:9532-prakash20}{Prakash20}, Sections~5 and~7, \sourcecite{ref:9532-prakash26}{Prakash26}, Introduction.
 
-  \item Substantial search progress, but no improvement of the threshold. Prakash and Singhal found $646$ inequivalent indecomposable $23$-qutrit CSS Strange-state distillers with cubic suppression, none exceeding Golay. Their exhaustive searches impose full transversal Clifford symmetry for $n\le23$, or transversal $H^2$ for $n\le9$, where $H$ is the qutrit Fourier transform. This does not exclude unrestricted stabilizer codes. Their discussion explicitly retains the better-threshold question \sourcecite{ref:9532-prakash26}{Prakash26}, Sections IV–V.
+  \item Prakash and Singhal searched codes with full transversal Clifford symmetry for $n\leq23$ and codes with transversal $H^2$ for $n\leq9$, where $H$ is the qutrit Fourier transform. They found $646$ inequivalent indecomposable $23$-qutrit CSS Strange-state distillers with cubic suppression, with no threshold exceeding Golay's. These searches cover restricted code classes \sourcecite{ref:9532-prakash26}{Prakash26}, Sections~IV--V. Their Appendix~B also confirms that the earlier $13$- and $29$-qutrit proposals do not distill Strange states, consistent with the published erratum \sourcecite{ref:9532-sharma24}{Sharma24}.
 
-  \item A subsequent family-specific investigation. Zurel, Jana, and de Silva studied quantum quadratic-residue codes in March 2026 and evaluated Strange-state distillation for the qutrit members through blocklength $41$. Their Table 3 reports \sourcecite{ref:9532-zurel26}{Zurel26}:
-
-  \item Number of physical qutrits: 11, the ternary Golay case; Strange-state depolarizing threshold: $0.38715$.
-Number of physical qutrits: 17; Strange-state depolarizing threshold: $0.34394$.
-Number of physical qutrits: 23; Strange-state depolarizing threshold: $0.16636$.
-Number of physical qutrits: 41; Strange-state depolarizing threshold: $0.31877$.
-
-  \item Thus this later search also fails to beat Golay. The table above uses quantum blocklengths only: the classical $\mathbb F_9$ code parameters appearing in the source must not be mistaken for quantum code distances. This negative result concerns the examined quadratic-residue family, not arbitrary stabilizer codes \sourcecite{ref:9532-zurel26}{Zurel26}, Section 4.3.2 and Table 3.
-
-  \item Apparent counterexamples. Sharma and Garani's 2024 $13$- and $29$-qutrit proposals were followed by an October 15, 2024 erratum \sourcecite{ref:9532-sharma24}{Sharma24}. Independent calculations show that neither construction distills the Strange state \sourcecite{ref:9532-prakash26}{Prakash26}, Appendix B. These are not counterexamples. The literature check examined the publisher's erratum record and the independent calculations; the full erratum text was not accessible.
-
-  \item Important distinctions. The existence of non-Golay Strange-state distillers is therefore settled \sourcecite{ref:9532-prakash26}{Prakash26}. Simply concatenating a known successful protocol does not improve its threshold. If $F^{\circ r}(\epsilon)$ denotes its iterates, grouping iterations into blocks replaces $F$ by $F^{\circ m}$ without creating convergence outside the original basin, assuming continuity at the target fixed point. Therefore, concatenation alone does not answer the present question, even though it changes the effective small-error exponent.
-
-  \item Research significance. A higher threshold would enlarge the interval of noisy Strange states handled by an explicit code-based distillation construction. A negative resolution would require a genuine bound across the entire protocol class, not the failure of a finite search. Either result would clarify what makes the ternary Golay construction exceptional. Threshold optimality is also distinct from optimizing acceptance probability, yield, or physical implementation overhead.
+  \item Zurel, Jana, and de Silva evaluated qutrit quantum quadratic-residue codes through blocklength $47$. Their non-Golay distillers at lengths $17$, $23$, $41$, and $47$ have depolarizing thresholds approximately $0.34394$, $0.16636$, $0.31877$, and $0.04864$, respectively. All are below the Golay threshold \sourcecite{ref:9532-zurel26}{Zurel26}, Section~4.3.2 and Table~3.
 \end{itemize}
 
 \subsection*{References}
@@ -65,21 +62,21 @@ Number of physical qutrits: 41; Strange-state depolarizing threshold: $0.31877$.
 \begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
   \footnotesize
   \item[\textup{[Prakash20]}]\label{ref:9532-prakash20}
-  Shiroman Prakash, “Magic state distillation with the ternary Golay code,” \emph{Proceedings of the Royal Society A} 476, 20200187 (2020). \href{https://doi.org/10.1098/rspa.2020.0187}{DOI:10.1098/rspa.2020.0187}; \href{https://arxiv.org/abs/2003.02717}{arXiv:2003.02717}. See Sections 3 and 5 for conventions and performance, and Section 7 for the explicit open question.
+  S. Prakash, “Magic state distillation with the ternary Golay code,” \emph{Proceedings of the Royal Society A} \textbf{476}, 20200187 (2020). \href{https://doi.org/10.1098/rspa.2020.0187}{doi:10.1098/rspa.2020.0187}; \href{https://arxiv.org/abs/2003.02717v2}{arXiv:2003.02717v2}.
 
   \item[\textup{[Prakash26]}]\label{ref:9532-prakash26}
-  Shiroman Prakash and Rishabh Singhal, “Search for high-threshold qutrit magic-state distillation routines,” \emph{Physical Review A} 113, 042404 (April 1, 2026). \href{https://doi.org/10.1103/61q5-f754}{DOI:10.1103/61q5-f754}; \href{https://arxiv.org/abs/2408.00436}{arXiv:2408.00436}, whose preprint title includes an initial “A.” Original preprint August 1, 2024; version 2 dated February 3, 2026. See Sections IV–V and Appendix B.
+  S. Prakash and R. Singhal, “Search for high-threshold qutrit magic-state distillation routines,” \emph{Physical Review A} \textbf{113}, 042404 (2026). \href{https://doi.org/10.1103/61q5-f754}{doi:10.1103/61q5-f754}; \href{https://arxiv.org/abs/2408.00436v2}{arXiv:2408.00436v2}.
 
   \item[\textup{[Zurel26]}]\label{ref:9532-zurel26}
-  Michael Zurel, Santanil Jana, and Nadish de Silva, “High-threshold magic state distillation with quantum quadratic residue codes,” arXiv:2603.18560, March 19, 2026. \href{https://arxiv.org/abs/2603.18560}{arXiv record}. See Section 4.3.2 and Table 3 for the qutrit Strange-state thresholds.
+  M. Zurel, S. Jana, and N. de Silva, “High-threshold magic state distillation with quantum quadratic residue codes,” \emph{Quantum Science and Technology} \textbf{11}, 045052 (2026). \href{https://doi.org/10.1088/2058-9565/aea362}{doi:10.1088/2058-9565/aea362}; \href{https://arxiv.org/abs/2603.18560v2}{arXiv:2603.18560v2}.
 
   \item[\textup{[Sharma24]}]\label{ref:9532-sharma24}
-  Abhi Kumar Sharma and Shayan Srinivasa Garani, “Erratum: Near-threshold qudit stabilizer codes with efficient encoding circuits for magic-state distillation [Phys. Rev. A 109, 062426 (2024)],” \emph{Physical Review A} 110, 049902 (October 15, 2024). \href{https://doi.org/10.1103/PhysRevA.110.049902}{DOI:10.1103/PhysRevA.110.049902}. Read together with the independent calculations in reference \sourcecite{ref:9532-prakash26}{Prakash26}, Appendix B.
+  A. K. Sharma and S. S. Garani, “Erratum: Near-threshold qudit stabilizer codes with efficient encoding circuits for magic-state distillation [Phys. Rev. A 109, 062426 (2024)],” \emph{Physical Review A} \textbf{110}, 049902 (2024). \href{https://doi.org/10.1103/PhysRevA.110.049902}{doi:10.1103/PhysRevA.110.049902}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The surviving question is whether any finite qutrit stabilizer-code protocol can strictly exceed the ternary Golay Strange-state threshold, not whether other distillation codes exist. The 2026 searches provide substantial restricted-family evidence but neither a better construction nor a universal Golay-optimality theorem. This remains unresolved in the publicly accessible literature located through September 15, 2026; an unrestricted optimality claim would go beyond that evidence.
+The open task is to close the gap in Eq.~\eqref{eq:9532-bounds}. Restricted code searches do not give a universal upper bound below $3/4$. A sequence of finite codes could approach the supremum without any one code attaining it. The objective is the noise threshold; acceptance probability and yield are not being optimized.
 
 \subsection*{Field}
 
