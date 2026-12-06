@@ -1,28 +1,28 @@
 % Problem record op_75b91a20dd384110. This TeX file is derived from
 % database/problems_json/op_75b91a20dd384110.json by scripts/sync-tex.mjs; edit the JSON record
 % and rerun the script rather than editing this file.
-\section{Find exact PPT distillable entanglement}
+\section{Regularized zero-error PPT distillable entanglement}
 \label{sec:op_75b91a20dd384110}
 
 \paragraph{Problem.}
-What computable expression, if any, equals the regularized exact PPT
-distillable entanglement of a bipartite state?  Let $\rho_{AB}$ be a state
-on $\mathbb C^{d_A}\otimes\mathbb C^{d_B}$ with support projector
-$P:=\Pi_{\operatorname{supp}(\rho)}$, and let $\Gamma$ denote partial
-transposition on $B$.  Exact (zero-error) distillation under
-PPT-preserving operations converts $\rho^{\otimes n}$ into a maximally
-entangled state of Schmidt rank $M_n$ with unit fidelity.  The largest
-one-shot rate is governed by the semidefinite program
+What efficiently computable expression, if any, equals the regularized
+zero-error PPT distillable entanglement of a bipartite state?  Let
+$\rho_{AB}$ be a state on $\mathbb C^{d_A}\otimes\mathbb C^{d_B}$ with
+support projector $P:=\Pi_{\operatorname{supp}(\rho)}$, and let $\Gamma$
+denote partial transposition on $B$.  Exact (zero-error) distillation under
+completely PPT-preserving operations converts $\rho^{\otimes n}$ into a
+maximally entangled state of Schmidt rank $M_n$ with unit fidelity.  The
+largest one-shot rate is governed by the semidefinite program
 \begin{equation}
-  W_0(P):=\min\bigl\{\|E^{\Gamma}\|_\infty:\ P\leq E\leq\mathbb 1\bigr\},
+  W_0(P):=\min\bigl\{\lVert E^{\Gamma}\rVert_\infty:\ P\preceq E\preceq\mathbb 1\bigr\},
   \qquad
   E^{(1)}_{0,\mathrm{PPT}}(\rho):=\log_2\left\lfloor W_0(P)^{-1}\right\rfloor,
   \label{eq:75b9-one-shot}
 \end{equation}
 which depends on $\rho$ only through its support.  The floor enforces an
-integer output Schmidt rank.  The relaxed value $-\log_2W_0(P)$ exceeds the
-operational one-shot rate by less than one bit, so both give the same
-regularized exact PPT distillable entanglement:
+integer output Schmidt rank.  The relaxed value $-\log_2W_0(P)$ is at least
+the operational one-shot rate and exceeds it by less than one bit, so both
+give the same regularized zero-error PPT distillable entanglement:
 \begin{equation}
   E^{\infty}_{0,\mathrm{PPT}}(\rho)
   :=\lim_{n\to\infty}\frac1n E^{(1)}_{0,\mathrm{PPT}}(\rho^{\otimes n})
@@ -30,9 +30,14 @@ regularized exact PPT distillable entanglement:
   \label{eq:75b9-regularized}
 \end{equation}
 Find an exact, efficiently computable characterization of
-Eq.~\eqref{eq:75b9-regularized} for every bipartite state.
-A single-letter expression, an exact formula, or a semidefinite program
-in $P$ alone is an acceptable answer.
+Eq.~\eqref{eq:75b9-regularized} for every bipartite state, or prove that no
+such characterization exists.  A single-letter formula or a semidefinite
+program in $P$ alone is an acceptable positive answer, provided its value
+equals $E^{\infty}_{0,\mathrm{PPT}}(\rho)$ for every bipartite state and,
+for every complex rational projector $P$ given by an explicit binary matrix
+encoding of total bit-length $L$ and every positive integer $k$, it can be
+evaluated to additive error at most $2^{-k}$ in time polynomial in
+$d_A d_B$, $L$, and $k$.
 
 \subsection*{Status}
 
@@ -56,16 +61,16 @@ the determination of the exact PPT distillable entanglement open
   are stated explicitly in Lemma~21, Eq.~(96), of
   \sourcecite{ref:75b9-regula-et-al}{RFWG19}.
 
-  \item Dropping the constraint $E\leq\mathbb 1$ in
+  \item Dropping the constraint $E\preceq\mathbb 1$ in
   Eq.~\eqref{eq:75b9-one-shot} yields the min-Rains relative entropy
   \begin{equation}
     R_{\min}(\rho):=-\log_2M(P),
     \qquad
-    M(P):=\min\bigl\{\|R^{\Gamma}\|_\infty:\ R\geq P\bigr\},
+    M(P):=\min\bigl\{\lVert R^{\Gamma}\rVert_\infty:\ R\succeq P\bigr\},
     \label{eq:75b9-min-rains}
   \end{equation}
-  which is multiplicative, $M(P\otimes Q)=M(P)M(Q)$, and therefore an
-  additive single-letter upper bound
+  where $M(P)$ is multiplicative, $M(P\otimes Q)=M(P)M(Q)$, so $R_{\min}$ is
+  an additive single-letter upper bound
   $E^{\infty}_{0,\mathrm{PPT}}(\rho)\leq R_{\min}(\rho)$.  It is attained
   for all pure states and for some classes of mixed states, which made
   Eq.~\eqref{eq:75b9-min-rains} the candidate closed form
@@ -74,8 +79,8 @@ the determination of the exact PPT distillable entanglement open
   \item Every feasible effect in Eq.~\eqref{eq:75b9-one-shot} must act as
   the identity on the support of $\rho$, a constraint absent from
   Eq.~\eqref{eq:75b9-min-rains}.  Exploiting it, Zhu and Wang construct a
-  rank-three qutrit--qutrit support $P$ for which every state supported on
-  $P$ satisfies
+  rank-three qutrit--qutrit support $P$ for which every state with support
+  projector $P$ satisfies
   \begin{equation}
     E^{\infty}_{0,\mathrm{PPT}}(\rho)
     <\log_2\frac{391}{250}
@@ -85,7 +90,7 @@ the determination of the exact PPT distillable entanglement open
   \end{equation}
   so the min-Rains relative entropy is not the exact rate.  The improved
   bound in Eq.~\eqref{eq:75b9-separation} comes from a non-Hermitian,
-  range-supported witness and is not known to be additive or tight
+  range-supported witness
   \sourcecite{ref:75b9-zhu-wang}{ZW26}.
 \end{itemize}
 
@@ -121,14 +126,20 @@ the determination of the exact PPT distillable entanglement open
 
 \subsection*{Comment}
 
-The former min-Rains candidate is disproved. The remaining task is to
-characterize the regularized exact zero-error rate in
-Eq.~\eqref{eq:75b9-regularized}. A single-letter expression, an exact
+The former min-Rains candidate is disproved.  The remaining task is to give
+an exact, efficiently computable characterization of the regularized
+zero-error rate in Eq.~\eqref{eq:75b9-regularized}, or to prove that no
+such characterization exists.  A single-letter expression, an exact
 formula, or a semidefinite program in the original support projector $P$
-would count as a solution if its equality to this rate is proved for every
-bipartite state. The known SDP in
-Eq.~\eqref{eq:75b9-one-shot} characterizes the one-shot rate; its
-tensor-power regularization defines the quantity sought here.
+counts as a positive solution if its equality to
+$E^{\infty}_{0,\mathrm{PPT}}(\rho)$ is proved for every bipartite state
+and, for every complex rational projector $P$ given by an explicit binary
+matrix encoding of total bit-length $L$ and every positive integer $k$, it
+can be evaluated to additive error at most $2^{-k}$ in time polynomial in
+$d_A d_B$, $L$, and $k$.  The known SDP in Eq.~\eqref{eq:75b9-one-shot}
+characterizes the one-shot rate; its tensor-power limit in
+Eq.~\eqref{eq:75b9-regularized} defines the target quantity rather than an
+efficiently computable characterization.
 
 \subsection*{Field}
 
