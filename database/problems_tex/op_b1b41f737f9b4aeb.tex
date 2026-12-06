@@ -55,7 +55,7 @@ ask for tough error models attaining its scale
   \left\lceil\frac{n}{e^2+1}\right\rceil.
   \label{eq:p14-matching-bounds}
 \end{equation}
-The bounds differ by at most one. Explicit error spaces attain the upper bound, so their largest correcting codes are within one dimension of the worst possible value. In particular, $c(e,n)\sim n/(e^2+1)$ whenever $n/(e^2+1)\to\infty$, including when $e$ varies with $n$. This resolves the asymptotically matching-bounds alternative in the statement \sourcecite{ref:p14-zhang}{Zha26}. The report is linked in \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/154}{GitHub #154}.
+The bounds differ by at most one. Explicit error spaces attain the upper bound, so their largest correcting codes are within one dimension of the worst possible value. In particular, $c(e,n)\sim n/(e^2+1)$ whenever $n/(e^2+1)\to\infty$, including when $e$ varies with $n$. This resolves the asymptotically matching-bounds alternative in the statement \sourcecite{ref:p14-zhang}{Zha26}. The report is linked in \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/154}{GitHub \#154}.
 
   \item The compression condition in
   Eq.~\eqref{eq:p14-error-correction-condition} is the Knill--Laflamme
@@ -85,10 +85,13 @@ The bounds differ by at most one. Explicit error spaces attain the upper bound, 
     c(1,n)=\left\lceil\frac{n}{2}\right\rceil.
     \label{eq:p14-one-error-exact}
   \end{equation}
-  A positive matrix with simple spectrum makes the bound sharp
+  A positive matrix with simple spectrum makes
+  Eq.~\eqref{eq:p14-one-error-exact} sharp
   \sourcecite{ref:p14-choi-et-al}{CKZ06}.  At the other extreme, the upper
-  construction in Eq.~\eqref{eq:p14-known-bounds}, together with the trivial
-  one-dimensional code, gives $c(e,n)=1$ for $e\ge n$.
+  construction in Eq.~\eqref{eq:p14-known-bounds} (extending the span of $n$
+  rank-one coordinate projections to an $e$-dimensional subspace when
+  $e>n$), together with the trivial one-dimensional code, gives $c(e,n)=1$
+  for $e\ge n$.
 
   \item Before the bounds in Eq.~\eqref{eq:p14-matching-bounds}, Weaver's quantum Tur\'an framework interpreted scalar compressions as quantum anticliques \sourcecite{ref:p14-weaver}{Wea19}. Allen and Kornell's low-dimensional anticlique theorem applied to
 $\mathcal{V}_E:=\operatorname{span}(\{I\}\cup\{A^\dagger B:A,B\in E\})$.

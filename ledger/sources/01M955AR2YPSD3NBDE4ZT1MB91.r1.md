@@ -1,9 +1,9 @@
 ---
-id: "01M93T5CQHPSD3NBDE4ZT1MB91"
+id: "01M955AR2YPSD3NBDE4ZT1MB91"
 schemaVersion: "1.0"
 revision: 1
 createdBy: "01M1VDQX7KEACQQ8KY2HZ5DTFK"
-createdAt: "2026-12-05T19:16:15.380Z"
+createdAt: "2026-12-06T07:50:41.964Z"
 type: "Source"
 title: "Scalar compressions and asymptotically optimal tough error models"
 kind: "paper"
