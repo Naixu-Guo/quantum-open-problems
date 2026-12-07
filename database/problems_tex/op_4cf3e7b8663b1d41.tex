@@ -5,38 +5,35 @@
 \label{sec:op_4cf3e7b8663b1d41}
 
 \paragraph{Problem.}
-Determine the maximum asymptotic number of Bell pairs per input pair that
-completely PPT-preserving channels can distill with vanishing error, as a
-function of the four Bell probabilities $\mathbf p=(p_I,p_X,p_Y,p_Z)$.
-The source is the full-rank two-qubit state
+Let $\mathbf p=(p_I,p_X,p_Y,p_Z)$ be a probability vector with
+$p_\sigma>0$ for every $\sigma$. Consider the two-qubit Bell-diagonal state
 \begin{equation}
-  \rho_{\mathbf p}
-  =p_I\lvert\Phi^+\rangle\!\langle\Phi^+\rvert
-  +p_X\lvert\Psi^+\rangle\!\langle\Psi^+\rvert
-  +p_Y\lvert\Psi^-\rangle\!\langle\Psi^-\rvert
-  +p_Z\lvert\Phi^-\rangle\!\langle\Phi^-\rvert,
+  \rho_{\mathbf p}=\sum_{\sigma\in\{I,X,Y,Z\}}p_\sigma\Pi_\sigma,
+  \qquad \Pi_\sigma=(\sigma\otimes I)\Phi_2(\sigma\otimes I),
   \label{eq:p4-bell-diagonal-state}
 \end{equation}
-where $p_i>0$ and $p_I+p_X+p_Y+p_Z=1$, and
-$\lvert\Phi^\pm\rangle:=(\lvert00\rangle\pm\lvert11\rangle)/\sqrt2$ and
-$\lvert\Psi^\pm\rangle:=(\lvert01\rangle\pm\lvert10\rangle)/\sqrt2$.
+where $X,Y,Z$ are the Pauli matrices and
+$\Phi_2=\lvert\Phi^+\rangle\langle\Phi^+\rvert$ with
+$\lvert\Phi^+\rangle=(\lvert00\rangle+\lvert11\rangle)/\sqrt{2}$.
 
-A channel $\Lambda_n$ acting jointly on $n$ input pairs must be completely
-positive and trace preserving. Complete PPT preservation means that
-$\Gamma_{\rm out}\circ\Lambda_n\circ\Gamma_{\rm in}$ is also completely
-positive, where $\Gamma$ denotes partial transposition on Bob's systems.
-The parties have no preshared entanglement.
+What is the PPT distillable entanglement $D_{\mathrm{PPT}}(\rho_{\mathbf p})$
+as a function of $\mathbf p$?
 
-Write $\Phi_2=\lvert\Phi^+\rangle\langle\Phi^+\rvert$ for one target Bell
-pair. A rate $r\geq0$ is achievable if, for $m_n=\lfloor nr\rfloor$,
-there are such channels with
+In the asymptotic vanishing-error setting, this rate, in ebits per copy, is
 \begin{equation}
-  \lim_{n\to\infty}\frac12
-  \big\|\Lambda_n(\rho_{\mathbf p}^{\otimes n})-\Phi_2^{\otimes m_n}\big\|_1=0.
+  D_{\mathrm{PPT}}(\rho_{\mathbf p})=
+  \sup\left\{r\geq0:
+    \lim_{n\to\infty}\inf_{\Lambda_n\in\mathrm{PPT}}
+    \frac12\bigl\|\Lambda_n(\rho_{\mathbf p}^{\otimes n})
+    -\Phi_2^{\otimes\lfloor nr\rfloor}\bigr\|_1=0
+  \right\}.
   \label{eq:p4-vanishing-error}
 \end{equation}
-The quantity to evaluate is $D_{\rm PPT}(\rho_{\mathbf p})$, the supremum
-of achievable rates in ebits per input pair.
+Here $\mathrm{PPT}$ denotes the completely positive, trace-preserving maps
+on the $n$ input copies for which $\Gamma_{\rm out}\circ\Lambda_n\circ\Gamma_{\rm in}$
+is completely positive. The maps $\Gamma_{\rm in}$ and $\Gamma_{\rm out}$
+are partial transposes on Bob's input and output systems. No auxiliary
+entanglement is shared.
 
 \subsection*{Status}
 
