@@ -322,8 +322,8 @@ const arxivPaperUrl = new RegExp(
   String.raw`^https?://(?:(?:(?:www|export)\.)?arxiv\.org/(?:abs|html|pdf)/|(?:dx\.)?doi\.org/10\.48550/arxiv\.)(${arxivIdPattern})(?:\.pdf)?/?(?:[?#].*)?$`, "iu"
 );
 const printedArxivIds = new RegExp(`\\b${arxivIdPattern}\\b`, "giu");
-const citedArxivLabels = new RegExp(String.raw`\\href\{([^}]+)\}\{arxiv:(${arxivIdPattern})\}`, "giu");
-const hexagonPaperUrl = /^https:\/\/hexagonmath\.org\/(?:(?:abs|pdf)\/)?(\d{2}(?:0[1-9]|1[0-2])\.\d{5}(?:v[1-9]\d*)?)\/?$/u;
+const citedArxivLabels = new RegExp(String.raw`\\href\{[^}]+\}(?:\{arxiv:(${arxivIdPattern})\})?`, "giu");
+const hexagonPaperUrl = /^https?:\/\/hexagonmath\.org\/(?:(?:abs|pdf)\/)?(\d{2}(?:0[1-9]|1[0-2])\.\d{5}(?:v[1-9]\d*)?)\/?$/u;
 const zenodoDoiUrl = /^https?:\/\/(?:dx\.)?doi\.org\/10\.5281\/zenodo\.([1-9]\d*)\/?(?:[?#].*)?$/iu;
 const zenodoRecordUrl = /^https?:\/\/(?:www\.)?zenodo\.org\/records?\/([1-9]\d*)(?:\/files\/[^/?#]+)?\/?(?:[?#].*)?$/iu;
 const printedZenodoIds = /\bzenodo(?:\.org\/records?\/|\.|(?:\s+(?:record|preprint|manuscript))?[\s:#]+)([1-9]\d*)\b/giu;
@@ -371,10 +371,12 @@ function renderReferenceBody(entry, equations = []) {
     if (id) doiIds.add(id);
   }
   if (!entry.links.length && !doiIds.size) return entry.html;
-  const cited = new Map(Array.from(entry.tex.matchAll(citedArxivLabels), ([, url, id]) => [url, id]));
-  let links = entry.links.map((link) => {
+  // Reference links and labels both follow the source order of every \href occurrence.
+  // Pair by occurrence: one unversioned URL can label distinct cited revisions.
+  const cited = Array.from(entry.tex.matchAll(citedArxivLabels), ([, id]) => id);
+  let links = entry.links.map((link, index) => {
     const urlId = arxivPaperUrl.exec(link.url)?.[1];
-    const labelId = cited.get(link.url);
+    const labelId = cited[index];
     // Some authors pin a revision in the label of an unversioned abstract link.
     const arxivId = labelId && labelId.replace(/v\d+$/i, "") === urlId ? labelId : urlId;
     const zenodoId = (zenodoDoiUrl.exec(link.url) ?? zenodoRecordUrl.exec(link.url))?.[1];

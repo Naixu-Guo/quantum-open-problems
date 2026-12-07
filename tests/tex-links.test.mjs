@@ -153,6 +153,20 @@ test("arXiv buttons open the revisions printed in maintained bibliography entrie
   assert.ok(plain.buttons.includes('href="https://arxiv.org/abs/2606.06287v2"'));
 });
 
+test("repeated unversioned arXiv links keep each occurrence's cited revision", () => {
+  const url = "https://arxiv.org/abs/2601.12345";
+  const [entry] = bibliographyEntries([
+    `A. Author, “Paper,” \\href{${url}}{arXiv:2601.12345v1}; \\href{${url}}{Abstract}; \\href{${url}}{arXiv:2601.12345v2}.`
+  ]);
+  for (const version of ["v1", "v2"]) {
+    assert.equal(entry.text.split(`arXiv:2601.12345${version}`).length - 1, 1);
+    assert.ok(entry.buttons.includes(`href="${url}${version}"`));
+  }
+  assert.ok(entry.buttons.includes(`href="${url}"`), "the unlabeled revision stays unversioned");
+  assert.equal(entry.buttons.match(/>arXiv<\/a>/gu)?.length, 3);
+  assert.doesNotMatch(entry.buttonText, /\d/u);
+});
+
 test("Hexagon bibliography identifiers remain plain text beside a short versioned button", () => {
   const [entry] = bibliographyEntries([
     String.raw`Author, “Paper,” Hexagon:2611.01104v1 (2026). \href{https://hexagonmath.org/2611.01104v1}{Hexagon}.`
@@ -162,6 +176,22 @@ test("Hexagon bibliography identifiers remain plain text beside a short versione
   assert.doesNotMatch(entry.text, /\.\s*Hexagon\./u);
   assert.equal(entry.buttonText, "Hexagon");
   assert.ok(entry.buttons.includes('href="https://hexagonmath.org/2611.01104v1"'));
+});
+
+test("HTTP Hexagon manuscript URLs receive archive buttons without broadening other routes", () => {
+  for (const route of ["2611.01104v1", "abs/2611.01104v1", "pdf/2611.01104v1"]) {
+    const url = `http://hexagonmath.org/${route}`;
+    const [entry] = bibliographyEntries([`A. Author, “Paper.” \\href{${url}}{Hexagon}.`]);
+    assert.equal(entry.text.split("2611.01104v1").length - 1, 1);
+    assert.doesNotMatch(entry.citation, /<a\b/u);
+    assert.equal(entry.buttonText, "Hexagon");
+    assert.ok(entry.buttons.includes(`href="${url}"`));
+  }
+  const [other] = bibliographyEntries([
+    String.raw`A. Author, “About.” \href{http://hexagonmath.org/about}{Hexagon}.`
+  ]);
+  assert.ok(other.citation.includes('href="http://hexagonmath.org/about"'));
+  assert.equal(other.buttonText, "");
 });
 
 test("records cannot define macros or aliases that evade link validation", () => {
