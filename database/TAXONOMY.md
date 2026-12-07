@@ -4,8 +4,7 @@
 preserve statements, evidence, statuses, identifiers, and aliases.
 
 The Quantum Foundations field and the associated field and topic refinements
-follow [issue #125](https://github.com/Naixu-Guo/quantum-open-problems/issues/125),
-proposed by Yujie Zhang (University of Waterloo).
+follow [issue #125](https://github.com/Naixu-Guo/quantum-open-problems/issues/125).
 
 The eight named subject areas follow the [QIP 2027 call for submissions](https://qipconference.org/2027/call/#talk-registration).
 The Zoo retains Quantum Resource Theory as a ninth field for problems about
