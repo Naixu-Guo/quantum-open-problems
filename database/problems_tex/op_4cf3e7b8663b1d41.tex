@@ -52,13 +52,24 @@ Barber and Pirandola study the asymptotic rate for Bell-diagonal sources
 \subsection*{Progress}
 
 \begin{itemize}
-  \item Let $F=\max_i p_i$. For $F\leq1/2$ the state is separable and
-$D_{\rm PPT}(\rho_{\mathbf p})=0$. For $F>1/2$ the Rains bound is
-$1-h_2(F)$, where $h_2$ is the binary entropy in bits.
-Barber and Pirandola prove that every entangled full-rank state satisfies
-$D_{\rm PPT}(\rho_{\mathbf p})<1-h_2(F)$. On the boundary, where at least
-one Bell probability vanishes, every entangled state attains the bound
-(Theorem 1) \sourcecite{ref:p4-barber-pirandola}{BP26}.
+  \item If an entangled two-qubit Bell-diagonal state has a vanishing Bell
+probability, completely PPT-preserving channels attain its Rains bound.
+Writing $F=\max_i p_i$ and $h_2$ for the binary entropy in bits, the exact
+distillation rate is
+\begin{equation}
+  D_{\mathrm{PPT}}(\rho_{\mathbf p})=1-h_2(F)
+  \qquad \bigl(F>1/2,\; p_i=0\ \text{for some }i\bigr).
+  \label{eq:p4-rank-deficient-rate}
+\end{equation}
+Barber and Pirandola construct protocols achieving every fixed rate below
+this value with vanishing error (Theorem 1(a) and Appendix C)
+\sourcecite{ref:p4-barber-pirandola}{BP26}.
+
+  \item For entangled full-rank states ($F>1/2$ and all $p_i>0$), Barber
+and Pirandola prove the strict inequality
+$D_{\mathrm{PPT}}(\rho_{\mathbf p})<1-h_2(F)$ (Theorem 1(b)).
+For $F\leq1/2$ the state is separable and its distillation rate is zero
+regardless of rank \sourcecite{ref:p4-barber-pirandola}{BP26}.
 
   \item For the full-rank isotropic state with
 $\mathbf p=(3/4,1/12,1/12,1/12)$, Barber and Pirandola certify
