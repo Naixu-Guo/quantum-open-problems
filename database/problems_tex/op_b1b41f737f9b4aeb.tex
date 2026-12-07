@@ -37,7 +37,7 @@ models whose largest correcting code is close to this value.
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -48,13 +48,22 @@ ask for tough error models attaining its scale
 \subsection*{Progress}
 
 \begin{itemize}
+  \item Zhang proves the bounds in Eq.~\eqref{eq:p14-matching-bounds} for every $n\ge1$ and $1\le e\le n^2$ in Theorem~1.1 of his preprint.
+\begin{equation}
+  \max\!\left\{1,\left\lfloor\frac{n+1}{e^2+1}\right\rfloor\right\}
+  \le c(e,n)\le
+  \left\lceil\frac{n}{e^2+1}\right\rceil.
+  \label{eq:p14-matching-bounds}
+\end{equation}
+The bounds differ by at most one. Explicit error spaces attain the upper bound, so their largest correcting codes are within one dimension of the worst possible value. In particular, $c(e,n)\sim n/(e^2+1)$ whenever $n/(e^2+1)\to\infty$, including when $e$ varies with $n$. This resolves the asymptotically matching-bounds alternative in the statement \sourcecite{ref:p14-zhang}{Zha26}. The report is linked in \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/154}{GitHub \#154}.
+
   \item The compression condition in
   Eq.~\eqref{eq:p14-error-correction-condition} is the Knill--Laflamme
   criterion for perfect correction of the linear error space $E$
   \sourcecite{ref:p14-knill-laflamme-viola}{KLV00}.
 
-  \item The Knill--Laflamme--Viola existence argument and the projection
-  construction recorded in the source give the ceiling-sensitive bounds
+  \item The earlier Knill--Laflamme--Viola existence argument and the projection
+  construction recorded in the source gave the ceiling-sensitive bounds
   \begin{equation}
     \left\lceil
       \frac{\left\lceil n/e^2\right\rceil}{e^2+1}
@@ -64,7 +73,7 @@ ask for tough error models attaining its scale
     \label{eq:p14-known-bounds}
   \end{equation}
   The upper bound uses an error space spanned by nearly equal-rank orthogonal
-  projections.  The parameter gap is polynomial in $e$
+  projections.  These earlier bounds leave a polynomial gap in $e$
   \sourcecite{ref:p14-knill-laflamme-viola}{KLV00},
   \sourcecite{ref:p14-krueger-werner}{KW05}.
 
@@ -76,23 +85,17 @@ ask for tough error models attaining its scale
     c(1,n)=\left\lceil\frac{n}{2}\right\rceil.
     \label{eq:p14-one-error-exact}
   \end{equation}
-  A positive matrix with simple spectrum makes the bound sharp
+  A positive matrix with simple spectrum makes
+  Eq.~\eqref{eq:p14-one-error-exact} sharp
   \sourcecite{ref:p14-choi-et-al}{CKZ06}.  At the other extreme, the upper
-  construction in Eq.~\eqref{eq:p14-known-bounds}, together with the trivial
-  one-dimensional code, gives $c(e,n)=1$ for $e\ge n$.
+  construction in Eq.~\eqref{eq:p14-known-bounds} (extending the span of $n$
+  rank-one coordinate projections to an $e$-dimensional subspace when
+  $e>n$), together with the trivial one-dimensional code, gives $c(e,n)=1$
+  for $e\ge n$.
 
-  \item Weaver's quantum Turán framework interprets scalar compressions as
-  quantum anticliques
-  \sourcecite{ref:p14-weaver}{Wea19}.  Allen and Kornell's improved
-  low-dimensional anticlique theorem applies to
-  $\mathcal{V}_E:=\operatorname{span}(\{I\}\cup
-  \{A^\dagger B:A,B\in E\})$.
-  Since $\dim\mathcal{V}_E\le5$ when $e=2$, it gives
-  $c(2,n)\ge\lceil n/9\rceil$, improving the historical lower bound of
-  order $n/20$
-  \sourcecite{ref:p14-allen-kornell}{AK25}.  This remains far from the upper
-  bound $\lceil n/2\rceil$; general operator-system estimates also do not
-  exploit all of the product structure in $\mathcal{V}_E$.
+  \item Before the bounds in Eq.~\eqref{eq:p14-matching-bounds}, Weaver's quantum Tur\'an framework interpreted scalar compressions as quantum anticliques \sourcecite{ref:p14-weaver}{Wea19}. Allen and Kornell's low-dimensional anticlique theorem applied to
+$\mathcal{V}_E:=\operatorname{span}(\{I\}\cup\{A^\dagger B:A,B\in E\})$.
+Since $\dim\mathcal{V}_E\le5$ when $e=2$, it gave $c(2,n)\ge\lceil n/9\rceil$, improving the historical lower bound of order $n/20$ \sourcecite{ref:p14-allen-kornell}{AK25}.
 \end{itemize}
 
 \subsection*{References}
@@ -132,17 +135,16 @@ ask for tough error models attaining its scale
   \emph{Linear and Multilinear Algebra} \textbf{73}, 3959--3964 (2025).
   \href{https://doi.org/10.1080/03081087.2025.2578529}{doi:10.1080/03081087.2025.2578529};
   \href{https://arxiv.org/abs/2507.04128}{arXiv:2507.04128}.
+
+  \item[\textup{[Zha26]}]\label{ref:p14-zhang}
+  Y. Zhang, ``Scalar compressions and asymptotically optimal tough error models,'' Preprint (2026), version 1.1. \href{https://doi.org/10.5281/zenodo.24207864}{doi:10.5281/zenodo.24207864}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The source calls an error model $E$ ``tough'' when the largest code correcting
-$E$ has dimension close to $c(e,n)$
-\sourcecite{ref:p14-krueger-werner}{KW05}.  The unresolved task is to close
-the bounds in Eq.~\eqref{eq:p14-known-bounds} for $2\le e<n$ and construct
-such models at the correct scale.  Results for structured Pauli noise or
-arbitrary operator systems do not determine
-Eq.~\eqref{eq:p14-guaranteed-code-dimension}.
+The original statement accepts asymptotically matching bounds together with explicit tough error models. The preprint supplies the bounds in Eq.~\eqref{eq:p14-matching-bounds} and explicit tough error models for arbitrary complex linear error spaces \sourcecite{ref:p14-zhang}{Zha26}. The lower bound uses a scalar-compression theorem for a $D$-dimensional operator system, with rank $k$ guaranteed when $2\le k\le n$ and $n\ge Dk-1$ (Theorem~2.1). The error spaces in the statement need not contain the identity or satisfy a trace-preserving Kraus normalization.
+
+Exact finite values remain undetermined for some parameters. For example, Eq.~\eqref{eq:p14-matching-bounds} leaves $1\le c(2,6)\le2$. The preprint resolves the stated asymptotic alternative while leaving this integer-rounding question open.
 
 \subsection*{Field}
 
