@@ -43,7 +43,7 @@
     "Entanglement measures",
     "Quantum separability"
   ],
-  "statement": "Let $\\rho_{AB}$ be a state on $\\mathbb C^d\\otimes\\mathbb C^d$. Its Schmidt number $\\operatorname{SN}(\\rho_{AB})$ is the least $k$ for which it is a mixture of pure states of Schmidt rank at most $k$. Write $T_B$ for partial transposition on Bob’s subsystem and define the maximum in Eq.~\\eqref{eq:q17-maximum}.\n\\begin{equation}\nM_{\\mathrm{PPT}}(d):=\\max\\bigl\\{\\operatorname{SN}(\\rho_{AB}):\\rho_{AB}^{T_B}\\succeq0\\bigr\\}.\n\\label{eq:q17-maximum}\n\\end{equation}\nWhat is the exact value of $M_{\\mathrm{PPT}}(d)$ for each local dimension $d\\geq4$?",
+  "statement": "Let $\\rho_{AB}$ be a state on $\\mathbb C^d\\otimes\\mathbb C^d$. Its Schmidt number $\\operatorname{SN}(\\rho_{AB})$ is the least $k$ for which it is a mixture of pure states of Schmidt rank at most $k$. Write $T_B$ for partial transposition on Bob’s subsystem. The largest Schmidt number of a state with positive partial transpose is\n\\begin{equation}\nM_{\\mathrm{PPT}}(d):=\\max\\bigl\\{\\operatorname{SN}(\\rho_{AB}):\\rho_{AB}^{T_B}\\succeq0\\bigr\\}.\n\\label{eq:q17-maximum}\n\\end{equation}\nWhat is the exact value of $M_{\\mathrm{PPT}}(d)$ for each local dimension $d\\geq4$?",
   "source": "Johnston and Lovitz study the largest Schmidt number of a PPT state at fixed local dimensions. The question asks for its exact value when the dimensions are equal \\sourcecite{ref:q17-jl26}{JL26}.",
   "progress": [
     "For two qutrits, the largest Schmidt number of a PPT state is two. Huber and coauthors constructed PPT states with Schmidt number growing linearly with local dimension \\sourcecite{ref:q17-hll18}{HLL18} \\sourcecite{ref:q17-jl26}{JL26}.",

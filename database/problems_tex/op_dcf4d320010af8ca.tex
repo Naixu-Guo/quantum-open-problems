@@ -7,16 +7,17 @@
 \paragraph{Problem.}
 Let $\psi_{ABCR}$ be a known finite-dimensional pure state. For $n$ independent copies, Alice initially holds $A^nC^n$, Bob holds $B^n$, and the reference $R^n$ is untouched. The target $\psi_{\to B}^{\otimes n}$ is the same global state with $A^n$ still at Alice and $B^nC^n$ at Bob.
 
-A protocol may use arbitrarily many preshared ebits. Alice locally encodes her registers and her share of the ebits, retaining an output register for $A^n$ and sending a quantum message to Bob. Bob decodes the message together with his registers to produce the outputs for $B^nC^n$. For $q$ transmitted qubits the message dimension is at most $2^q$. Write $\mathcal P_{n,q}$ for these protocols and $\omega_n^\Pi$ for the state obtained by protocol $\Pi$ on the three designated output registers and $R^n$, after discarding auxiliary systems. For normalized states $\rho,\sigma$, write $P(\rho,\sigma):=\sqrt{1-F(\rho,\sigma)^2}$, where $F(\rho,\sigma):=\lVert\sqrt{\rho}\sqrt{\sigma}\rVert_1$. At fixed $0<\varepsilon<1/2$, Eq.~\eqref{eq:q13-cost} defines the one-block qubit cost.
+A protocol may use arbitrarily many preshared ebits. Alice locally encodes her registers and her share of the ebits, retaining an output register for $A^n$ and sending a quantum message to Bob. Bob decodes the message together with his registers to produce the outputs for $B^nC^n$. For $q$ transmitted qubits the message dimension is at most $2^q$. Write $\mathcal P_{n,q}$ for these protocols and $\omega_n^\Pi$ for the state obtained by protocol $\Pi$ on the three designated output registers and $R^n$, after discarding auxiliary systems. For normalized states $\rho,\sigma$, write $P(\rho,\sigma):=\sqrt{1-F(\rho,\sigma)^2}$, where $F(\rho,\sigma):=\lVert\sqrt{\rho}\sqrt{\sigma}\rVert_1$. For fixed $0<\varepsilon<1/2$, the one-block qubit cost is
 \begin{equation}
 q_n^\varepsilon:=\min\bigl\{q\in\mathbb Z_{\geq0}:\exists\,\Pi\in\mathcal P_{n,q},\ P(\omega_n^\Pi,\psi_{\to B}^{\otimes n})\leq\varepsilon\bigr\}.
 \label{eq:q13-cost}
 \end{equation}
-Write $S(X)_\psi:=-\operatorname{Tr}(\psi_X\log_2\psi_X)$ for the entropy of the marginal $\psi_X$. The conditional mutual information is $I(C:R\mid B)_\psi:=S(BC)_\psi+S(BR)_\psi-S(B)_\psi-S(BCR)_\psi$. What is the second-order communication cost in Eq.~\eqref{eq:q13-second-order} as a function of the source and the error tolerance?
+Write $S(X)_\psi:=-\operatorname{Tr}(\psi_X\log_2\psi_X)$ for the entropy of the marginal $\psi_X$. The conditional mutual information is $I(C:R\mid B)_\psi:=S(BC)_\psi+S(BR)_\psi-S(B)_\psi-S(BCR)_\psi$. Does the second-order limit
 \begin{equation}
-\lim_{n\to\infty}\frac{q_n^\varepsilon-\tfrac{n}{2}I(C:R\mid B)_\psi}{\sqrt n}.
+\lim_{n\to\infty}\frac{q_n^\varepsilon-\tfrac{n}{2}I(C:R\mid B)_\psi}{\sqrt n}
 \label{eq:q13-second-order}
 \end{equation}
+exist for every such source and fixed error tolerance, and if so, what is its value as a function of $\psi_{ABCR}$ and $\varepsilon$?
 
 \subsection*{Status}
 
@@ -50,7 +51,7 @@ The question asks for the exact fixed-error correction to Devetak and Yard's sta
 
 \subsection*{Comment}
 
-The question asks how the fixed purified-distance tolerance changes the qubit cost at order $\sqrt n$ for a general four-party source.
+The question asks whether a second-order coefficient exists at each fixed purified-distance tolerance and, when it does, how it depends on a general four-party source.
 
 \subsection*{Field}
 

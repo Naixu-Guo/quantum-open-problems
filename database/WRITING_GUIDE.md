@@ -16,6 +16,14 @@ JSON escaping, TeX imports, and synchronization.
 
 ## Problem statements and notation
 
+- Each problem statement must ask exactly one clearly defined mathematical
+  question, stated once. Do not bundle independent questions or subquestions
+  into the same statement, even when they concern the same state or quantity.
+- Give definitions, equivalent formulations, and success criteria declaratively
+  rather than repeating the question in additional interrogative sentences.
+  Distinct targets, such as asymptotic growth and separate finite-copy values,
+  must not be combined as requests in one statement. Flag existing bundled
+  questions for review without silently dropping unresolved parts.
 - Begin with the open question in one direct sentence, then give only the
   definitions and notation needed to make it precise. State domains,
   hypotheses, parameter ranges, and quantifier order explicitly.
@@ -71,14 +79,18 @@ JSON escaping, TeX imports, and synchronization.
 ## Displayed equations and labels
 
 - Number every displayed equation with `\begin{equation}...\end{equation}`
-  and assign a unique `\label{eq:...}`. Cite every display in the surrounding
-  prose with `\eqref`. Check the numbering, labels, and references of every
-  display during review.
+  and assign a unique `\label{eq:...}`. Integrate the display grammatically
+  into the surrounding sentence, with punctuation that follows the sentence.
+  Do not end the introduction just to put the equation in a separate sentence.
+- Use `\eqref` only when a cross-reference helps the reader. A displayed
+  equation does not need to be cited merely because it is numbered. Refer to
+  equations after they appear; use a forward reference only when essential.
+  Check numbering, labels, and any references during review.
 - Labels are local to a record. Use a prefix unique to the record, such as
   `eq:a1b2-trace`, and use the same prefix for reference labels.
 
 ```latex
-The state $\rho$ satisfies Eq.~\eqref{eq:a1b2-trace}.
+The density operator $\rho$ satisfies
 \begin{equation}
   \operatorname{Tr}(\rho)=1.
   \label{eq:a1b2-trace}
@@ -172,8 +184,8 @@ can appear in red.
 
 The build checks record structure, JSON/TeX agreement, citation targets, and
 labels in numbered equation environments. Manual review also covers the
-notation rules in this guide, references to every display, and browser
-mathematics rendering.
+notation rules in this guide, sentence flow around displays, useful equation
+references, and browser mathematics rendering.
 
 Follow the [record synchronization](../CONTRIBUTING.md#record-format) and
 [ledger export](../CONTRIBUTING.md#metadata-and-main-exports) workflows after

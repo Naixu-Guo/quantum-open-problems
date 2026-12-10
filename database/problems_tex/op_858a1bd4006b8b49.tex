@@ -7,13 +7,13 @@
 \paragraph{Problem.}
 In quantum data locking, Alice and Bob use a short secret key to choose how a classical message is encoded and read. Let $\mathcal N$ be a finite-dimensional memoryless quantum channel. For $n$ uses, Alice draws a uniform message $m$ from a set of size $M_n=\lfloor 2^{nR}\rfloor$. Alice and Bob share an independent, uniform key $k$ from a set of size $K_n$, with $\log_2 K_n=o(n)$. Alice prepares the state $\rho_{m,k}$ on the channel inputs. Bob receives $\mathcal N^{\otimes n}(\rho_{m,k})$ and uses $k$ to choose his decoding measurement. His probability of decoding incorrectly, averaged over the message and key, must vanish as $n$ grows.
 
-For strong locking, consider what Eve could learn if she intercepted the entire encoded state before transmission. Without the key, the state she sees for message $m$ is $\bar\rho_m=K_n^{-1}\sum_k\rho_{m,k}$. Eve may perform any joint measurement $\{E_y\}_y$ on the $n$ inputs. Given an outcome $y$ of positive probability, Bayes’ rule gives her posterior distribution in Eq.~\eqref{eq:q06-posterior}.
+For strong locking, consider what Eve could learn if she intercepted the entire encoded state before transmission. Without the key, the state she sees for message $m$ is $\bar\rho_m=K_n^{-1}\sum_k\rho_{m,k}$. Eve may perform any joint measurement $\{E_y\}_y$ on the $n$ inputs. Given an outcome $y$ of positive probability, Bayes’ rule gives her posterior distribution
 \begin{equation}
 p(m\mid y)=\frac{\operatorname{Tr}(E_y\bar\rho_m)}
 {\sum_{j=1}^{M_n}\operatorname{Tr}(E_y\bar\rho_j)}.
 \label{eq:q06-posterior}
 \end{equation}
-A strong locking code satisfies Eq.~\eqref{eq:q06-locking} for every such measurement and outcome.
+A strong locking code requires that, for every such measurement and outcome,
 \begin{equation}
 \frac12\sum_{m=1}^{M_n}\left\lvert p(m\mid y)-\frac1{M_n}\right\rvert
 \leq\varepsilon_n,\qquad \lim_{n\to\infty}\varepsilon_n=0.
@@ -47,7 +47,7 @@ Guha and coauthors defined the strong locking capacity and asked whether it can 
   Saikat Guha, Patrick Hayden, Hari Krovi, Seth Lloyd, Cosmo Lupo, Jeffrey H. Shapiro, Masahiro Takeoka, and Mark M. Wilde, \emph{Quantum enigma machines and the locking capacity of a quantum channel}. Physical Review X vol. 4, no. 1, page 011016 (January 2014). \href{https://arxiv.org/abs/1307.5368}{arXiv:1307.5368}. \href{https://doi.org/10.1103/PhysRevX.4.011016}{doi:10.1103/PhysRevX.4.011016}.
 
   \item[\textup{[Win14]}]\label{ref:q06-win14}
-  Andreas Winter, \emph{Weak locking capacity of quantum channels can be much larger than private capacity}. Preprint (2014). \href{https://arxiv.org/abs/1403.6361}{arXiv:1403.6361}.
+  A. Winter, ``Weak Locking Capacity of Quantum Channels Can be Much Larger Than Private Capacity,'' \emph{Journal of Cryptology} \textbf{30}, 1--21 (2017). \href{https://doi.org/10.1007/s00145-015-9215-3}{doi:10.1007/s00145-015-9215-3}; \href{https://arxiv.org/abs/1403.6361}{arXiv:1403.6361}.
 \end{enumerate}
 
 \subsection*{Comment}

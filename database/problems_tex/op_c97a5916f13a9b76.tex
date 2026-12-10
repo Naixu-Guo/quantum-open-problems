@@ -20,33 +20,34 @@ Unsolved
 
 \subsection*{Source}
 
-The question asks for the dimension-independent threshold suggested by work on compositions of PPT maps \sourcecite{ref:p34-tb26}{TB26} \sourcecite{ref:p34-dbh26}{DBH26}.
+The question asks for a dimension-independent threshold beyond the failure of the PPT-squared conjecture and the known composition results for restricted classes \sourcecite{ref:p34-oai26}{OAI26} \sourcecite{ref:p34-par26}{Par26}.
 
 \subsection*{Progress}
 
 \begin{itemize}
-  \item Das, Bäuml and Horodecki exhibit in Section S13.3 of their preprint a PPT channel whose square has an entangled Choi state. Thus any finite universal threshold must be at least three \sourcecite{ref:p34-dbh26}{DBH26}.
+  \item OpenAI's preprint reports a trace-preserving PPT channel on $M_{21}(\mathbb C)$ whose square is not entanglement breaking (Theorem~1.3) \sourcecite{ref:p34-oai26}{OAI26}. Das, Bäuml and Horodecki revisit this construction in Section~S13.3 \sourcecite{ref:p34-dbh26}{DBH26}. Thus any finite universal threshold must be at least three.
 
-  \item For fixed $d\geq2$, a public manuscript by Turturean and Bao proves that any $2(d-1)$ PPT maps on $M_d(\mathbb C)$ compose to an entanglement-breaking map \sourcecite{ref:p34-tb26}{TB26}. Park proves that three stages suffice if the middle map belongs to $\mathcal{DSP}_2$. Its Choi operator must be the sum of a positive operator of Schmidt number at most two and the partial transpose of another such operator \sourcecite{ref:p34-par26}{Par26}.
+  \item Park proves that every fixed PPT map has finite entanglement-breaking index (Theorem~1.1). For three PPT maps on $M_d(\mathbb C)$, Theorem~5.5 also guarantees an entanglement-breaking composition when the middle map belongs to $\mathcal{DSP}_2$. This means that its Choi operator is the sum of a positive operator of Schmidt number at most two and the partial transpose of another such operator \sourcecite{ref:p34-par26}{Par26}.
 \end{itemize}
 
 \subsection*{References}
 
 \begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
   \footnotesize
-  \item[\textup{[TB26]}]\label{ref:p34-tb26}
-  D. Turturean and N. Bao, ``Entanglement Breaking after $2(d-1)$ PPT Maps,'' public manuscript (2026). \href{https://github.com/physical-superintelligence/oqp-batch-2026/blob/7049357c42a8fe85262da08fdc10d57b4d9e67a0/ppt-composition-bound/paper/ppt-composition-bound.pdf}{Manuscript}.
-
   \item[\textup{[DBH26]}]\label{ref:p34-dbh26}
-  S. Das, S. Bäuml and K. Horodecki, ``The composition of any two PPT channels is key breaking,'' preprint (2026). \href{https://arxiv.org/abs/2612.02372}{arXiv:2612.02372}.
+  S. Das, S. Bäuml and K. Horodecki, ``The composition of any two PPT channels is key breaking,'' preprint (2026). \href{https://arxiv.org/abs/2612.02372v1}{arXiv:2612.02372v1}.
 
   \item[\textup{[Par26]}]\label{ref:p34-par26}
   S.-J. Park, ``Every PPT channel has finite entanglement breaking index,'' preprint (2026). \href{https://arxiv.org/abs/2608.13551}{arXiv:2608.13551}.
+
+  \item[\textup{[OAI26]}]\label{ref:p34-oai26}
+  OpenAI, ``Entanglement with zero distillable secret key in local dimension ten,'' OpenAI Math Release preprint, 27 September 2026.
+\href{https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026/paper.pdf}{manuscript (release version)}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The same $k$ in Eq.~\eqref{eq:p34-chain} must work in every dimension and for channels that may differ at each stage. The fixed-dimension upper bound grows with $d$.
+The same $k$ must work in every dimension and for channels that may differ at each stage. Eventual entanglement breaking under iteration of one fixed map does not supply such a universal threshold. The question leaves open both a finite threshold of at least three and the absence of any finite threshold.
 
 \subsection*{Field}
 

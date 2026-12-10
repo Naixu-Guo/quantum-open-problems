@@ -12,7 +12,7 @@ Let $\mathbf p:=(p_I,p_X,p_Y,p_Z)$ be a probability vector indexed by the identi
 \rho_{\mathbf p}:=\sum_{\sigma\in\{I,X,Y,Z\}}p_\sigma(I\otimes\sigma)\Phi_2(I\otimes\sigma)^\dagger.
 \label{eq:p31-state}
 \end{equation}
-For the state in Eq.~\eqref{eq:p31-state}, the cost is the infimum of the rates $r\geq0$ for which a sequence of completely PPT-preserving channels $\Lambda_n$ achieves vanishing error as in Eq.~\eqref{eq:p31-cost}.
+The cost is the infimum of the rates $r\geq0$ for which a sequence of completely PPT-preserving channels $\Lambda_n$ satisfies
 \begin{equation}
 \lim_{n\to\infty}\left\lVert\Lambda_n\bigl(\Phi_2^{\otimes\lceil rn\rceil}\bigr)-\rho_{\mathbf p}^{\otimes n}\right\rVert_1=0.
 \label{eq:p31-cost}
@@ -30,7 +30,7 @@ Fang determines the vanishing-error LOCC cost of Bell-diagonal states \sourcecit
 \subsection*{Progress}
 
 \begin{itemize}
-  \item Write $F:=\max_\sigma p_\sigma$ and let $h_2$ be the binary entropy in bits. The cost is zero for $F\leq1/2$ and one ebit for $F=1$. For $1/2<F<1$, regularized relative entropy with respect to PPT states gives the lower bound in Eq.~\eqref{eq:p31-bounds} \sourcecite{ref:p31-wd17}{WD17} \sourcecite{ref:p31-bp26}{BP26}. Fang's LOCC preparation rate gives the upper bound \sourcecite{ref:p31-fan26}{Fan26}.
+  \item Write $F:=\max_\sigma p_\sigma$ and let $h_2$ be the binary entropy in bits. The cost is zero for $F\leq1/2$ and one ebit for $F=1$. For $1/2<F<1$, regularized relative entropy with respect to PPT states gives a lower bound \sourcecite{ref:p31-wd17}{WD17} \sourcecite{ref:p31-bp26}{BP26}. Fang's LOCC preparation rate gives an upper bound \sourcecite{ref:p31-fan26}{Fan26}. Together they give
 \begin{equation}
 1-h_2(F)\leq E_{C,\mathrm{PPT}}(\rho_{\mathbf p})\leq h_2\!\left(\frac{1+\sqrt{1-(2F-1)^2}}{2}\right).
 \label{eq:p31-bounds}

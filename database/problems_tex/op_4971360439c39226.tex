@@ -11,11 +11,12 @@ In a code using the channel $n$ times, Alice is given a uniform message $m\in\{1
 
 Let $C_{\leftarrow}(p)$ be the supremum of rates $r$ in bits per channel use for which such codes satisfy $\lim_{n\to\infty}\varepsilon_n=0$ and $\liminf_{n\to\infty}n^{-1}\log_2 M_n\geq r$. Without feedback, the classical capacity is $C(p)=1-h_2(p/2)$, where $h_2(x):=-x\log_2 x-(1-x)\log_2(1-x)$ is the binary entropy with $0\log_2 0:=0$.
 
-Define the threshold in Eq.~\eqref{eq:q07-threshold} by taking the supremum over the noise levels that permit a strict increase in capacity. Including zero gives the threshold value zero if no such noise level exists.
+The threshold for a strict feedback advantage is
 \begin{equation}
 p_*:=\sup\bigl(\{0\}\cup\{p\in(0,2/3):C_{\leftarrow}(p)>C(p)\}\bigr).
 \label{eq:q07-threshold}
 \end{equation}
+Including zero sets $p_*=0$ when no noise level in $(0,2/3)$ gives such an advantage.
 What is the value of $p_*$ for this channel?
 
 \subsection*{Status}
@@ -42,7 +43,7 @@ Ding and coauthors asked whether classical feedback can increase the classical c
   Dawei Ding, Sumeet Khatri, Yihui Quek, Peter W. Shor, Xin Wang, and Mark M. Wilde, \emph{Bounding the forward classical capacity of bipartite quantum channels}. IEEE Transactions on Information Theory, Volume 69, Issue 5, Pages 3034--3061, May 2023. \href{https://arxiv.org/abs/2010.01058}{arXiv:2010.01058}. \href{https://doi.org/10.1109/TIT.2022.3233924}{doi:10.1109/TIT.2022.3233924}.
 
   \item[\textup{[King02]}]\label{ref:q07-king02}
-  C. King, \emph{The capacity of the quantum depolarizing channel}. Preprint (2002). \href{https://arxiv.org/abs/quant-ph/0204172}{arXiv:quant-ph/0204172}.
+  C. King, ``The Capacity of the Quantum Depolarizing Channel,'' \emph{IEEE Transactions on Information Theory} \textbf{49}, 221--229 (2003). \href{https://doi.org/10.1109/TIT.2002.806153}{doi:10.1109/TIT.2002.806153}; \href{https://arxiv.org/abs/quant-ph/0204172}{arXiv:quant-ph/0204172}.
 
   \item[\textup{[Wil26]}]\label{ref:q07-wil26}
   Mark M. Wilde, \emph{Entanglement-of-formation potentials for feedback-assisted classical communication and randomness distillation}. Preprint (2026). \href{https://arxiv.org/abs/2610.04831}{arXiv:2610.04831}.

@@ -7,19 +7,22 @@
 \paragraph{Problem.}
 Let $H:=\ket{h}\bra{h}$ be the single-qubit Hadamard magic state, with $\ket{h}:=\cos(\pi/8)\ket{0}+\sin(\pi/8)\ket{1}$. On $n$ qubits, let $\mathcal S_n$ be the finite set of pure stabilizer projectors $U\ket{0^n}\bra{0^n}U^\dagger$ for $n$-qubit Clifford unitaries $U$. This set includes entangled stabilizer states.
 
-For an $n$-qubit density operator $\rho$, the robustness of magic $\mathcal R(\rho)$ is the optimization in Eq.~\eqref{eq:q25-decomposition}. The coefficients are real and may have either sign. Taking the trace of the decomposition gives $\sum_{\sigma\in\mathcal S_n}c_\sigma=1$.
+For an $n$-qubit density operator $\rho$, the robustness of magic is
 \begin{equation}
 \mathcal R(\rho):=\min_{c\in\mathbb R^{\mathcal S_n}}
 \left\{\sum_{\sigma\in\mathcal S_n}\lvert c_\sigma\rvert:
 \rho=\sum_{\sigma\in\mathcal S_n}c_\sigma\sigma\right\}.
 \label{eq:q25-decomposition}
 \end{equation}
-Tensor products of stabilizer projectors are stabilizer projectors. Consequently $a_n:=\mathcal R(H^{\otimes n})$ satisfies $a_{m+n}\leq a_m a_n$ and $a_n\geq1$, so the limit in Eq.~\eqref{eq:q25-rate} exists. What is its exact value?
+The coefficients are real and may have either sign. Taking the trace of the decomposition gives $\sum_{\sigma\in\mathcal S_n}c_\sigma=1$.
+
+Tensor products of stabilizer projectors are stabilizer projectors. Consequently $a_n:=\mathcal R(H^{\otimes n})$ satisfies $a_{m+n}\leq a_m a_n$ and $a_n\geq1$, so the asymptotic growth factor is
 \begin{equation}
 \lim_{n\to\infty}\mathcal R(H^{\otimes n})^{1/n}
 =\inf_{n\geq1}\mathcal R(H^{\otimes n})^{1/n}.
 \label{eq:q25-rate}
 \end{equation}
+What is its exact value?
 
 \subsection*{Status}
 
@@ -45,7 +48,7 @@ Howard and Campbell introduced robustness of magic as a cost for simulating quan
   Mark Howard and Earl T. Campbell, \emph{Application of a resource theory for magic states to fault-tolerant quantum computing}. Phys. Rev. Lett. 118, 090501 (2017). \href{https://arxiv.org/abs/1609.07488}{arXiv:1609.07488}. \href{https://doi.org/10.1103/PhysRevLett.118.090501}{doi:10.1103/PhysRevLett.118.090501}.
 
   \item[\textup{[HG18]}]\label{ref:q25-hg18}
-  Markus Heinrich and David Gross, \emph{Robustness of Magic and Symmetries of the Stabiliser Polytope}. Preprint (2018). \href{https://arxiv.org/abs/1807.10296}{arXiv:1807.10296}.
+  M. Heinrich and D. Gross, ``Robustness of Magic and Symmetries of the Stabiliser Polytope,'' \emph{Quantum} \textbf{3}, 132 (2019). \href{https://doi.org/10.22331/q-2019-04-08-132}{doi:10.22331/q-2019-04-08-132}; \href{https://arxiv.org/abs/1807.10296}{arXiv:1807.10296}.
 
   \item[\textup{[HHY24]}]\label{ref:q25-hhy24}
   Hiroki Hamaguchi, Kou Hamada, and Nobuyuki Yoshioka, \emph{Handbook for Quantifying Robustness of Magic}. Quantum 8, 1461 (2024). \href{https://arxiv.org/abs/2311.01362}{arXiv:2311.01362}. \href{https://doi.org/10.22331/q-2024-09-05-1461}{doi:10.22331/q-2024-09-05-1461}.

@@ -29,7 +29,11 @@
     "keywords": [],
     "difficulty": "unrated",
     "verificationCost": "unrated",
-    "relatedProblemIds": []
+    "relatedProblemIds": [
+      "01M91W5E5B5Q9VQ02CT7ZM5ZAC",
+      "01M91W5E1D6X5EXMAG77QGJT2Z",
+      "01M1HME780V1V27MDXXVA3SCW5"
+    ]
   },
   "title": "Nontrivial tensor-stable positive maps",
   "status": "Unsolved",
@@ -41,7 +45,7 @@
     "Matrix and entropy inequalities",
     "Bound entanglement"
   ],
-  "statement": "Does there exist a complex-linear map $L:M_{d_A}(\\mathbb C)\\to M_{d_B}(\\mathbb C)$ in fixed finite dimensions $d_A,d_B\\geq2$ that is positive under every tensor power, as in Eq.~\\eqref{eq:p40-powers}, and is neither completely positive nor completely copositive?\n\\begin{equation}\nL^{\\otimes n}(X)\\succeq0\\qquad\\text{for every integer }n\\geq1\\text{ and every }X\\succeq0\\text{ in }M_{d_A^n}(\\mathbb C).\n\\label{eq:p40-powers}\n\\end{equation}\nComplete copositivity means that $T\\circ L$ is completely positive, where $T$ denotes transposition on the output.",
+  "statement": "Does there exist a complex-linear map $L:M_{d_A}(\\mathbb C)\\to M_{d_B}(\\mathbb C)$ in fixed finite dimensions $d_A,d_B\\geq2$ that is positive under every tensor power and is neither completely positive nor completely copositive?\n\nPositivity under every tensor power means that\n\\begin{equation}\nL^{\\otimes n}(X)\\succeq0\\qquad\\text{for every integer }n\\geq1\\text{ and every }X\\succeq0\\text{ in }M_{d_A^n}(\\mathbb C).\n\\label{eq:p40-powers}\n\\end{equation}\nComplete copositivity means that $T\\circ L$ is completely positive, where $T$ denotes transposition on the output.",
   "source": "Müller-Hermes, Reeb and Wolf formulate the all-powers question \\sourcecite{ref:p40-mrw16}{MRW16}. It also appears as Open Problem S8 of Das, Bäuml and Horodecki \\sourcecite{ref:p40-dbh26}{DBH26}.",
   "progress": [
     "For each prescribed finite $n$, Müller-Hermes, Reeb and Wolf construct a map that is neither completely positive nor completely copositive and whose $n$th tensor power is positive. They also rule out a map satisfying Eq.~\\eqref{eq:p40-powers} when either the input or the output is two dimensional \\sourcecite{ref:p40-mrw16}{MRW16}."
@@ -55,7 +59,7 @@
     {
       "key": "DBH26",
       "label": "ref:p40-dbh26",
-      "tex": "S. Das, S. Bäuml and K. Horodecki, ``The composition of any two PPT channels is key breaking,'' preprint (2026). \\href{https://arxiv.org/abs/2612.02372}{arXiv:2612.02372}."
+      "tex": "S. Das, S. Bäuml and K. Horodecki, ``The composition of any two PPT channels is key breaking,'' preprint (2026). \\href{https://arxiv.org/abs/2612.02372v1}{arXiv:2612.02372v1}."
     }
   ],
   "comment": "The quantifier over $n$ applies to a single fixed map. The remaining dimensions therefore satisfy $d_A,d_B\\geq3$. Müller-Hermes, Reeb and Wolf show that an affirmative answer would imply NPT bound entanglement \\sourcecite{ref:p40-mrw16}{MRW16}. The converse remains open. In particular, taking the partial transpose of a state as a Choi operator yields a completely copositive map \\sourcecite{ref:p40-dbh26}{DBH26}.",

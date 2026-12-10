@@ -7,7 +7,7 @@
 \paragraph{Problem.}
 Must the composition $\Psi\circ\Phi$ of two finite-dimensional PPT channels $\Phi:A\to B$ and $\Psi:B\to C$ be antidegradable? Here a channel is PPT if its Choi state has positive partial transpose across input and output, and it is antidegradable if its environment can simulate its output.
 
-Equivalently, let $J_{RC}$ denote the normalized Choi state of the composition. Must it have an extension $\omega_{RC_1C_2}$ whose two receiver marginals obey Eq.~\eqref{eq:p33-extension} under the identifications $C_1\simeq C_2\simeq C$?
+To express antidegradability in terms of states, let $J_{RC}$ denote the normalized Choi state of the composition, with $R\simeq A$. The composition is antidegradable precisely when there exists a density operator $\omega_{RC_1C_2}$, with $C_1\simeq C_2\simeq C$, whose two receiver marginals satisfy
 \begin{equation}
 \omega_{RC_1}=\omega_{RC_2}=J_{RC}.
 \label{eq:p33-extension}
@@ -24,7 +24,9 @@ The question was posed explicitly on MathOverflow in July 2026 \sourcecite{ref:p
 \subsection*{Progress}
 
 \begin{itemize}
-  \item Das, Bäuml and Horodecki prove in a preprint that two PPT channels in series have zero secret-key capacity even with unlimited two-way public communication. They also exhibit a composition with an entangled Choi state \sourcecite{ref:p33-dbh26}{DBH26}.
+  \item OpenAI's preprint reports a PPT channel on $M_{21}(\mathbb C)$ whose square is not entanglement breaking (Theorem~1.3) \sourcecite{ref:p33-oai26}{OAI26}.
+
+  \item Das, Bäuml and Horodecki prove that two PPT channels in series have zero secret-key capacity even with unlimited two-way public communication (Theorem~1). Section~S13.3 revisits the channel counterexample \sourcecite{ref:p33-dbh26}{DBH26}.
 \end{itemize}
 
 \subsection*{References}
@@ -38,12 +40,16 @@ The question was posed explicitly on MathOverflow in July 2026 \sourcecite{ref:p
   G. O. Myhr and N. Lütkenhaus, ``Spectrum conditions for symmetric extendible states,'' \emph{Physical Review A} \textbf{79}, 062307 (2009). \href{https://arxiv.org/abs/0812.3667}{arXiv:0812.3667}.
 
   \item[\textup{[DBH26]}]\label{ref:p33-dbh26}
-  S. Das, S. Bäuml and K. Horodecki, ``The composition of any two PPT channels is key breaking,'' preprint (2026). \href{https://arxiv.org/abs/2612.02372}{arXiv:2612.02372}.
+  S. Das, S. Bäuml and K. Horodecki, ``The composition of any two PPT channels is key breaking,'' preprint (2026). \href{https://arxiv.org/abs/2612.02372v1}{arXiv:2612.02372v1}.
+
+  \item[\textup{[OAI26]}]\label{ref:p33-oai26}
+  OpenAI, ``Entanglement with zero distillable secret key in local dimension ten,'' OpenAI Math Release preprint, 27 September 2026.
+\href{https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026/paper.pdf}{manuscript (release version)}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-A separable Choi state always has a symmetric extension to two receivers. For an entangled Choi state the extension in Eq.~\eqref{eq:p33-extension} is a separate condition.
+A separable Choi state always has a symmetric extension to two receivers. An entangled Choi state may also admit such an extension. Thus the counterexample to entanglement breaking does not settle the antidegradability question, nor does the vanishing secret-key capacity determine whether the extension exists.
 
 \subsection*{Field}
 

@@ -30,7 +30,10 @@
     "keywords": [],
     "difficulty": "unrated",
     "verificationCost": "unrated",
-    "relatedProblemIds": []
+    "relatedProblemIds": [
+      "01M91W5DZW4E0R2W08QDN2B46M",
+      "01M91W5E3SKVA3SYAD3H7GMAHY"
+    ]
   },
   "title": "Zero capacities and antidegradability for qubit channels",
   "status": "Unsolved",
@@ -43,7 +46,7 @@
     "Private capacity",
     "Quantum channel structure"
   ],
-  "statement": "Which of the two implications in Eq.~\\eqref{eq:p37-implications} hold for every qubit channel $\\mathcal N:M_2(\\mathbb C)\\to M_2(\\mathbb C)$?\n\\begin{equation}\n\\begin{aligned}\nQ(\\mathcal N)=0&\\quad\\Longrightarrow\\quad\\mathcal N\\text{ is antidegradable},\\\\\nP(\\mathcal N)=0&\\quad\\Longrightarrow\\quad\\mathcal N\\text{ is antidegradable}.\n\\end{aligned}\n\\label{eq:p37-implications}\n\\end{equation}\nHere $Q(\\mathcal N)$ is the unassisted quantum capacity and $P(\\mathcal N)$ is the unassisted private classical capacity. A channel is antidegradable if its environment can simulate the receiver's output by a quantum channel.",
+  "statement": "For a qubit channel $\\mathcal N:M_2(\\mathbb C)\\to M_2(\\mathbb C)$, consider the two implications\n\\begin{equation}\n\\begin{aligned}\nQ(\\mathcal N)=0&\\quad\\Longrightarrow\\quad\\mathcal N\\text{ is antidegradable},\\\\\nP(\\mathcal N)=0&\\quad\\Longrightarrow\\quad\\mathcal N\\text{ is antidegradable}.\n\\end{aligned}\n\\label{eq:p37-implications}\n\\end{equation}\nHere $Q(\\mathcal N)$ is the unassisted quantum capacity and $P(\\mathcal N)$ is the unassisted private classical capacity. A channel is antidegradable if its environment can simulate the receiver's output by a quantum channel.\n\nWhich of these implications hold for every qubit channel?",
   "source": "The quantum-capacity implication is Problem C16 in Open Quantum Problems \\sourcecite{ref:p37-oqp26}{OQP26}. The private-capacity implication asks for the corresponding characterization of zero private capacity.",
   "progress": [
     "The classification of qubit channels with two Kraus operators settles both implications in that class \\sourcecite{ref:p37-wpg07}{WPG07}. A counterexample for a qubit input and a qubit output would require Choi rank three or four.",

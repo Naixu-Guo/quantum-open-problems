@@ -5,13 +5,13 @@
 \label{sec:op_84f38f4f069ab69b}
 
 \paragraph{Problem.}
-Let $\mathrm{Stab}_n$ be the set of pure $n$-qubit stabilizer vectors up to global phase. The symmetric subspace $\operatorname{Sym}^n(\mathbb C^2)$ is spanned by $\ket{\psi}^{\otimes n}$ as $\ket{\psi}$ ranges over all single-qubit pure states. Equation~\eqref{eq:q23-span} defines the minimum size of a common set of stabilizer vectors spanning this subspace.
+Let $\mathrm{Stab}_n$ be the set of pure $n$-qubit stabilizer vectors up to global phase. The symmetric subspace $\operatorname{Sym}^n(\mathbb C^2)$ is spanned by $\ket{\psi}^{\otimes n}$ as $\ket{\psi}$ ranges over all single-qubit pure states. The minimum size of a common set of stabilizer vectors spanning this subspace is
 \begin{equation}
 r_n:=\min\bigl\{\lvert S\rvert:S\subseteq\mathrm{Stab}_n,\ 
 \operatorname{Sym}^n(\mathbb C^2)\subseteq\operatorname{span}_{\mathbb C}S\bigr\}.
 \label{eq:q23-span}
 \end{equation}
-Tensoring spanning sets gives $r_{m+n}\leq r_m r_n$, so its exponential growth rate exists and satisfies Eq.~\eqref{eq:q23-exponent}.
+Tensoring spanning sets gives $r_{m+n}\leq r_m r_n$, so the exponential growth rate of $r_n$ is
 \begin{equation}
 \gamma_{\mathrm{sym}}:=\lim_{n\to\infty}\frac{\log_2 r_n}{n}
 =\inf_{n\geq1}\frac{\log_2 r_n}{n}.

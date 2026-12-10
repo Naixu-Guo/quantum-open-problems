@@ -7,7 +7,7 @@
 \paragraph{Problem.}
 Let $\mathcal N$ be a completely positive, trace-preserving map from a finite-dimensional input system $A$ to a finite-dimensional output system $B$. Alice and Bob use $\mathcal N$ independently $n$ times, without shared resources or an auxiliary communication channel. Alice may encode each label $i\in\{1,\ldots,M_n\}$ in an arbitrary density operator $\rho_i$ on $A^{\otimes n}$, including a mixed state or a state entangled across uses. Bob receives $\sigma_i:=\mathcal N^{\otimes n}(\rho_i)$.
 
-In simultaneous identification, Bob wants to answer a query about whether label $j$ was sent. He performs one measurement $\{F_y\}_y$ on $B^{\otimes n}$, with $F_y\succeq0$ and $\sum_y F_y=I$. The query changes only how he processes the outcome. If he answers yes to query $j$ with probability $q_j(y)$ given outcome $y$, the corresponding acceptance effect is $D_j:=\sum_y q_j(y)F_y$. Equation~\eqref{eq:q03-errors} gives the largest probabilities of rejecting a correct label and accepting a wrong label, respectively.
+In simultaneous identification, Bob wants to answer a query about whether label $j$ was sent. He performs one measurement $\{F_y\}_y$ on $B^{\otimes n}$, with $F_y\succeq0$ and $\sum_y F_y=I$. The query changes only how he processes the outcome. If he answers yes to query $j$ with probability $q_j(y)$ given outcome $y$, the corresponding acceptance effect is $D_j:=\sum_y q_j(y)F_y$. The largest probabilities of rejecting a correct label and accepting a wrong label are, respectively,
 \begin{equation}
 \alpha_n:=\max_i\bigl(1-\operatorname{Tr}(\sigma_iD_i)\bigr),
 \qquad

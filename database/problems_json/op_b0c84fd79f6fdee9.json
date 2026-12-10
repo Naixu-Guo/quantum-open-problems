@@ -27,7 +27,10 @@
     "keywords": [],
     "difficulty": "unrated",
     "verificationCost": "unrated",
-    "relatedProblemIds": []
+    "relatedProblemIds": [
+      "01M91W5DWNDRN2HSPQW5PDERG6",
+      "01M91W5DXFF5S517C6TZ7DY2FH"
+    ]
   },
   "title": "BPP versus BQP",
   "status": "Unsolved",
@@ -37,7 +40,7 @@
   "topics": [
     "Computational complexity and computability"
   ],
-  "statement": "Does $\\mathsf{BPP}=\\mathsf{BQP}$ hold for total decision languages without an oracle? Equivalently, is there a language that a uniform polynomial-time quantum algorithm decides with error at most $1/3$ on every input, but no randomized polynomial-time classical algorithm decides with the same guarantee?",
+  "statement": "Does $\\mathsf{BPP}=\\mathsf{BQP}$ hold for total decision languages without an oracle?\n\nThe equality asserts that every language decidable by a uniform polynomial-time quantum algorithm with error at most $1/3$ on every input also admits a randomized polynomial-time classical algorithm with the same error guarantee.",
   "source": "Bernstein and Vazirani introduced $\\mathsf{BQP}$ and compared its computational power with that of $\\mathsf{BPP}$ \\sourcecite{ref:cc27-bv97}{BV97}.",
   "progress": [
     "A quantum computer can sample random bits and simulate a classical randomized computation, so $\\mathsf{BPP}\\subseteq\\mathsf{BQP}$ \\sourcecite{ref:cc27-bv97}{BV97}. Shor’s factoring algorithm gives a quantum polynomial-time procedure to decide whether an integer $N$ has a divisor $d$ in the interval $2\\leq d\\leq K$, for a given bound $K$ \\sourcecite{ref:cc27-sho97}{Sho97}. It is open whether the same problem has a randomized polynomial-time algorithm.",
@@ -47,7 +50,7 @@
     {
       "key": "BV97",
       "label": "ref:cc27-bv97",
-      "tex": "Ethan Bernstein and Umesh Vazirani, “Quantum Complexity Theory,” \\emph{SIAM Journal on Computing} 26, 1411–1473 (1997). \\href{https://people.eecs.berkeley.edu/~vazirani/pubs/bv.pdf}{paper}."
+      "tex": "E. Bernstein and U. Vazirani, ``Quantum Complexity Theory,'' \\emph{SIAM Journal on Computing} \\textbf{26}, 1411--1473 (1997). \\href{https://doi.org/10.1137/S0097539796300921}{doi:10.1137/S0097539796300921}."
     },
     {
       "key": "Sho97",

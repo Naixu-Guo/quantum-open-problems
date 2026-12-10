@@ -5,7 +5,7 @@
 \label{sec:op_f6b3fc288ec9e053}
 
 \paragraph{Problem.}
-Alice and Bob send independent classical messages through the two input ports of a lossless beam splitter with transmissivity $0<\eta<1$. For input annihilation operators $a,b$ and output operators $c,d$, Eq.~\eqref{eq:q16-beam-splitter} specifies its unitary $U_\eta$ up to a global phase.
+Alice and Bob send independent classical messages through the two input ports of a lossless beam splitter with transmissivity $0<\eta<1$. For input annihilation operators $a,b$ and output operators $c,d$, its unitary $U_\eta$ is specified up to a global phase by
 \begin{equation}
 \begin{aligned}
 U_\eta^\dagger c\,U_\eta &= \sqrt{\eta}\,a+\sqrt{1-\eta}\,b,\\
@@ -13,7 +13,7 @@ U_\eta^\dagger d\,U_\eta &= -\sqrt{1-\eta}\,a+\sqrt{\eta}\,b.
 \end{aligned}
 \label{eq:q16-beam-splitter}
 \end{equation}
-The receiver gets port $C$ through the channel $\mathcal B_\eta(\omega)=\operatorname{Tr}_D(U_\eta\omega U_\eta^\dagger)$. A block of $n$ uses applies $\mathcal B_\eta^{\otimes n}$ to codewords $\rho_x^{A^n}\otimes\sigma_y^{B^n}$. Each sender may entangle their own modes across uses. Let $\bar\rho_{A^n}$ and $\bar\sigma_{B^n}$ be the averages of the respective codewords over uniform messages. The separate mean photon budgets impose Eq.~\eqref{eq:q16-energy}.
+The receiver gets port $C$ through the channel $\mathcal B_\eta(\omega)=\operatorname{Tr}_D(U_\eta\omega U_\eta^\dagger)$. A block of $n$ uses applies $\mathcal B_\eta^{\otimes n}$ to codewords $\rho_x^{A^n}\otimes\sigma_y^{B^n}$. Each sender may entangle their own modes across uses. Let $\bar\rho_{A^n}$ and $\bar\sigma_{B^n}$ be the averages of the respective codewords over uniform messages. For separate mean photon budgets $N_A$ and $N_B$, the codeword averages must satisfy
 \begin{equation}
 \frac1n\sum_{j=1}^n\operatorname{Tr}(\bar\rho_{A^n}a_j^\dagger a_j)\le N_A,
 \qquad
@@ -43,7 +43,7 @@ Yen and Shapiro studied independent optical transmitters sharing a beam splitter
 \begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
   \footnotesize
   \item[\textup{[YS05]}]\label{ref:q16-ys05}
-  Brent J. Yen and Jeffrey H. Shapiro, \emph{Multiple-Access Bosonic Communications}. Preprint (2005). \href{https://arxiv.org/abs/quant-ph/0506171}{arXiv:quant-ph/0506171}. \href{https://doi.org/10.1117/12.609426}{doi:10.1117/12.609426}.
+  B. J. Yen and J. H. Shapiro, ``Multiple-Access Bosonic Communications,'' \emph{Physical Review A} \textbf{72}, 062312 (2005). \href{https://doi.org/10.1103/PhysRevA.72.062312}{doi:10.1103/PhysRevA.72.062312}; \href{https://arxiv.org/abs/quant-ph/0506171}{arXiv:quant-ph/0506171}.
 
   \item[\textup{[AB22]}]\label{ref:q16-ab22}
   Evan J.D. Anderson and Boulat A. Bash, \emph{Fundamental Limits of Thermal-noise Lossy Bosonic Multiple Access Channel}. Preprint (2022). \href{https://arxiv.org/abs/2207.00139}{arXiv:2207.00139}.

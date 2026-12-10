@@ -5,7 +5,7 @@
 \label{sec:op_b65f246b98a6caf5}
 
 \paragraph{Problem.}
-Alice wants to transmit a quantum register to Bob through independent uses of a qubit erasure channel with erasure probability $1/2$. The input space is $\mathbb C^2$, while the output space is $\mathbb C^3$ with orthonormal basis $\{\ket{0},\ket{1},\ket{e}\}$. Let $V:\mathbb C^2\to\mathbb C^3$ be the isometry $V\ket{j}=\ket{j}$ for $j\in\{0,1\}$. Equation~\eqref{eq:q01-channel} defines the channel on every input operator $X$.
+Alice wants to transmit a quantum register to Bob through independent uses of a qubit erasure channel with erasure probability $1/2$. The input space is $\mathbb C^2$, while the output space is $\mathbb C^3$ with orthonormal basis $\{\ket{0},\ket{1},\ket{e}\}$. Let $V:\mathbb C^2\to\mathbb C^3$ be the isometry $V\ket{j}=\ket{j}$ for $j\in\{0,1\}$. The channel acts on every input operator $X$ as
 \begin{equation}
 \mathcal E_{1/2}(X):=\frac12 VXV^\dagger
 +\frac12\operatorname{Tr}(X)\ket{e}\bra{e}.
@@ -15,7 +15,7 @@ For a density operator $\rho$, the channel transmits $V\rho V^\dagger$ with prob
 
 Alice and Bob begin without shared entanglement. Their only forward communication is through the channel. Bob may send unlimited noiseless classical messages back to Alice, and both parties may retain quantum memory between uses. Alice can use the feedback when choosing her next channel input.
 
-To test a protocol that transmits $k_n$ qubits in $n$ uses, set $d_n:=2^{k_n}$ and let $\Phi_{ZS}$ be the projector onto $d_n^{-1/2}\sum_{j=1}^{d_n}\ket{j}_Z\ket{j}_S$. Alice receives $S$ and the reference $Z$ stays untouched. The protocol induces a channel $\mathcal T_n$ from $S$ to Bob's decoded register $\widehat S$ of dimension $d_n$. Identifying $\widehat S$ with $S$, Eq.~\eqref{eq:q01-infidelity} measures the entanglement infidelity of transmission.
+To test a protocol that transmits $k_n$ qubits in $n$ uses, set $d_n:=2^{k_n}$ and let $\Phi_{ZS}$ be the projector onto $d_n^{-1/2}\sum_{j=1}^{d_n}\ket{j}_Z\ket{j}_S$. Alice receives $S$ and the reference $Z$ stays untouched. The protocol induces a channel $\mathcal T_n$ from $S$ to Bob's decoded register $\widehat S$ of dimension $d_n$. Identifying $\widehat S$ with $S$, define the decoded joint state and the entanglement infidelity of transmission by
 \begin{equation}
 \omega_{Z\widehat S}:=(\operatorname{id}_Z\otimes\mathcal T_n)(\Phi_{ZS}),
 \qquad

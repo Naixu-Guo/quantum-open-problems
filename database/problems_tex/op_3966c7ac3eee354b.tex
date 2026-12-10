@@ -5,7 +5,7 @@
 \label{sec:op_3966c7ac3eee354b}
 
 \paragraph{Problem.}
-Consider $n$ identical qudits, each subject to independent depolarizing noise with the same full-rank stationary state $\sigma$ on $\mathbb C^d$, where $d\geq3$ and $\operatorname{Tr}\sigma=1$. On a single qudit the noise gradually replaces an observable $X$ by its stationary mean times the identity $I$. In the Heisenberg picture, the semigroup and its generator are given by Eq.~\eqref{eq:q11-noise} for $t\geq0$.
+Consider $n$ identical qudits, each subject to independent depolarizing noise with the same full-rank stationary state $\sigma$ on $\mathbb C^d$, where $d\geq3$ and $\operatorname{Tr}\sigma=1$. On a single qudit the noise gradually replaces an observable $X$ by its stationary mean times the identity $I$. In the Heisenberg picture, the semigroup $T_t$ and its generator $\mathcal L$ are defined for $t\geq0$ by
 \begin{equation}
 \begin{aligned}
 T_t(X)&:=e^{-t}X+(1-e^{-t})\operatorname{Tr}(\sigma X)I,\\
@@ -15,7 +15,7 @@ T_t(X)&:=e^{-t}X+(1-e^{-t})\operatorname{Tr}(\sigma X)I,\\
 \end{equation}
 On $n$ qudits the stationary state is $\tau:=\sigma^{\otimes n}$ and $T_t^{\otimes n}=e^{-t\mathcal L_n}$. The generator $\mathcal L_n$ is the sum of $n$ local generators, each acting as $\mathcal L$ on one site and as the identity map on the others.
 
-The order-two logarithmic Sobolev inequality compares the entropy of an observable with the rate at which the noise dissipates its squared norm. Take a positive definite observable $X$ on all $n$ sites. Set $Y:=(\tau^{1/4}X\tau^{1/4})^2$, $m:=\operatorname{Tr}Y$, and $\rho_X:=Y/m$. The number $m$ is the squared weighted $L_2$ norm of $X$. Using the ordinary matrix trace and natural logarithms, define the weighted entropy and Dirichlet form by Eq.~\eqref{eq:q11-functionals}.
+The order-two logarithmic Sobolev inequality compares the entropy of an observable with the rate at which the noise dissipates its squared norm. Take a positive definite observable $X$ on all $n$ sites. Set $Y:=(\tau^{1/4}X\tau^{1/4})^2$, $m:=\operatorname{Tr}Y$, and $\rho_X:=Y/m$. The number $m$ is the squared weighted $L_2$ norm of $X$. Using the ordinary matrix trace and natural logarithms, define the weighted entropy and Dirichlet form by
 \begin{equation}
 \begin{aligned}
 \operatorname{Ent}_{2,\tau}(X)&:=m\operatorname{Tr}\bigl[\rho_X(\ln\rho_X-\ln\tau)\bigr],\\
