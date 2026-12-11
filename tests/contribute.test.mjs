@@ -141,6 +141,18 @@ test("the about page asks for solutions and substantial progress to be reported 
   assert.doesNotMatch(html, /is marked Solved when/u, "a source never automatically sets the status");
 });
 
+test("the About page preserves project credits without the removed Foundations acknowledgment", () => {
+  const html = renderAbout({ config: offline, root: "../", dates: { today: "2026-12-05", updated: "2026-12-05" } });
+  const paragraphs = [...html.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/gu)].map(([paragraph]) => paragraph);
+  const hasRemovedCredit = paragraphs.some((paragraph) =>
+    paragraph.includes('href="https://github.com/yujie4phy"') &&
+    paragraph.includes(`href="${offline.repositoryUrl}/issues/125"`));
+  assert.equal(hasRemovedCredit, false, "the removed Foundations acknowledgment must not be restored");
+  assert.ok(html.includes("This project is developed and maintained by Bikun Li, Qicheng Tang, Changhao Li, Chengkai Zhu, Minbo Gao, Zhong-Xia Shang, Bin Cheng, Shihao Ru, and Naixu Guo."));
+  assert.ok(html.includes("for its financial support of this project."));
+  assert.ok(html.includes('href="https://www.mathjax.org/"'));
+});
+
 // Run the shipped script with form controls, storage, clipboard, and timers that tests
 // can drive directly, without making network requests or depending on a browser.
 function createClientForm({ values = {}, draft, anonymous = false, allowAnonymous = true, contentLicense = "CC-BY-4.0", respond = () => ({ ok: true, status: 201, json: async () => ({ accepted: true, id: "01TEST" }) }) } = {}) {
