@@ -10,6 +10,18 @@ const record = (progress, references = []) => ({ id: "op_0123456789abcdef", stat
 const exceptionInventory = () => JSON.parse(fs.readFileSync(new URL("../docs/audits/catalog-source-exceptions.json", import.meta.url), "utf8"));
 const catalogRecord = (id) => JSON.parse(fs.readFileSync(new URL(`../database/problems_json/${id}.json`, import.meta.url), "utf8"));
 
+test("catalog progress accepts Zhou's primary Hexagon manuscript without a supporting-paper fallback", () => {
+  const manuscript = "https://hexagonmath.org/2611.01104v1";
+  const item = "Zhou reports uniform quantum Fourier transform circuits \\sourcecite{ref:zhou}{Zho26}.";
+  const reference = { label: "ref:zhou", tex: `K. Zhou, “Uniform Quantum Fourier Transforms from Fast Integer Multiplication.” \\href{${manuscript}}{Hexagon:2611.01104v1}.` };
+  assert.deepEqual(archivalLinksIn(reference.tex), [manuscript]);
+  const next = record([item], [reference]);
+  assert.deepEqual(checkRecordProgress(next, null), []);
+  assert.equal(next.status, "Unsolved");
+  const unrelated = { ...reference, tex: reference.tex.replace(manuscript, "https://hexagonmath.org/about") };
+  assert.equal(checkRecordProgress(record([item], [unrelated]), null).length, 1);
+});
+
 test("scoped SIC entries pass the catalog exception without treating their PDF as archival", () => {
   const inventory = exceptionInventory();
   const entries = catalogExceptionsFrom(inventory);

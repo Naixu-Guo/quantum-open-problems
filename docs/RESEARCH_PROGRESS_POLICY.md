@@ -29,6 +29,13 @@ the manuscript or paper reporting that result. An eligible source is:
 
 - An arXiv manuscript, including a specific version where available.
 - A Zenodo record containing a research manuscript.
+- A [Hexagon](https://hexagonmath.org/about) manuscript record or reading PDF.
+  Record links use `https://hexagonmath.org/<identifier>` or
+  `https://hexagonmath.org/abs/<identifier>`, and reading PDFs use
+  `https://hexagonmath.org/pdf/<identifier>`. An identifier has the form
+  `YYMM.NNNNN`, optionally followed by a version such as `v1`.
+  Explicit versions are preserved. Repository home, account, API, and source-file
+  routes do not qualify as manuscript links.
 - A manuscript in another supported preprint repository.
 - A manuscript PDF in the official `openai/math` repository, linked as
   `https://github.com/openai/math/blob/<40-character-commit-hash>/preprints/<manuscript-directory>/<filename>.pdf`.
