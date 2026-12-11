@@ -1,0 +1,63 @@
+% Problem record op_84f38f4f069ab69b. This TeX file is derived from
+% database/problems_json/op_84f38f4f069ab69b.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{A stabilizer span for the symmetric qubit subspace}
+\label{sec:op_84f38f4f069ab69b}
+
+\paragraph{Problem.}
+Let $\mathrm{Stab}_n$ be the set of pure $n$-qubit stabilizer vectors up to global phase. The symmetric subspace $\operatorname{Sym}^n(\mathbb C^2)$ is spanned by $\ket{\psi}^{\otimes n}$ as $\ket{\psi}$ ranges over all single-qubit pure states. The minimum size of a common set of stabilizer vectors spanning this subspace is
+\begin{equation}
+r_n:=\min\bigl\{\lvert S\rvert:S\subseteq\mathrm{Stab}_n,\ 
+\operatorname{Sym}^n(\mathbb C^2)\subseteq\operatorname{span}_{\mathbb C}S\bigr\}.
+\label{eq:q23-span}
+\end{equation}
+Tensoring spanning sets gives $r_{m+n}\leq r_m r_n$, so the exponential growth rate of $r_n$ is
+\begin{equation}
+\gamma_{\mathrm{sym}}:=\lim_{n\to\infty}\frac{\log_2 r_n}{n}
+=\inf_{n\geq1}\frac{\log_2 r_n}{n}.
+\label{eq:q23-exponent}
+\end{equation}
+What is the exact value of $\gamma_{\mathrm{sym}}$?
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Lovitz and Steffan studied generic stabilizer rank and asked for stronger bounds. Their common-span characterization gives the sequence whose exponential growth rate is requested here \sourcecite{ref:q23-ls22}{LS22}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item For each fixed $n$, the largest exact stabilizer rank among single-qubit tensor powers coincides with $r_n$. All but finitely many single-qubit rays attain it. Lovitz and Steffan obtained $r_n=O(2^{n/2})$ \sourcecite{ref:q23-ls22}{LS22}.
+
+  \item Liu and Zhou use a spectral-point theorem to derive a lower bound of $2^{n/384}$ on the exact stabilizer rank of $n$ copies of the $T$ state. With additional results on semidirect sums and rectangular matrix multiplication, their Proposition A.1 gives a lower bound of $2^{0.0656n}$ for products of pure non-stabilizer qubit states. Applying it to identical factors gives $\gamma_{\mathrm{sym}}\geq 0.0656$ under the same hypotheses \sourcecite{ref:q23-lz26}{LZ26}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[LS22]}]\label{ref:q23-ls22}
+  Benjamin Lovitz and Vincent Steffan, \emph{New techniques for bounding stabilizer rank}. Quantum 6, 692 (2022). \href{https://arxiv.org/abs/2110.07781}{arXiv:2110.07781}. \href{https://doi.org/10.22331/q-2022-04-20-692}{doi:10.22331/q-2022-04-20-692}.
+
+  \item[\textup{[LZ26]}]\label{ref:q23-lz26}
+  Yinchen Liu and Huanyi Zhou, \emph{Exponential lower bounds on exact stabilizer rank of magic states}. Preprint (2026). \href{https://arxiv.org/abs/2612.02236v1}{arXiv:2612.02236v1}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The rate must describe a common family of stabilizer vectors spanning the whole symmetric subspace. A bound for a specified qubit state, such as the $T$ state, yields a lower bound on its size.
+
+\subsection*{Field}
+
+Quantum Resource Theory
+
+\subsection*{Topic}
+
+Quantum magic; Computational complexity and computability
+
+\subsection*{ID}
+
+\texttt{op\_84f38f4f069ab69b}

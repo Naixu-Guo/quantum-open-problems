@@ -1,0 +1,66 @@
+% Problem record op_4971360439c39226. This TeX file is derived from
+% database/problems_json/op_4971360439c39226.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Highest depolarizing noise admitting a classical feedback advantage}
+\label{sec:op_4971360439c39226}
+
+\paragraph{Problem.}
+Alice sends classical messages through a memoryless qubit depolarizing channel. On an input state $\rho$, one use acts as $\mathcal D_p(\rho):=(1-p)\rho+pI_2/2$, where $p$ is the probability of replacing the input with the maximally mixed qubit state $I_2/2$.
+
+In a code using the channel $n$ times, Alice is given a uniform message $m\in\{1,\ldots,M_n\}$. The parties start without shared entanglement. They can retain local quantum memories, and Bob may send unlimited noiseless classical feedback to Alice between channel uses. Alice can adapt later inputs to this feedback. Her only forward communication is through $\mathcal D_p$. After the last use, Bob produces an estimate $\widehat m$. The average decoding error is $\varepsilon_n:=\Pr\{\widehat m\ne m\}$.
+
+Let $C_{\leftarrow}(p)$ be the supremum of rates $r$ in bits per channel use for which such codes satisfy $\lim_{n\to\infty}\varepsilon_n=0$ and $\liminf_{n\to\infty}n^{-1}\log_2 M_n\geq r$. Without feedback, the classical capacity is $C(p)=1-h_2(p/2)$, where $h_2(x):=-x\log_2 x-(1-x)\log_2(1-x)$ is the binary entropy with $0\log_2 0:=0$.
+
+The threshold for a strict feedback advantage is
+\begin{equation}
+p_*:=\sup\bigl(\{0\}\cup\{p\in(0,2/3):C_{\leftarrow}(p)>C(p)\}\bigr).
+\label{eq:q07-threshold}
+\end{equation}
+Including zero sets $p_*=0$ when no noise level in $(0,2/3)$ gives such an advantage.
+What is the value of $p_*$ for this channel?
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Ding and coauthors asked whether classical feedback can increase the classical capacity of the qubit depolarizing channel. The supremum specifies the largest noise level at which an advantage is possible \sourcecite{ref:q07-dkq23}{DKQ23}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item King determined the unassisted capacity. In the entanglement-breaking range $2/3\leq p\leq1$, feedback leaves it unchanged \sourcecite{ref:q07-king02}{King02} \sourcecite{ref:q07-dkq23}{DKQ23}.
+
+  \item Wilde obtained a tighter converse for the feedback-assisted rate. At $p=1/2$ the upper bound still exceeds the rate achieved without feedback \sourcecite{ref:q07-wil26}{Wil26}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[DKQ23]}]\label{ref:q07-dkq23}
+  Dawei Ding, Sumeet Khatri, Yihui Quek, Peter W. Shor, Xin Wang, and Mark M. Wilde, \emph{Bounding the forward classical capacity of bipartite quantum channels}. IEEE Transactions on Information Theory, Volume 69, Issue 5, Pages 3034--3061, May 2023. \href{https://arxiv.org/abs/2010.01058}{arXiv:2010.01058}. \href{https://doi.org/10.1109/TIT.2022.3233924}{doi:10.1109/TIT.2022.3233924}.
+
+  \item[\textup{[King02]}]\label{ref:q07-king02}
+  C. King, ``The Capacity of the Quantum Depolarizing Channel,'' \emph{IEEE Transactions on Information Theory} \textbf{49}, 221--229 (2003). \href{https://doi.org/10.1109/TIT.2002.806153}{doi:10.1109/TIT.2002.806153}; \href{https://arxiv.org/abs/quant-ph/0204172}{arXiv:quant-ph/0204172}.
+
+  \item[\textup{[Wil26]}]\label{ref:q07-wil26}
+  Mark M. Wilde, \emph{Entanglement-of-formation potentials for feedback-assisted classical communication and randomness distillation}. Preprint (2026). \href{https://arxiv.org/abs/2610.04831}{arXiv:2610.04831}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+A strict advantage at any noise level in the specified interval would make the supremum positive.
+
+\subsection*{Field}
+
+Quantum Information Theory
+
+\subsection*{Topic}
+
+Classical capacity; Quantum channel structure
+
+\subsection*{ID}
+
+\texttt{op\_4971360439c39226}

@@ -1,0 +1,56 @@
+% Problem record op_2fdc3ca9a31fbc50. This TeX file is derived from
+% database/problems_json/op_2fdc3ca9a31fbc50.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Maximum Schmidt number of a PPT state}
+\label{sec:op_2fdc3ca9a31fbc50}
+
+\paragraph{Problem.}
+Let $\rho_{AB}$ be a state on $\mathbb C^d\otimes\mathbb C^d$. Its Schmidt number $\operatorname{SN}(\rho_{AB})$ is the least $k$ for which it is a mixture of pure states of Schmidt rank at most $k$. Write $T_B$ for partial transposition on Bob’s subsystem. The largest Schmidt number of a state with positive partial transpose is
+\begin{equation}
+M_{\mathrm{PPT}}(d):=\max\bigl\{\operatorname{SN}(\rho_{AB}):\rho_{AB}^{T_B}\succeq0\bigr\}.
+\label{eq:q17-maximum}
+\end{equation}
+What is the exact value of $M_{\mathrm{PPT}}(d)$ for each local dimension $d\geq4$?
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Johnston and Lovitz study the largest Schmidt number of a PPT state at fixed local dimensions. The question asks for its exact value when the dimensions are equal \sourcecite{ref:q17-jl26}{JL26}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item For two qutrits, the largest Schmidt number of a PPT state is two. Huber and coauthors constructed PPT states with Schmidt number growing linearly with local dimension \sourcecite{ref:q17-hll18}{HLL18} \sourcecite{ref:q17-jl26}{JL26}.
+
+  \item Johnston and Lovitz proved $M_{\mathrm{PPT}}(d)\geq d-\lfloor\sqrt{2d-1}\rfloor$. In particular, $M_{\mathrm{PPT}}(d)/d$ converges to one \sourcecite{ref:q17-jl26}{JL26}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[JL26]}]\label{ref:q17-jl26}
+  Nathaniel Johnston and Benjamin Lovitz, \emph{PPT states of almost maximal Schmidt number}. Preprint (2026). \href{https://arxiv.org/abs/2609.11849}{arXiv:2609.11849}.
+
+  \item[\textup{[HLL18]}]\label{ref:q17-hll18}
+  Marcus Huber, Ludovico Lami, Cécilia Lancien, and Alexander Müller-Hermes, \emph{High-Dimensional Entanglement in States with Positive Partial Transposition}. Phys. Rev. Lett. 121, 200503 (2018). \href{https://arxiv.org/abs/1802.04975}{arXiv:1802.04975}. \href{https://doi.org/10.1103/PhysRevLett.121.200503}{doi:10.1103/PhysRevLett.121.200503}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The asymptotically unit ratio still allows different integer maxima at a given dimension. A sharp upper bound or a construction attaining $d$ would decide the value there.
+
+\subsection*{Field}
+
+Quantum Information Theory; Quantum Resource Theory
+
+\subsection*{Topic}
+
+Bound entanglement; Entanglement measures; Quantum separability
+
+\subsection*{ID}
+
+\texttt{op\_2fdc3ca9a31fbc50}

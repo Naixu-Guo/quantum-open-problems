@@ -11,13 +11,14 @@
     "pullRequests": 84,
     "issueComments": 73,
     "reviewComments": 7,
-    "documentedThreads": 44,
+    "documentedThreads": 43,
     "documentedIssues": 20,
-    "affectedProblems": 42,
-    "progressEntries": 47,
+    "affectedProblems": 41,
+    "progressEntries": 46,
     "unmappedThreads": 4,
     "excludedInternalEntries": 57,
-    "excludedInternalThreads": 18
+    "excludedInternalThreads": 18,
+    "excludedAtUserRequestEntries": 1
   },
   "records": [
     {
@@ -763,7 +764,7 @@
       "mappedProblemIds": [
         "op_69520395226dc45a"
       ],
-      "disposition": "documented",
+      "disposition": "excluded-from-progress",
       "classification": "historical-progress",
       "summary": "reported PPT-squared literature progress and clarified quantitative and bibliographic details in the quantum-algorithm records",
       "comments": [
@@ -830,15 +831,7 @@
           "progressDisposition": "Source discussion retained in GitHub history; not a separate Progress-panel report."
         }
       ],
-      "progressEntries": [
-        {
-          "problemId": "op_69520395226dc45a",
-          "text": "Historical GitHub report (2026-09-08): MinboGaoTHU reported random-covariant-channel evidence and a qutrit result for the PPT-squared conjecture. \\href{https://github.com/Naixu-Guo/quantum-open-problems/pull/23}{Pull request \\#23}.",
-          "requiredSourceUrls": [
-            "https://github.com/Naixu-Guo/quantum-open-problems/pull/23"
-          ]
-        }
-      ],
+      "progressEntries": [],
       "excludedProgressEntries": [
         {
           "problemId": "op_95fccb9df34a08b1",
@@ -869,9 +862,17 @@
             "https://github.com/Naixu-Guo/quantum-open-problems/pull/23#issuecomment-5588456659"
           ],
           "reason": "Catalog correction or internal scope/source discussion in a mixed contribution; not a separate research-progress report."
+        },
+        {
+          "problemId": "op_69520395226dc45a",
+          "text": "Historical GitHub report (2026-09-08): MinboGaoTHU reported random-covariant-channel evidence and a qutrit result for the PPT-squared conjecture. \\href{https://github.com/Naixu-Guo/quantum-open-problems/pull/23}{Pull request \\#23}.",
+          "requiredSourceUrls": [
+            "https://github.com/Naixu-Guo/quantum-open-problems/pull/23"
+          ],
+          "reason": "Removed from this page at the user’s request on 2026-12-03. The qutrit and random-covariant-channel research summaries and citations remain in Progress. Original report provenance is retained here."
         }
       ],
-      "scopeDecision": "Only actual research reports belong in Progress. Internal catalog review, integration, and engineering discussion stays on GitHub."
+      "scopeDecision": "The standalone PR #23 link was removed from the PPT-squared page at the user’s request on 2026-12-03. Its source-based literature summaries remain in Progress; the report classification and original provenance are preserved."
     },
     {
       "kind": "pull_request",

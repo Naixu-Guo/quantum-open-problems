@@ -1,0 +1,70 @@
+% Problem record op_959fb65cc9d180dc. This TeX file is derived from
+% database/problems_json/op_959fb65cc9d180dc.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Distillable key from NPT bound entanglement}
+\label{sec:op_959fb65cc9d180dc}
+
+\paragraph{Problem.}
+Does there exist a fixed finite-dimensional bipartite state $\rho_{AB}$ with negative partial transpose, zero distillable entanglement, and positive distillable secret key?
+
+With $\Gamma_B$ denoting partial transposition on Bob's system, the state must satisfy
+\begin{equation}
+\rho_{AB}^{\Gamma_B}\not\succeq0,\qquad E_D(\rho_{AB})=0,\qquad K_D(\rho_{AB})>0.
+\label{eq:p36-state}
+\end{equation}
+The rates $E_D$ and $K_D$ allow two-way LOCC on independent copies. The distilled key must be secret from the purifying system and the public transcript.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Das, Bäuml and Horodecki state this question explicitly as Open Problem S2 \sourcecite{ref:p36-dbh26}{DBH26}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Horodecki and coauthors construct PPT bound-entangled states with distillable secret key \sourcecite{ref:p36-hhho05}{HHHO05}.
+
+  \item Faisal's preprint constructs a fixed NPT Werner state on $\mathbb C^8\otimes\mathbb C^8$ with zero distillable entanglement under two-way LOCC (Theorem~1) \sourcecite{ref:p36-fai26}{Fai26}. Blakaj and coauthors show that the same state has zero distillable secret key (Theorem~1.1) \sourcecite{ref:p36-bhptw26}{BHPTW26}.
+
+  \item Das, Bäuml and Horodecki propose an NPT state with $K_D>1/50$ bits per copy and prove that it is one-copy undistillable (Theorem~S16) \sourcecite{ref:p36-dbh26}{DBH26}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[DBH26]}]\label{ref:p36-dbh26}
+  S. Das, S. Bäuml and K. Horodecki, ``The composition of any two PPT channels is key breaking,'' preprint (2026). \href{https://arxiv.org/abs/2612.02372v1}{arXiv:2612.02372v1}.
+
+  \item[\textup{[HHHO05]}]\label{ref:p36-hhho05}
+  K. Horodecki, M. Horodecki, P. Horodecki and J. Oppenheim, ``Secure key from bound entanglement,'' \emph{Physical Review Letters} \textbf{94}, 160502 (2005). \href{https://arxiv.org/abs/quant-ph/0309110}{arXiv:quant-ph/0309110}.
+
+  \item[\textup{[BHPTW26]}]\label{ref:p36-bhptw26}
+  V. Blakaj, K. Horodecki, S. Poszwa, T. Theurer and M. Winczewski, ``NPT states with zero distillable secret key,'' preprint (2026). \href{https://arxiv.org/abs/2611.37775v1}{arXiv:2611.37775v1}.
+
+  \item[\textup{[Fai26]}]\label{ref:p36-fai26}
+  I. Faisal,
+  “Bound Entanglement with Negative Partial Transpose Exists,”
+  arXiv:2611.34921v1 (2026), preprint, version 1, submitted 25 November 2026.
+  \href{https://doi.org/10.48550/arXiv.2611.34921}{doi:10.48550/arXiv.2611.34921};
+  \href{https://arxiv.org/abs/2611.34921v1}{arXiv:2611.34921v1}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The existence of NPT bound entanglement leaves open the additional requirement of positive secret key. For the positive-key candidate in \sourcecite{ref:p36-dbh26}{DBH26}, undistillability for every number of copies remains to be proved. Undistillability of one copy alone does not establish $E_D=0$.
+
+\subsection*{Field}
+
+Quantum Information Theory; Cryptography
+
+\subsection*{Topic}
+
+Bound entanglement; Secret-key distillation; Entanglement distillation; Local operations and classical communication
+
+\subsection*{ID}
+
+\texttt{op\_959fb65cc9d180dc}

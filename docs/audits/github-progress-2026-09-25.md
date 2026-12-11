@@ -6,7 +6,9 @@ Snapshot: `2026-09-25T06:15:25Z`. Repository: [Naixu-Guo/quantum-open-problems](
 
 The Progress panel records actual research reports: reported results, partial or computational findings, manuscript-based updates, and author corrections or withdrawals. Internal maintainer arguments, catalog reviews, source/wording corrections, duplicate-record cleanup, integration, and engineering work stay on GitHub. A mathematically detailed conversation is not automatically a research-progress submission. The purpose of the contribution determines inclusion, not the reporter’s repository role.
 
-The snapshot contains 27 issues, 84 pull requests, 73 conversation comments, and 7 inline review comments. The corrected selection retains 47 source entries from 44 threads (20 issues) on 42 current problem pages. They appear as compact report links, grouped within the ordinary Progress panel. Four threads remain unmapped.
+The snapshot contains 27 issues, 84 pull requests, 73 conversation comments, and 7 inline review comments. The corrected selection retains 46 source entries from 43 threads (20 issues) on 41 current problem pages. They appear as compact report links, grouped within the ordinary Progress panel. Four threads remain unmapped.
+
+On 3 December 2026, the standalone [PR #23](https://github.com/Naixu-Guo/quantum-open-problems/pull/23) link was removed from the PPT-squared page at the user’s request. The qutrit and random-covariant-channel summaries and their paper citations remain in Progress. The exact removed entry and its original provenance are retained in `excludedProgressEntries`; this editorial removal does not reclassify the report as internal work.
 
 The initial import was too broad. This correction removes 57 internal-review or catalog-work entries, including all imported entries from issue 41 and PR 50. Ordinary literature summaries, source citations, and all Solved/Unsolved statuses remain unchanged. Source selection does not assess mathematical correctness.
 
@@ -22,7 +24,6 @@ The historical exception applies to the recorded pre-policy content version. New
 
 | Original report | Reporter | Created | Thread state | Affected problem pages |
 | --- | --- | --- | --- | --- |
-| [PR #23](https://github.com/Naixu-Guo/quantum-open-problems/pull/23) | MinboGaoTHU | 2026-09-08 | closed | [op_69520395226dc45a](https://qiqc-op.com/problem/op_69520395226dc45a/) |
 | [PR #38](https://github.com/Naixu-Guo/quantum-open-problems/pull/38) | bikunli | 2026-09-09 | closed | [op_414fbcc7d5dc0c64](https://qiqc-op.com/problem/op_414fbcc7d5dc0c64/), [op_cdad869fc8c3c0ea](https://qiqc-op.com/problem/op_cdad869fc8c3c0ea/), [op_38f9dbb6c3f92b0c](https://qiqc-op.com/problem/op_38f9dbb6c3f92b0c/) |
 | [PR #40](https://github.com/Naixu-Guo/quantum-open-problems/pull/40) | harleyru | 2026-09-09 | closed | [op_09b9fa91a1ac1a76](https://qiqc-op.com/problem/op_09b9fa91a1ac1a76/) |
 | [PR #46](https://github.com/Naixu-Guo/quantum-open-problems/pull/46) | MinboGaoTHU | 2026-09-10 | closed | [op_7249a79e1534f6ab](https://qiqc-op.com/problem/op_7249a79e1534f6ab/) |

@@ -1,56 +1,29 @@
 % Problem record op_4cf3e7b8663b1d41. This TeX file is derived from
 % database/problems_json/op_4cf3e7b8663b1d41.json by scripts/sync-tex.mjs; edit the JSON record
 % and rerun the script rather than editing this file.
-\section{Achievability of the Rains bound under completely PPT-preserving channels}
+\section{PPT distillable entanglement of two-qubit Bell-diagonal states}
 \label{sec:op_4cf3e7b8663b1d41}
 
 \paragraph{Problem.}
-Is the Rains bound asymptotically achievable by completely
-positive-partial-transpose-preserving (completely PPT-preserving) channels
-for every full-rank two-qubit Bell-diagonal state, and what channel family
-achieves it? Consider
-\begin{equation}
-  \rho_{\mathbf p}
-  =p_I\lvert\Phi^+\rangle\!\langle\Phi^+\rvert
-  +p_X\lvert\Psi^+\rangle\!\langle\Psi^+\rvert
-  +p_Y\lvert\Psi^-\rangle\!\langle\Psi^-\rvert
-  +p_Z\lvert\Phi^-\rangle\!\langle\Phi^-\rvert,
-  \label{eq:p4-bell-diagonal-state}
-\end{equation}
-where $p_i>0$ and $p_I+p_X+p_Y+p_Z=1$, and
-$\lvert\Phi^\pm\rangle:=(\lvert00\rangle\pm\lvert11\rangle)/\sqrt2$ and
-$\lvert\Psi^\pm\rangle:=(\lvert01\rangle\pm\lvert10\rangle)/\sqrt2$.
+What is the distillable entanglement $D_{\mathrm{PPT}}(\rho_{\mathbf p})$, in ebits per copy, of a two-qubit Bell-diagonal state under completely PPT-preserving channels, as a function of its Bell probabilities?
 
-A channel $\Lambda_n:A^nB^n\to A'_nB'_n$ is completely PPT-preserving if
+Let $\mathbf p:=(p_I,p_X,p_Y,p_Z)$ be a probability vector indexed by the identity and the three Pauli matrices, with $p_\sigma\geq0$ and $\sum_\sigma p_\sigma=1$. Write $\ket{\Phi_2}:=(\ket{00}+\ket{11})/\sqrt{2}$ and $\Phi_2:=\ket{\Phi_2}\bra{\Phi_2}$. The state with Bell probabilities $\mathbf p$ is
 \begin{equation}
-  \Lambda_n\text{ is CPTP},\qquad
-  \Gamma_{B'_n}\circ\Lambda_n\circ\Gamma_{B^n}
-     \text{ is completely positive},
-  \label{eq:p4-complete-ppt}
+\rho_{\mathbf p}:=\sum_{\sigma\in\{I,X,Y,Z\}}p_\sigma(I\otimes\sigma)\Phi_2(I\otimes\sigma)^\dagger.
+\label{eq:p4-bell-diagonal-state}
 \end{equation}
-where $\Gamma$ is partial transposition on the indicated subsystem.
-Equation~\eqref{eq:p4-complete-ppt} requires PPT preservation also with
-arbitrary local ancillas.
-Write $D(\rho\|\tau)=\operatorname{Tr}\rho(\log_2\rho-\log_2\tau)$
-with the standard support convention, and define
+From $n$ independent copies of $\rho_{\mathbf p}$, Alice and Bob aim to distill $\lfloor nr\rfloor$ perfect Bell pairs. The supremum of yields $r$ for which the optimal trace-norm error of the entire output vanishes gives
 \begin{equation}
-  R(\rho):=\inf_{\tau\geq0,\,\|\tau^{\Gamma_B}\|_1\leq1}
-                  D(\rho\|\tau).
-  \label{eq:p4-rains-definition}
+\begin{aligned}
+D_{\mathrm{PPT}}(\rho_{\mathbf p})
+&:=\sup\Bigl\{r\geq0:\\
+&\quad\lim_{n\to\infty}\inf_{\Lambda_n\in\mathrm{PPT}}
+\bigl\lVert\Lambda_n(\rho_{\mathbf p}^{\otimes n})-
+\Phi_2^{\otimes\lfloor nr\rfloor}\bigr\rVert_1=0\Bigr\}.
+\end{aligned}
+\label{eq:p4-vanishing-error}
 \end{equation}
-For the state in Eq.~\eqref{eq:p4-bell-diagonal-state}, achievability of
-the Rains bound in Eq.~\eqref{eq:p4-rains-definition} means a sequence satisfying Eq.~\eqref{eq:p4-complete-ppt} and
-\begin{equation}
-  \liminf_{n\to\infty}\frac{\log_2 M_n}{n}
-      \geq R(\rho_{\mathbf p}),\qquad
-  \big\|\Lambda_n(\rho_{\mathbf p}^{\otimes n})
-             -\Phi_{M_n}\big\|_1\longrightarrow0,
-  \label{eq:p4-achievability}
-\end{equation}
-where $M_n$ is a positive integer and
-$\Phi_M:=M^{-1}\sum_{i,j=1}^M|ii\rangle\langle jj|$.
-Equation~\eqref{eq:p4-achievability} imposes no efficiency requirement on
-the construction.
+Here $\mathrm{PPT}$ denotes the completely PPT-preserving quantum channels from $n$ input qubits per party to $\lfloor nr\rfloor$ output qubits per party. For each channel $\Lambda_n$, the map $\Gamma_{\mathrm{out}}\circ\Lambda_n\circ\Gamma_{\mathrm{in}}$ must also be completely positive, where $\Gamma_{\mathrm{in}}$ and $\Gamma_{\mathrm{out}}$ denote partial transposition on Bob's input and output registers, respectively.
 
 \subsection*{Status}
 
@@ -58,79 +31,49 @@ Unsolved
 
 \subsection*{Source}
 
-Rains introduced the distillation framework and converse bound for
-completely PPT-preserving channels; this Bell-diagonal achievability question
-is an implicit specialization of that work
-\sourcecite{ref:p4-rains-1999}{Rai99},
-\sourcecite{ref:p4-rains-2001}{Rai01}.
-The operation class is explicitly the one in Definition 6 of
-Regula, Fang, Wang, and Gu \sourcecite{ref:p4-regula-et-al}{RFWG19}.
-This corrects the earlier, weaker requirement of preserving PPT input
-states without ancillary extensions.
+Rains introduced the PPT distillation bound and gave a semidefinite
+program for the optimal fidelity at each fixed block length
+\sourcecite{ref:p4-rains-1999}{Rai99}, \sourcecite{ref:p4-rains-2001}{Rai01}.
+The channel condition follows Definition 6 of Regula, Fang, Wang, and Gu
+\sourcecite{ref:p4-regula-et-al}{RFWG19}.
+Barber and Pirandola study the asymptotic rate for Bell-diagonal sources
+\sourcecite{ref:p4-barber-pirandola}{BP26}.
 
 \subsection*{Progress}
 
 \begin{itemize}
-  \item For the completely PPT-preserving operation class, Rains' converse is
+  \item If an entangled two-qubit Bell-diagonal state has a vanishing Bell
+probability, completely PPT-preserving channels attain its Rains bound.
+Writing $F=\max_\sigma p_\sigma$ and $h_2$ for the binary entropy in bits, the optimal vanishing-error
+distillation rate is
 \begin{equation}
-  D_{\mathrm{cPPT}}(\rho_{\mathbf p})\leq R(\rho_{\mathbf p}),
-  \label{eq:p4-rains-upper-bound}
+  D_{\mathrm{PPT}}(\rho_{\mathbf p})=1-h_2(F)
+  \qquad \bigl(F>1/2,\; p_\sigma=0\ \text{for some }\sigma\bigr).
+  \label{eq:p4-rank-deficient-rate}
 \end{equation}
-where $D_{\mathrm{cPPT}}$ is the supremum of asymptotically achievable
-distillation rates. Equation~\eqref{eq:p4-rains-upper-bound} gives the upper
-bound whose attainability is asked in Eq.~\eqref{eq:p4-achievability}
-\sourcecite{ref:p4-rains-1999}{Rai99},
-\sourcecite{ref:p4-rains-2001}{Rai01}.
+Barber and Pirandola construct protocols achieving every fixed rate below
+this value with vanishing error (Theorem 1(a) and Appendix C)
+\sourcecite{ref:p4-barber-pirandola}{BP26}.
 
-  \item For this state family, the Rains bound is additive. Let
-$p=\max_i p_i$ and $h_2(x)=-x\log_2x-(1-x)\log_2(1-x)$.
-If $p\leq1/2$, the state is PPT and the bound is zero. If $p>1/2$, let
-$\Phi$ be its largest Bell component, and let $\sigma$ have Bell
-probabilities $q_{\max}=1/2$ and $q_i=p_i/[2(1-p)]$ otherwise.
-This normalized state is PPT. Its relative-entropy supporting functional is
-$A=\rho_{\mathbf p}\sigma^{-1}=2(1-p)I+2(2p-1)\Phi$.
-The eigenvalues of $A^{\Gamma_B}$ are $1$ and $3-4p$, hence
-$\|A^{\Gamma_B}\|_\infty=1$ and
-$\operatorname{Tr}A\tau\leq1=\operatorname{Tr}A\sigma$ for every
-Rains-feasible $\tau$. This is the convex first-order optimality condition
-for $\sigma$. The same argument uses $A^{\otimes n}$ for every tensor
-power, since partial transpose and the operator norm are multiplicative.
-Consequently,
-\begin{equation}
-  R(\rho_{\mathbf p}^{\otimes n})
-   =E_{R,\mathrm{PPT}}(\rho_{\mathbf p}^{\otimes n})
-   =\begin{cases}0,&p\leq1/2,\\ n[1-h_2(p)],&p>1/2,
-     \end{cases}
-  \label{eq:p4-bell-value}
-\end{equation}
-where $E_{R,\mathrm{PPT}}$ minimizes $D$ over normalized PPT states.
-Equation~\eqref{eq:p4-bell-value} evaluates the converse but does not
-construct a completely PPT-preserving distillation protocol.
+  \item For entangled full-rank states ($F>1/2$ and all $p_\sigma>0$), Barber
+and Pirandola prove the strict inequality
+$D_{\mathrm{PPT}}(\rho_{\mathbf p})<1-h_2(F)$ (Theorem 1(b)).
+For $F\leq1/2$ the state is separable and its distillation rate is zero
+regardless of rank \sourcecite{ref:p4-barber-pirandola}{BP26}.
 
-  \item The weaker class of channels preserving PPT states without ancillary
-extensions is $\mathrm{PPTP}_+$ in Definition 7 of Regula, Fang, Wang,
-and Gu. Their Corollary 10, Eq.~(33), gives its distillation rate as
-$E_{R,\mathrm{PPT}}^\infty$, so Eq.~\eqref{eq:p4-bell-value} solves
-achievability for that weaker class
-\sourcecite{ref:p4-regula-et-al}{RFWG19}.
-The generalized quantum Stein lemma used in this result has a complete
-proof in Lami's Theorem 1 \sourcecite{ref:p4-lami}{Lam25}.
-For $p>1/2$ and $0<r<1-h_2(p)$, it supplies effects $0\leq T_n\leq I$
-with $\operatorname{Tr}T_n\rho_{\mathbf p}^{\otimes n}\to1$ and
-$\sup_{\omega\in\mathrm{PPT}}\operatorname{Tr}T_n\omega\leq1/M_n$,
-where $M_n=\lfloor2^{nr}\rfloor\geq2$ for sufficiently large $n$.
-An optimization-defined channel family is
-\begin{equation}
-  \Lambda_n(X)=\operatorname{Tr}(T_nX)\Phi_{M_n}
-   +\operatorname{Tr}[(I-T_n)X]
-        \frac{I-\Phi_{M_n}}{M_n^2-1}.
-  \label{eq:p4-weak-protocol}
-\end{equation}
-Each PPT input to Eq.~\eqref{eq:p4-weak-protocol} yields an isotropic state
-with maximally entangled weight at most $1/M_n$, so the map is
-PPT-state-preserving. Letting $r$ approach the value in
-Eq.~\eqref{eq:p4-bell-value} gives that asymptotic rate. This does not
-establish the complete PPT condition in Eq.~\eqref{eq:p4-complete-ppt}.
+  \item For the full-rank isotropic state with
+$\mathbf p=(3/4,1/12,1/12,1/12)$, Barber and Pirandola certify
+$0.18355862\leq D_{\rm PPT}(\rho_{\mathbf p})<0.188642407$
+ebits per input pair. A collective PPT protocol gives the lower bound.
+The Rains bound at the same state is $1-h_2(3/4)=0.1887218755\ldots$
+(Appendix G, Eq.~(G10)) \sourcecite{ref:p4-barber-pirandola}{BP26}.
+
+  \item Lami's Theorem 1 expresses vanishing-error PPT distillable
+entanglement as a regularized optimization over tensor powers. Evaluating
+that expression, or deriving matching achievable and converse rates,
+remains open for general entangled full-rank Bell probabilities
+\sourcecite{ref:p4-lami-distillation}{Lam26},
+\sourcecite{ref:p4-barber-pirandola}{BP26}.
 \end{itemize}
 
 \subsection*{References}
@@ -138,7 +81,7 @@ establish the complete PPT condition in Eq.~\eqref{eq:p4-complete-ppt}.
 \begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
   \footnotesize
   \item[\textup{[Rai99]}]\label{ref:p4-rains-1999}
-  E. M. Rains, ``An Improved Bound on Distillable Entanglement,''
+  E. M. Rains, ``Bound on Distillable Entanglement,''
   \emph{Physical Review A} \textbf{60}, 179--184 (1999).
   \newline
   \href{https://doi.org/10.1103/PhysRevA.60.179}{doi:10.1103/PhysRevA.60.179};
@@ -163,16 +106,35 @@ distillation beyond local operations and classical communication,”
 4454--4484 (2025).
 \href{https://doi.org/10.1109/TIT.2025.3543610}{doi:10.1109/TIT.2025.3543610};
 \href{https://arxiv.org/abs/2408.06410}{arXiv:2408.06410}.
+
+  \item[\textup{[BP26]}]\label{ref:p4-barber-pirandola}
+  M. Barber and S. Pirandola, “When does a noisy Bell pair attain the Rains bound?”
+Preprint (2026). arXiv:2611.33317.
+\href{https://arxiv.org/abs/2611.33317v1}{arXiv:2611.33317v1}.
+
+  \item[\textup{[Lam26]}]\label{ref:p4-lami-distillation}
+  L. Lami, “On PPT entanglement distillation.”
+Preprint (2026). arXiv:2610.12454v2.
+\href{https://arxiv.org/abs/2610.12454v2}{arXiv:2610.12454v2}.
+
+  \item[\textup{[WD16]}]\label{ref:p4-wang-duan}
+  X. Wang and R. Duan, ``Improved semidefinite programming upper bound on distillable entanglement,'' \emph{Physical Review A} \textbf{94}, 050301 (2016). \href{https://arxiv.org/abs/1601.07940}{arXiv:1601.07940}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The open question uses completely PPT-preserving channels as in Rains'
-framework. Its former PPT-state-preserving wording described a strictly
-larger class and is corrected explicitly here. The weaker-class result in
-Eq.~\eqref{eq:p4-weak-protocol} does not settle the intended stronger
-operation class. The zero-rate case $p\leq1/2$ is immediate; the remaining
-question concerns entangled full-rank Bell-diagonal states.
+The unknown quantity is the value of $D_{\mathrm{PPT}}(\rho_{\mathbf p})$ for general entangled full-rank Bell-diagonal states. The strict gap below the Rains bound resolves its attainability in this regime, but does not determine the distillation rate.
+
+The zero-error PPT rate is one ebit per copy for a Bell state and zero for every mixed Bell-diagonal state. In the mixed case, the uniform mixture over its occupied Bell labels is separable and has the same support. A channel producing a pure Bell pair exactly on finitely many copies would also produce it on copies of that separable mixture. The one-shot exact PPT program of Wang and Duan makes this support dependence explicit \sourcecite{ref:p4-wang-duan}{WD16}.
+
+For example, at $\mathbf p=(3/4,1/4,0,0)$ the vanishing-error rate in Eq.~\eqref{eq:p4-vanishing-error} is $1-h_2(3/4)\simeq0.1887$ ebits per copy, even though the zero-error rate is zero \sourcecite{ref:p4-barber-pirandola}{BP26}. The companion problem on the \href{https://qiqc-op.com/problem/op_c1fa4d3631c33896/}{PPT entanglement cost of two-qubit Bell-diagonal states} asks for the rate of the reverse conversion.
+
+For channels required to preserve PPT only on the input systems, the
+asymptotic rate is the regularized relative entropy of entanglement with
+respect to PPT states (Corollary 10 of
+\sourcecite{ref:p4-regula-et-al}{RFWG19} and the generalized quantum
+Stein lemma in \sourcecite{ref:p4-lami}{Lam25}). The channel condition in
+this problem also applies in the presence of ancillary systems.
 
 \subsection*{Field}
 

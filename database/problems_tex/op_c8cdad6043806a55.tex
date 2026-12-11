@@ -1,0 +1,64 @@
+% Problem record op_c8cdad6043806a55. This TeX file is derived from
+% database/problems_json/op_c8cdad6043806a55.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Zero capacities and antidegradability for qubit channels}
+\label{sec:op_c8cdad6043806a55}
+
+\paragraph{Problem.}
+For a qubit channel $\mathcal N:M_2(\mathbb C)\to M_2(\mathbb C)$, consider the two implications
+\begin{equation}
+\begin{aligned}
+Q(\mathcal N)=0&\quad\Longrightarrow\quad\mathcal N\text{ is antidegradable},\\
+P(\mathcal N)=0&\quad\Longrightarrow\quad\mathcal N\text{ is antidegradable}.
+\end{aligned}
+\label{eq:p37-implications}
+\end{equation}
+Here $Q(\mathcal N)$ is the unassisted quantum capacity and $P(\mathcal N)$ is the unassisted private classical capacity. A channel is antidegradable if its environment can simulate the receiver's output by a quantum channel.
+
+Which of these implications hold for every qubit channel?
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+The quantum-capacity implication is Problem C16 in Open Quantum Problems \sourcecite{ref:p37-oqp26}{OQP26}. The private-capacity implication asks for the corresponding characterization of zero private capacity.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The classification of qubit channels with two Kraus operators settles both implications in that class \sourcecite{ref:p37-wpg07}{WPG07}. A counterexample for a qubit input and a qubit output would require Choi rank three or four.
+
+  \item Zhu and Wang construct a qutrit channel that has $Q=P=0$ and is not antidegradable \sourcecite{ref:p37-zw26}{ZW26}. This leaves the qubit case open.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[OQP26]}]\label{ref:p37-oqp26}
+  Open Quantum Problems, ``Zero quantum capacity of qubit channels beyond antidegradability,'' Problem C16. \href{https://openquantumproblems.com/p/C16}{Catalog entry}.
+
+  \item[\textup{[WPG07]}]\label{ref:p37-wpg07}
+  M. M. Wolf and D. Pérez-García, ``Quantum capacities of channels with small environment,'' \emph{Physical Review A} \textbf{75}, 012303 (2007). \href{https://arxiv.org/abs/quant-ph/0607070}{arXiv:quant-ph/0607070}.
+
+  \item[\textup{[ZW26]}]\label{ref:p37-zw26}
+  C. Zhu and X. Wang, ``Quantum incapacity from observable shadows,'' preprint (2026). \href{https://arxiv.org/abs/2607.24693}{arXiv:2607.24693}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+Since $Q(\mathcal N)\leq P(\mathcal N)$, a positive answer to the quantum-capacity implication gives a positive answer to the private-capacity implication as well. A qubit channel with $Q=0$ and $P>0$ would refute only the quantum-capacity implication.
+
+\subsection*{Field}
+
+Quantum Information Theory
+
+\subsection*{Topic}
+
+Channel degradability; Quantum capacity; Private capacity; Quantum channel structure
+
+\subsection*{ID}
+
+\texttt{op\_c8cdad6043806a55}

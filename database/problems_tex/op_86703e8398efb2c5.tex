@@ -1,0 +1,56 @@
+% Problem record op_86703e8398efb2c5. This TeX file is derived from
+% database/problems_json/op_86703e8398efb2c5.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Does local entanglement annihilation at every tensor power imply entanglement breaking?}
+\label{sec:op_86703e8398efb2c5}
+
+\paragraph{Problem.}
+Must a finite-dimensional quantum channel $\mathcal N:A\to B$ be entanglement breaking if applying it to every subsystem always leaves the outputs fully separable?
+
+More precisely, suppose that for every integer $n\geq2$ and every state $\rho$ on $A^{\otimes n}$ we have
+\begin{equation}
+\mathcal N^{\otimes n}(\rho)\in\mathsf{SEP}(B_1:\cdots:B_n),\qquad B_i\simeq B.
+\label{eq:p41-separability}
+\end{equation}
+Here $\mathsf{SEP}(B_1:\cdots:B_n)$ is the set of states fully separable across all $n$ output systems. The conclusion would mean that $(\operatorname{id}_R\otimes\mathcal N)(\tau_{RA})$ is separable across $R:B$ for every finite reference $R$ and every input state $\tau_{RA}$.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Moravčíková and Ziman introduce the hierarchy of locally entanglement-annihilating channels \sourcecite{ref:p41-mz10}{MZ10}. Christandl, Müller-Hermes and Wolf discuss its all-powers version in Section III.5 \sourcecite{ref:p41-cmw19}{CMW19}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Lemma III.2 of Christandl, Müller-Hermes and Wolf proves that an all-powers locally entanglement-annihilating channel is entanglement breaking whenever its input or output is a qubit \sourcecite{ref:p41-cmw19}{CMW19}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[MZ10]}]\label{ref:p41-mz10}
+  L. Moravčíková and M. Ziman, ``Entanglement-annihilating and entanglement-breaking channels,'' \emph{Journal of Physics A: Mathematical and Theoretical} \textbf{43}, 275306 (2010). \href{https://arxiv.org/abs/1006.2502}{arXiv:1006.2502}.
+
+  \item[\textup{[CMW19]}]\label{ref:p41-cmw19}
+  M. Christandl, A. Müller-Hermes and M. M. Wolf, ``When do composed maps become entanglement breaking?,'' \emph{Annales Henri Poincaré} \textbf{20}, 2295--2322 (2019). \href{https://arxiv.org/abs/1807.01266}{arXiv:1807.01266}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The unresolved case has input and output dimensions at least three. Equation~\eqref{eq:p41-separability} tests inputs on which every factor passes through the channel. Entanglement breaking tests separability from a reference on which the channel does not act.
+
+\subsection*{Field}
+
+Quantum Information Theory
+
+\subsection*{Topic}
+
+Quantum channel structure; Quantum separability
+
+\subsection*{ID}
+
+\texttt{op\_86703e8398efb2c5}

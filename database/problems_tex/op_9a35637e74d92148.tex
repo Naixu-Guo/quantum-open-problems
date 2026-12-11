@@ -1,0 +1,56 @@
+% Problem record op_9a35637e74d92148. This TeX file is derived from
+% database/problems_json/op_9a35637e74d92148.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{An untrusted repeater from individually undistillable links}
+\label{sec:op_9a35637e74d92148}
+
+\paragraph{Problem.}
+Can Alice and Bob generate secret key at a positive asymptotic rate through an untrusted repeater if neither link has distillable entanglement?
+
+Let $\rho_{AC_1}$ and $\sigma_{C_2B}$ be two different finite-dimensional link states satisfying
+\begin{equation}
+E_D^{A:C_1}(\rho)=E_D^{C_2:B}(\sigma)=0.
+\label{eq:p38-links}
+\end{equation}
+Here $E_D$ allows two-way LOCC across the indicated cut. Alice, Charlie, and Bob may perform three-party LOCC on independent copies of $\rho_{AC_1}\otimes\sigma_{C_2B}$. The rate is measured per input pair, and the key must be secret from Charlie's final registers, the public transcript, and the external purifying system.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+The question asks whether individual link undistillability suffices for the repeater obstruction proved under joint undistillability by Blakaj, Theurer and Horodecki \sourcecite{ref:p38-bht26}{BHT26}. The untrusted quantum key repeater was studied by Bäuml and coauthors \sourcecite{ref:p38-bchw15}{BCHW15}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Blakaj, Theurer and Horodecki show in a preprint that the repeater rate vanishes if $E_D^{AB:C_1C_2}(\rho\otimes\sigma)=0$. Their theorem rules out every pair of PPT link states \sourcecite{ref:p38-bht26}{BHT26}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[BHT26]}]\label{ref:p38-bht26}
+  V. Blakaj, T. Theurer and K. Horodecki, ``Secret key cannot be repeated through jointly undistillable states,'' preprint (2026). \href{https://arxiv.org/abs/2611.37916}{arXiv:2611.37916}.
+
+  \item[\textup{[BCHW15]}]\label{ref:p38-bchw15}
+  S. Bäuml, M. Christandl, K. Horodecki and A. Winter, ``Limitations on quantum key repeaters,'' \emph{Nature Communications} \textbf{6}, 6908 (2015). \href{https://doi.org/10.1038/ncomms7908}{doi:10.1038/ncomms7908}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The hypothesis in Eq.~\eqref{eq:p38-links} concerns each link separately. A positive example would therefore have to permit entanglement distillation across $AB:C_1C_2$ when Alice and Bob are regarded as one party \sourcecite{ref:p38-bht26}{BHT26}.
+
+\subsection*{Field}
+
+Quantum Information Theory; Cryptography
+
+\subsection*{Topic}
+
+Secret-key distillation; Bound entanglement; Entanglement distillation; Local operations and classical communication
+
+\subsection*{ID}
+
+\texttt{op\_9a35637e74d92148}

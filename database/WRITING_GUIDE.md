@@ -16,6 +16,14 @@ JSON escaping, TeX imports, and synchronization.
 
 ## Problem statements and notation
 
+- Each problem statement must ask exactly one clearly defined mathematical
+  question, stated once. Do not bundle independent questions or subquestions
+  into the same statement, even when they concern the same state or quantity.
+- Give definitions, equivalent formulations, and success criteria declaratively
+  rather than repeating the question in additional interrogative sentences.
+  Distinct targets, such as asymptotic growth and separate finite-copy values,
+  must not be combined as requests in one statement. Flag existing bundled
+  questions for review without silently dropping unresolved parts.
 - Begin with the open question in one direct sentence, then give only the
   definitions and notation needed to make it precise. State domains,
   hypotheses, parameter ranges, and quantifier order explicitly.
@@ -35,13 +43,16 @@ JSON escaping, TeX imports, and synchronization.
   renders as $\mathsf{BQP}$.
 - Use explicit norm delimiters, such as `$\lVert A\rVert_\infty$` for
   $\lVert A\rVert_\infty$.
-- Use $\ket{...}$ and $\bra{...}$ for quantum state vectors.
-- Use $:=$ for definitions.
+- Use the forms `$\ket{\psi}$` and `$\bra{\psi}$` for quantum state vectors.
+- Use literal `$:=$` for definitions in TeX and Markdown mathematics.
 - For one-sided limits of real variables, use $x \to a^+$ or $x \to a^-$.
   When an existing arrow encodes monotone convergence, retain the monotonicity
   explicitly in the hypotheses or prose.
 - Use standard TeX commands and write named operators with `\operatorname`,
   as in `\operatorname{tr}` and `\operatorname{supp}`.
+- Both `\operatorname{tr}` and `\operatorname{Tr}` are allowed for traces
+  and partial traces, as in $\operatorname{tr}(\rho)$ and
+  $\operatorname{Tr}_B(\rho_{AB})$.
 - Use $\succ$, $\succeq$, $\prec$, and $\preceq$ for the Löwner order
   on Hermitian matrices of the same size. The relation $A\succeq B$ means
   that $A-B$ is positive semidefinite, and $A\succ B$ means that $A-B$ is
@@ -56,19 +67,30 @@ JSON escaping, TeX imports, and synchronization.
   numerical values when revising an existing item.
 - Always use $\arctan$, $\arcsin$, $\arccos$, and so on for the inverse
   trigonometric functions.
-
+- Use $\subseteq$ for inclusion and $\subsetneq$ for strict inclusion.
+- Write inner products as `$\langle\phi|\psi\rangle$` and outer products as
+  `$\ket{\psi}\bra{\phi}$`.
+- Use $\varepsilon$ in preference to $\epsilon$.
+- Prefer $\rho$ to $\varrho$ and $\ell$ to $l$ when the notation is
+  unambiguous.
+- Write vectors as $\mathbf{x}$ or $\boldsymbol{\alpha}$ using `\mathbf`
+  or `\boldsymbol`.
 
 ## Displayed equations and labels
 
 - Number every displayed equation with `\begin{equation}...\end{equation}`
-  and assign a unique `\label{eq:...}`. Cite every display in the surrounding
-  prose with `\eqref`. Check the numbering, labels, and references of every
-  display during review.
+  and assign a unique `\label{eq:...}`. Integrate the display grammatically
+  into the surrounding sentence, with punctuation that follows the sentence.
+  Do not end the introduction just to put the equation in a separate sentence.
+- Use `\eqref` only when a cross-reference helps the reader. A displayed
+  equation does not need to be cited merely because it is numbered. Refer to
+  equations after they appear; use a forward reference only when essential.
+  Check numbering, labels, and any references during review.
 - Labels are local to a record. Use a prefix unique to the record, such as
   `eq:a1b2-trace`, and use the same prefix for reference labels.
 
 ```latex
-The state $\rho$ satisfies Eq.~\eqref{eq:a1b2-trace}.
+The density operator $\rho$ satisfies
 \begin{equation}
   \operatorname{Tr}(\rho)=1.
   \label{eq:a1b2-trace}
@@ -153,15 +175,17 @@ loader script. Enable dollar-delimited inline mathematics with
 `inlineMath: [["$", "$"]]`. Use numbered, labeled equation environments and
 configure `tags: "ams"` when MathJax assigns the equation numbers. Make the
 notation commands used by the item, including `\ket` and `\bra`, available
-through its MathJax setup. Check inline formulas, displayed equations, and
-equation references in the browser.
+through its MathJax setup. Use literal `$:=$` so definitions render without
+an extra macro. Check inline formulas, displayed equations, and equation
+references in the browser for parser errors and undefined commands, which
+can appear in red.
 
 ## Checking edits
 
 The build checks record structure, JSON/TeX agreement, citation targets, and
 labels in numbered equation environments. Manual review also covers the
-notation rules in this guide, references to every display, and browser
-mathematics rendering.
+notation rules in this guide, sentence flow around displays, useful equation
+references, and browser mathematics rendering.
 
 Follow the [record synchronization](../CONTRIBUTING.md#record-format) and
 [ledger export](../CONTRIBUTING.md#metadata-and-main-exports) workflows after
