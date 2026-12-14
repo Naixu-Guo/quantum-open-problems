@@ -27,44 +27,16 @@ independent commuting Hermitian Pauli operators.  For a fixed approximation erro
   \left\lVert |\phi\rangle-|\psi\rangle\right\rVert_2\leq\delta\right\},
   \label{eq:srtk-approx-def}
 \end{equation}
-where the approximating vector need not be normalized. A second unresolved
-part of the problem is whether constant-error approximate rank is
-exponential: for example, do constants $c>0$ and $n_0$ exist such that
+where the approximating vector need not be normalized.
+
+The exact rank in Eq.~\eqref{eq:srtk-rank-def} permits arbitrary complex coefficients.
+For the state in Eq.~\eqref{eq:srtk-t-state}, the fixed-error counterpart asks whether Eq.~\eqref{eq:srtk-approx-def} satisfies the following bound for some constant $c>0$.
 \begin{equation}
   \chi_{0.01}\bigl(|T\rangle^{\otimes n}\bigr)\geq 2^{cn}
-  \qquad\text{for every }n\geq n_0?
+  \quad\text{for all sufficiently large }n.
   \label{eq:srtk-approx-exp}
 \end{equation}
-Even an unconditional super-polynomial lower bound would be a major advance.
-This approximate-rank target is recorded with the exact-rank question because
-the two concern the same state family and decomposition measure; neither one
-currently has a super-polynomial lower bound
-\sourcecite{ref:srtk-mt24}{MT24}\sourcecite{ref:srtk-ks25}{KS26}.
-
-Which of the two alternatives holds for
-$\chi\bigl(|T\rangle^{\otimes n}\bigr)$: does there exist a constant $k$
-with $\chi\bigl(|T\rangle^{\otimes n}\bigr) \le n^{k}$ for all sufficiently large $n$, or is
-$\chi\bigl(|T\rangle^{\otimes n}\bigr)$ not bounded by any polynomial in
-$n$?  The best current bounds are
-\begin{equation}
-  \Omega\!\left(\frac{n^{2}}{\operatorname{polylog} n}\right) \le
-  \chi\bigl(|T\rangle^{\otimes n}\bigr) \le O\bigl(2^{\alpha n}\bigr),
-  \qquad \alpha = \tfrac{1}{4}\log_{2} 3 \le 0.3963,
-  \label{eq:srtk-bounds}
-\end{equation}
-which leave both alternatives open.  A sharper sub-question is whether the
-exponential rate $\gamma = \lim_{n\to\infty} \frac{1}{n}\log_{2}
-\chi\bigl(|T\rangle^{\otimes n}\bigr)$, which exists by sub-multiplicativity
-of the rank under tensor product and Fekete's lemma, is strictly positive,
-since Eq.~\eqref{eq:srtk-bounds} only pins $\gamma$ to the interval
-$[0, 0.3963]$.  The small-copy frontier of the quantity in
-Eq.~\eqref{eq:srtk-rank-def} on copies of the state in
-Eq.~\eqref{eq:srtk-t-state} is also open: the exact values are known at two, three, and four copies, while at five
-through seven copies only the following upper bounds are known,
-$\chi\bigl(|T\rangle^{\otimes 5}\bigr) \le 6$,
-$\chi\bigl(|T\rangle^{\otimes 6}\bigr) \le 6$, and
-$\chi\bigl(|T\rangle^{\otimes 7}\bigr) \le 12$; determine the exact values
-at $n = 5$, $6$, and $7$.
+The finite-copy part asks for the exact ranks at $n=5,6,7$.
 
 \subsection*{Status}
 
@@ -72,55 +44,30 @@ Unsolved
 
 \subsection*{Source}
 
-Bravyi, Smith, and Smolin introduced the quantity
-$\chi\bigl(|T\rangle^{\otimes n}\bigr)$ and its use for classical
-simulation, explicitly posed its asymptotic scaling, observed that
-super-polynomial growth follows assuming universal quantum computation
-cannot be simulated classically in polynomial time, proved only an
-$\Omega(\sqrt{n}\,)$ lower bound while stating that they were unable to
-derive an unconditional super-polynomial one, and conjectured
-$\chi\bigl(|T\rangle^{\otimes n}\bigr) \ge 2^{\Omega(n)}$
-\sourcecite{ref:srtk-bss16}{BSS16}; Bravyi, Browne, Calpin, Campbell,
-Gosset, and Howard sharpened the question to its polynomial-or-not form,
-stating that polynomial scaling of the exact or approximate stabilizer
-rank would entail complexity-theoretic heresies such as
-$\mathsf{BQP} = \mathsf{BPP}$ or $\mathsf{P} = \mathsf{NP}$, and that no
-techniques are known for proving unconditional super-polynomial lower
-bounds \sourcecite{ref:srtk-bbc19}{BBC+19}.  The constant-error approximate-rank formulation and its current quadratic-up-to-logarithms lower bound are documented by Mehraban and Tahmasbi and retained as open after the later Barnes--Wall analysis \sourcecite{ref:srtk-mt24}{MT24}\sourcecite{ref:srtk-ks25}{KS26}.
+Bravyi, Smith and Smolin conjectured exponential growth of the exact rank \sourcecite{ref:srtk-bss16}{BSS16}.
+Bravyi and coauthors asked whether a polynomial bound is possible \sourcecite{ref:srtk-bbc19}{BBC+19}.
+Mehraban and Tahmasbi study the fixed-error version \sourcecite{ref:srtk-mt24}{MT24}.
+Qassim, Pashayan and Gosset tabulate finite-copy bounds \sourcecite{ref:srtk-qpg21}{QPG21}.
 
 \subsection*{Progress}
 
 \begin{itemize}
-  \item Bravyi, Smith, and Smolin introduced low-rank stabilizer decompositions
-  of magic-state tensor powers for classical simulation and proved an
-  $\Omega(\sqrt{n}\,)$ lower bound on the exact stabilizer rank of tensor
-  powers of a single-qubit magic state, finding
-  $\chi\bigl(|T\rangle^{\otimes 6}\bigr) = 7$ numerically, a value
-  conjectured optimal \sourcecite{ref:srtk-bss16}{BSS16}; the sampling algorithm of Bravyi and
-  Gosset for circuits dominated by Clifford gates had used approximate
-  stabilizer decompositions \sourcecite{ref:srtk-bg16}{BG16}.
+  \item Bravyi, Smith and Smolin proved an $\Omega(\sqrt n)$ lower bound on exact stabilizer rank.
+For six copies they found a decomposition with seven terms and conjectured it was optimal \sourcecite{ref:srtk-bss16}{BSS16}.
+Bravyi and Gosset used approximate stabilizer decompositions to simulate circuits dominated by Clifford gates \sourcecite{ref:srtk-bg16}{BG16}.
 
-  \item Bravyi, Browne, Calpin, Campbell, Gosset, and Howard developed the theory
-  of exact and approximate stabilizer rank; the exact values are known at two, three, and four copies, while at five
-  through seven copies only upper bounds are known, namely
-  $\chi\bigl(|T\rangle^{\otimes 5}\bigr) \le 6$,
-  $\chi\bigl(|T\rangle^{\otimes 6}\bigr) \le 6$, and
-  $\chi\bigl(|T\rangle^{\otimes 7}\bigr) \le 12$ as tabulated by Qassim,
-  Pashayan, and Gosset, and no finite set of copy counts can settle the
-  asymptotic growth in either direction
-  \sourcecite{ref:srtk-bbc19}{BBC+19},
-  \sourcecite{ref:srtk-qpg21}{QPG21}.
+  \item Bravyi and coauthors developed the theory of exact and approximate stabilizer rank \sourcecite{ref:srtk-bbc19}{BBC+19}.
+Qassim, Pashayan and Gosset give upper bounds of $6$, $6$ and $12$ for five, six and seven copies respectively \sourcecite{ref:srtk-qpg21}{QPG21}.
 
-  \item The upper bound in Eq.~\eqref{eq:srtk-bounds} is due to Qassim, Pashayan,
-  and Gosset: entangled six-qubit magic cat states of stabilizer rank
-  exactly $3$ give $\chi\bigl(|T\rangle^{\otimes n}\bigr) \le
-  O\bigl(2^{\alpha n}\bigr)$, with the exponent attained only in the limit
-  of an infinitely long chain of contracted cat states, improving the previous
-  $\chi\bigl(|T\rangle^{\otimes 12}\bigr) \le 47$, that is $\alpha \le
-  0.463$, of Kocia \sourcecite{ref:srtk-koc20}{Koc20}, and disproving the
-  conjectured value $7$ at six copies by showing
-  $\chi\bigl(|T\rangle^{\otimes 6}\bigr) \le 6$
-  \sourcecite{ref:srtk-qpg21}{QPG21}.
+  \item The magic cat state construction of Qassim, Pashayan and Gosset gives
+\begin{equation}
+  \chi\bigl(|T\rangle^{\otimes n}\bigr) = O\bigl(2^{\alpha n}\bigr),
+  \qquad \alpha=\tfrac14\log_2 3 .
+  \label{eq:srtk-bounds}
+\end{equation}
+The exponent in Eq.~\eqref{eq:srtk-bounds} uses a chain of six-qubit magic cat states of rank three \sourcecite{ref:srtk-qpg21}{QPG21}.
+It improves the exponent $\tfrac1{12}\log_2 47$ from Kocia's twelve-copy decomposition \sourcecite{ref:srtk-koc20}{Koc20}.
+The six-copy upper bound of six also rules out the earlier conjectured value of seven \sourcecite{ref:srtk-qpg21}{QPG21}.
 
   \item Peleg, Shpilka, and Volk proved an $\Omega(n)$ lower bound on the exact
   stabilizer rank of tensor powers of single-qubit magic states, improving
@@ -134,19 +81,10 @@ bounds \sourcecite{ref:srtk-bbc19}{BBC+19}.  The constant-error approximate-rank
   new techniques of Lovitz and Steffan
   \sourcecite{ref:srtk-ls22}{LS22}.
 
-  \item Mehraban and Tahmasbi proved $\chi_{\delta}\bigl(|T\rangle^{\otimes
-  m}\bigr) = \Omega\bigl((1-\delta^{2})^{2} m^{2}/\operatorname{polylog}
-  m\bigr)$ for every $0 < \delta < 1$, where $\chi_{\delta}(\psi)$ is the
-  least stabilizer rank of a pure state within $2$-norm distance $\delta$
-  of $|\psi\rangle$; fixing any constant $\delta$ and using the
-  monotonicity $\chi \ge \chi_{\delta}$ yields the lower bound in
-  Eq.~\eqref{eq:srtk-bounds}, the only super-linear technique known.  They
-  further show that polynomial exact rank would imply
-  $\mathsf{P}^{\#\mathsf{P}} \subseteq \mathsf{P}/\mathsf{poly}$
-  (Theorem~1.6), give a conditional super-polynomial approximate-rank bound
-  under average-case $\#\mathsf{P}$-hardness (Theorem~1.11), and prove that
-  a quadratic approximate bound alone cannot yield super-quadratic exact
-  bounds in general (Lemma~A.5) \sourcecite{ref:srtk-mt24}{MT24}.
+  \item Mehraban and Tahmasbi obtained $\chi_\delta(|T\rangle^{\otimes n})=\Omega((1-\delta^2)^2n^2/\operatorname{polylog} n)$ for $0<\delta<1$.
+Their Theorem~1.6 derives $\mathsf{P}^{\#\mathsf{P}}\subseteq\mathsf{P}/\mathsf{poly}$ from polynomial exact rank.
+Theorem~1.11 gives a conditional superpolynomial approximate-rank bound under average-case $\#\mathsf{P}$ hardness.
+Lemma~A.5 explains the limitation of using a quadratic approximate-rank bound alone to derive stronger exact bounds \sourcecite{ref:srtk-mt24}{MT24}.
 
   \item Kalra and Sinha proved the first quantitative lower bound on the
   stabilizer fidelity as a function of stabilizer rank, via Barnes-Wall
@@ -169,6 +107,20 @@ bounds \sourcecite{ref:srtk-bbc19}{BBC+19}.  The constant-error approximate-rank
   Eq.~\eqref{eq:srtk-bounds}, and an exhaustive search there rigorously
   confirms $\chi\bigl(|T\rangle^{\otimes 4}\bigr) = 4$, so neither side
   of the qubit question moves \sourcecite{ref:srtk-lr26}{LR26}.
+
+  \item Liu and Zhou report $\chi(|T\rangle^{\otimes n})\geq 2^{n/384}$ for all $n\geq1$ in Theorem~1 of their preprint \sourcecite{ref:srtk-lz26}{LZ26}.
+Their proof uses the planar spectral point result stated there as Theorem~A.
+Under their Theorems~B and~C, Proposition~A.1 gives the stronger exponent $0.0656$ for products of pure non-stabilizer states, including these tensor powers.
+
+  \item Lu and Ding's preprint obtains
+\begin{equation}
+  \chi_\delta(|T\rangle^{\otimes n})
+  \geq (1-\delta^2)\,2^{561n/162500},\qquad 0\leq\delta<1,
+  \label{eq:srtk-lu-ding}
+\end{equation}
+under the planar spectral properties and correlation inequality specified in External Input~2.1 of \sourcecite{ref:srtk-ld26}{LD26}.
+Their Theorem~1.1 uses Euclidean distance and allows an unnormalized approximant.
+With those inputs, Eq.~\eqref{eq:srtk-lu-ding} implies Eq.~\eqref{eq:srtk-approx-exp} for every $0<c<561/162500$.
 \end{itemize}
 
 \subsection*{References}
@@ -236,46 +188,28 @@ bounds \sourcecite{ref:srtk-bbc19}{BBC+19}.  The constant-error approximate-rank
   F. Labib and V. Russo, ``Stabilizer rank bounds for magic-state
   orbits,'' \href{https://arxiv.org/abs/2605.28586}{arXiv:2605.28586}
   (2026).
+
+  \item[\textup{[LZ26]}]\label{ref:srtk-lz26}
+  Yinchen Liu and Huanyi Zhou, \emph{Exponential lower bounds on exact stabilizer rank of magic states}. Preprint (2026). \href{https://arxiv.org/abs/2612.02236v1}{arXiv:2612.02236v1}.
+
+  \item[\textup{[LD26]}]\label{ref:srtk-ld26}
+  Y. Lu and X. Ding, \emph{An exponential lower bound on the approximate stabilizer rank of T-state powers}.
+Preprint (2026). Hexagon:2612.01599v1.
+\href{https://hexagonmath.org/2612.01599v1}{Hexagon}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-Both the exact and fixed-error approximate asymptotic questions remain unresolved. The strongest unconditional lower bound for constant approximation error is quadratic up to polylogarithmic factors, far below exponential. The exact-rank problem likewise has neither a polynomial upper bound nor a super-polynomial lower bound. These questions concern the length of stabilizer decompositions; by themselves they do not establish lower bounds against every classical simulation method.
+The exponential bound reported in \sourcecite{ref:srtk-lz26}{LZ26} excludes polynomial exact rank under its stated inputs.
+Submultiplicativity gives a limiting exponent $\gamma=\lim_{n\to\infty}n^{-1}\log_2\chi(|T\rangle^{\otimes n})$.
+Theorem~1 of \sourcecite{ref:srtk-lz26}{LZ26} and Eq.~\eqref{eq:srtk-bounds} give $1/384\leq\gamma\leq\tfrac14\log_2 3$ under Theorem~A.
+A lower bound on exact rank alone gives no such lower bound at fixed positive error, since $\chi_\delta\leq\chi$.
+The fixed-error result in \sourcecite{ref:srtk-ld26}{LD26} uses an additional correlation inequality.
 
-What remains unresolved is the alternative itself: neither an $n^{O(1)}$
-upper bound nor a super-polynomial lower bound on
-$\chi\bigl(|T\rangle^{\otimes n}\bigr)$ is known, and the two sides of
-Eq.~\eqref{eq:srtk-bounds} have stood since 2021 and 2024 respectively.
-A polynomial upper bound established merely as a rank statement would
-not by itself give a uniform simulation: a bound on $\chi$ does not
-construct a stabilizer decomposition of $|T\rangle^{\otimes m}$ or compute
-its coefficients, and by gadgetizing every T gate through state injection
-into a Clifford circuit acting on $|T\rangle^{\otimes m}$ with the
-decomposition supplied as polynomial advice, Theorem~1.6 of
-\sourcecite{ref:srtk-mt24}{MT24} draws from such a bound only the
-nonuniform consequence
-$\mathsf{P}^{\#\mathsf{P}} \subseteq \mathsf{P}/\mathsf{poly}$, so it is
-believed false.  A polynomial-time classical strong-simulation algorithm
-for all Clifford+T circuits with polynomially many T gates would need the
-additional hypothesis that some polynomial-length decomposition of
-$|T\rangle^{\otimes m}$ can be constructed, with coefficients computable
-to the required precision, in polynomial time, as the explicit cat-state
-constructions behind Eq.~\eqref{eq:srtk-bounds} can be.  Settling the super-polynomial alternative requires a lower bound that
-rules out $\chi\bigl(|T\rangle^{\otimes n}\bigr) \le n^{k}$ for every
-constant $k$; a bound of one fixed exponent, such as $n^{2+\varepsilon}$
-for some $\varepsilon > 0$, would improve the current
-$\Omega\bigl(n^{2}/\operatorname{polylog} n\bigr)$ but is still polynomial
-and would leave the alternative open.  A genuinely super-polynomial lower
-bound would be the first unconditional bound beyond the
-$\Omega\bigl(n^{2}/\operatorname{polylog} n\bigr)$ level, since the
-direct methods of Peleg, Shpilka, and Volk, Labib, and Lovitz and Steffan
-stop at linear and a quadratic approximate bound alone cannot give
-super-quadratic exact bounds in general.  Constant-factor improvements ---
-a smaller $\alpha$ in Eq.~\eqref{eq:srtk-bounds}, sharpening the lower
-bound to $\Omega(n^{2})$, or new small-$n$ exact values --- do not settle
-the question.  The zoo's record ``\href{https://qiqc-op.com/problem/op_a64dc63d6ae49127/}{Universal purification with classically simulable operations}'' shares the boundary between stabilizer and magic
-resources but asks a dynamical resource-conversion question about
-purification fidelity, not a state-decomposition question.
+Neither asymptotic bound determines the exact ranks at five through seven copies.
+The \href{https://qiqc-op.com/problem/op_84f38f4f069ab69b/}{symmetric subspace problem} asks for a common stabilizer span over all single-qubit states.
+The \href{https://qiqc-op.com/problem/op_a64dc63d6ae49127/}{universal purification problem} concerns purification fidelity.
+Rank lower bounds constrain the length of decompositions and do not by themselves exclude other classical simulation methods.
 
 \subsection*{Field}
 

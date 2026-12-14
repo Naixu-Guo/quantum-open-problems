@@ -1,11 +1,11 @@
 % Problem record op_953280faa99bec1d. This TeX file is derived from
 % database/problems_json/op_953280faa99bec1d.json by scripts/sync-tex.mjs; edit the JSON record
 % and rerun the script rather than editing this file.
-\section{Optimal threshold for qutrit Strange-state distillation}
+\section{Qutrit magic-distillation thresholds beyond the ternary Golay code}
 \label{sec:op_953280faa99bec1d}
 
 \paragraph{Problem.}
-Determine the supremal depolarizing-noise threshold $\varepsilon_{\mathrm{opt}}$ for distilling qutrit Strange states with finite stabilizer-code protocols.
+Does any finite qutrit stabilizer-code protocol distill depolarized Strange states above the threshold of the ternary Golay code?
 
 Let
 \begin{equation}
@@ -23,14 +23,9 @@ Let $\mathcal C_{\mathrm{fin}}$ be the class of finite $n$-to-$1$ qutrit stabili
   \text{ for every }0<\varepsilon<a\right\},
   \label{eq:9532-2}
 \end{equation}
-requiring nonzero acceptance probability at every finite iteration. Each threshold in Eq.~\eqref{eq:9532-2} is obtained by repeating one fixed protocol. The quantity to determine is
-\begin{equation}
-  \varepsilon_{\mathrm{opt}}:=
-  \sup_{\mathcal P\in\mathcal C_{\mathrm{fin}}}
-      \varepsilon_*(\mathcal P).
-  \label{eq:9532-optimal}
-\end{equation}
-The supremum in Eq.~\eqref{eq:9532-optimal} need not be attained by a single finite code. Lower bounds may come from one code or from a sequence of finite codes whose thresholds approach the optimal value.
+requiring nonzero acceptance probability at every finite iteration. Each threshold in Eq.~\eqref{eq:9532-2} is obtained by repeating one fixed protocol.
+Write $\varepsilon_G=\varepsilon_*(\mathcal P_G)\approx0.38715$ for the threshold of the $[[11,1,5]]_3$ ternary Golay protocol.
+A positive answer requires one $\mathcal P\in\mathcal C_{\mathrm{fin}}$ with $\varepsilon_*(\mathcal P)>\varepsilon_G$.
 
 \subsection*{Status}
 
@@ -38,12 +33,18 @@ Unsolved
 
 \subsection*{Source}
 
-Prakash asks for Strange-state distillation codes with thresholds above the ternary Golay benchmark and for a sequence approaching the Wigner-positivity boundary \sourcecite{ref:9532-prakash20}{Prakash20}, Section~7. Prakash and Singhal retain the best-attainable-threshold question \sourcecite{ref:9532-prakash26}{Prakash26}, Introduction and Section~V. Equation~\eqref{eq:9532-optimal} formulates these questions as an optimization over finite stabilizer-code protocols.
+Prakash asks for Strange-state distillation codes with thresholds above the ternary Golay benchmark and for a sequence approaching the Wigner-positivity boundary \sourcecite{ref:9532-prakash20}{Prakash20}, Section~7. Prakash and Singhal retain the best-attainable-threshold question \sourcecite{ref:9532-prakash26}{Prakash26}, Introduction and Section~V.
 
 \subsection*{Progress}
 
 \begin{itemize}
-  \item The $[[11,1,5]]_3$ ternary Golay protocol $\mathcal P_G$ distills Strange states with cubic suppression of small depolarizing noise. Its threshold is $\varepsilon_G:=\varepsilon_*(\mathcal P_G)\approx0.38715$, giving an achievable lower bound on $\varepsilon_{\mathrm{opt}}$ \sourcecite{ref:9532-prakash20}{Prakash20}, Section~5.
+  \item Prakash obtained cubic suppression of small depolarizing noise with the ternary Golay protocol \sourcecite{ref:9532-prakash20}{Prakash20}, Section~5.
+This gives $\varepsilon_G$ as a lower bound on the optimal threshold
+\begin{equation}
+  \varepsilon_{\mathrm{opt}}:=
+  \sup_{\mathcal P\in\mathcal C_{\mathrm{fin}}}\varepsilon_*(\mathcal P).
+  \label{eq:9532-optimal}
+\end{equation}
 
   \item Stabilizer operations preserve nonnegative discrete Wigner functions. The states in Eq.~\eqref{eq:9532-1} have nonnegative Wigner functions for $\varepsilon\geq3/4$, so they cannot be distilled to $\ket{S}$. Together with the Golay construction, this gives
 \begin{equation}
@@ -76,7 +77,11 @@ The upper bound in Eq.~\eqref{eq:9532-bounds} is the Wigner-positivity limit \so
 
 \subsection*{Comment}
 
-The open task is to close the gap in Eq.~\eqref{eq:9532-bounds}. Restricted code searches do not give a universal upper bound below $3/4$. A sequence of finite codes could approach the supremum without any one code attaining it. The objective is the noise threshold; acceptance probability and yield are not being optimized.
+A single finite protocol above $\varepsilon_G$ would settle this question.
+A negative answer requires a bound for every finite code, beyond the classes searched so far.
+Determining the exact supremum in Eq.~\eqref{eq:9532-optimal} within the interval in Eq.~\eqref{eq:9532-bounds} is a stronger problem.
+The supremum need not be attained by a finite code.
+The threshold criterion requires positive acceptance at each finite step but imposes no lower bound on asymptotic yield.
 
 \subsection*{Field}
 

@@ -1,14 +1,14 @@
 {
   "schema": "qiqcop-zoo/ledger-export/2",
   "source": "database/problems_json",
-  "generatedAt": "2026-12-11T00:22:38.380Z",
+  "generatedAt": "2026-12-14T05:36:41.531Z",
   "migrationTimestamp": "2026-09-04T22:04:59Z",
   "counts": {
     "Actor": 2,
-    "Problem": 912,
-    "Reference": 1151,
-    "Statement": 369,
-    "Source": 974,
+    "Problem": 919,
+    "Reference": 1157,
+    "Statement": 375,
+    "Source": 976,
     "Taxonomy": 8
   },
   "projectionCounts": {
@@ -17,7 +17,7 @@
     "Source": 833,
     "Problem": 267,
     "Statement": 267,
-    "Reference": 1092
+    "Reference": 1094
   },
   "files": [
     "activity/README.md",
@@ -564,6 +564,7 @@
     "ledger/problems/op-378472b2da3c533d/references/01M20EV6C8982XXZ67BNAJXYXD.r1.md",
     "ledger/problems/op-378472b2da3c533d/statements/v1.md",
     "ledger/problems/op-37f7b003ec78a028/problem.r1.md",
+    "ledger/problems/op-37f7b003ec78a028/problem.r10.md",
     "ledger/problems/op-37f7b003ec78a028/problem.r2.md",
     "ledger/problems/op-37f7b003ec78a028/problem.r3.md",
     "ledger/problems/op-37f7b003ec78a028/problem.r4.md",
@@ -581,14 +582,19 @@
     "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGD65Z6PWNG56TBZ01.r2.md",
     "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGH42FXQ3E8VF1MDK9.r1.md",
     "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGH42FXQ3E8VF1MDK9.r2.md",
+    "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGH42FXQ3E8VF1MDK9.r3.md",
     "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGJ9KQVXNVJ55RRXXV.r1.md",
     "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGK1VES53JNB252GH5.r1.md",
+    "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGK1VES53JNB252GH5.r2.md",
     "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGK94PPW7BFK6VEN11.r1.md",
     "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGYZ49875MSEXQ5113.r1.md",
+    "ledger/problems/op-37f7b003ec78a028/references/01M9SGV60SEW7RMQ6NVZJHHFG0.r1.md",
+    "ledger/problems/op-37f7b003ec78a028/references/01M9SGV60SJKCF3ZC4T3GFANQV.r1.md",
     "ledger/problems/op-37f7b003ec78a028/statements/v1.md",
     "ledger/problems/op-37f7b003ec78a028/statements/v2.md",
     "ledger/problems/op-37f7b003ec78a028/statements/v3.md",
     "ledger/problems/op-37f7b003ec78a028/statements/v4.md",
+    "ledger/problems/op-37f7b003ec78a028/statements/v5.md",
     "ledger/problems/op-382825d5d6cb3224/problem.r1.md",
     "ledger/problems/op-382825d5d6cb3224/references/01M8DAP1AM3DJGH3W80Z8ZTWFN.r1.md",
     "ledger/problems/op-382825d5d6cb3224/references/01M8DAP1AM8W609FQHY2CDPQ41.r1.md",
@@ -852,6 +858,7 @@
     "ledger/problems/op-4cf3e7b8663b1d41/problem.r5.md",
     "ledger/problems/op-4cf3e7b8663b1d41/problem.r6.md",
     "ledger/problems/op-4cf3e7b8663b1d41/problem.r7.md",
+    "ledger/problems/op-4cf3e7b8663b1d41/problem.r8.md",
     "ledger/problems/op-4cf3e7b8663b1d41/references/01M1Q787QRB384GATWXPADNVAG.r1.md",
     "ledger/problems/op-4cf3e7b8663b1d41/references/01M1Q787QRB384GATWXPADNVAG.r2.md",
     "ledger/problems/op-4cf3e7b8663b1d41/references/01M1Q787QRWQGHARC36AYQDEA2.r1.md",
@@ -865,6 +872,7 @@
     "ledger/problems/op-4cf3e7b8663b1d41/statements/v2.md",
     "ledger/problems/op-4cf3e7b8663b1d41/statements/v3.md",
     "ledger/problems/op-4cf3e7b8663b1d41/statements/v4.md",
+    "ledger/problems/op-4cf3e7b8663b1d41/statements/v5.md",
     "ledger/problems/op-4dba7a000cf4cd07/problem.r1.md",
     "ledger/problems/op-4dba7a000cf4cd07/problem.r2.md",
     "ledger/problems/op-4dba7a000cf4cd07/problem.r3.md",
@@ -1165,11 +1173,15 @@
     "ledger/problems/op-71b04d9dbaac8552/problem.r2.md",
     "ledger/problems/op-71b04d9dbaac8552/problem.r3.md",
     "ledger/problems/op-71b04d9dbaac8552/problem.r4.md",
+    "ledger/problems/op-71b04d9dbaac8552/problem.r5.md",
     "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1H9E9TKKPV085XTHZF.r1.md",
+    "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1H9E9TKKPV085XTHZF.r2.md",
     "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1HQJYE6DXBYR2RJ9C5.r1.md",
+    "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1HQJYE6DXBYR2RJ9C5.r2.md",
     "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1HS0RJSNB7FS4YG7ET.r1.md",
     "ledger/problems/op-71b04d9dbaac8552/statements/v1.md",
     "ledger/problems/op-71b04d9dbaac8552/statements/v2.md",
+    "ledger/problems/op-71b04d9dbaac8552/statements/v3.md",
     "ledger/problems/op-71f84253f425fc7e/problem.r1.md",
     "ledger/problems/op-71f84253f425fc7e/problem.r2.md",
     "ledger/problems/op-71f84253f425fc7e/problem.r3.md",
@@ -1490,6 +1502,7 @@
     "ledger/problems/op-953280faa99bec1d/problem.r1.md",
     "ledger/problems/op-953280faa99bec1d/problem.r2.md",
     "ledger/problems/op-953280faa99bec1d/problem.r3.md",
+    "ledger/problems/op-953280faa99bec1d/problem.r4.md",
     "ledger/problems/op-953280faa99bec1d/references/01M2MCE5874KNFX53D1MCF2MFE.r1.md",
     "ledger/problems/op-953280faa99bec1d/references/01M2MCE5874KNFX53D1MCF2MFE.r2.md",
     "ledger/problems/op-953280faa99bec1d/references/01M2MCE587AN4QWD34B84T7A3B.r1.md",
@@ -1501,6 +1514,7 @@
     "ledger/problems/op-953280faa99bec1d/statements/v1.md",
     "ledger/problems/op-953280faa99bec1d/statements/v2.md",
     "ledger/problems/op-953280faa99bec1d/statements/v3.md",
+    "ledger/problems/op-953280faa99bec1d/statements/v4.md",
     "ledger/problems/op-959fb65cc9d180dc/problem.r1.md",
     "ledger/problems/op-959fb65cc9d180dc/problem.r2.md",
     "ledger/problems/op-959fb65cc9d180dc/problem.r3.md",
@@ -1548,10 +1562,12 @@
     "ledger/problems/op-9a35637e74d92148/problem.r1.md",
     "ledger/problems/op-9a35637e74d92148/problem.r2.md",
     "ledger/problems/op-9a35637e74d92148/problem.r3.md",
+    "ledger/problems/op-9a35637e74d92148/problem.r4.md",
     "ledger/problems/op-9a35637e74d92148/references/01M925ER1H3V7AZJW0AJCXTG38.r1.md",
     "ledger/problems/op-9a35637e74d92148/references/01M925ER1HY6K8AR7P8S069P2J.r1.md",
     "ledger/problems/op-9a35637e74d92148/statements/v1.md",
     "ledger/problems/op-9a35637e74d92148/statements/v2.md",
+    "ledger/problems/op-9a35637e74d92148/statements/v3.md",
     "ledger/problems/op-9aba71db480b451a/problem.r1.md",
     "ledger/problems/op-9aba71db480b451a/problem.r2.md",
     "ledger/problems/op-9aba71db480b451a/problem.r3.md",
@@ -1702,6 +1718,7 @@
     "ledger/problems/op-ac5fa4581b04f4c2/problem.r5.md",
     "ledger/problems/op-ac5fa4581b04f4c2/problem.r6.md",
     "ledger/problems/op-ac5fa4581b04f4c2/problem.r7.md",
+    "ledger/problems/op-ac5fa4581b04f4c2/problem.r8.md",
     "ledger/problems/op-ac5fa4581b04f4c2/references/01M208ED83A0M4VHF284WZ4XBN.r1.md",
     "ledger/problems/op-ac5fa4581b04f4c2/references/01M208ED83G8MZW9BH7YVKGAR1.r1.md",
     "ledger/problems/op-ac5fa4581b04f4c2/references/01M208ED83HHTW9N81DR9Z09WY.r1.md",
@@ -1713,6 +1730,7 @@
     "ledger/problems/op-ac5fa4581b04f4c2/statements/v1.md",
     "ledger/problems/op-ac5fa4581b04f4c2/statements/v2.md",
     "ledger/problems/op-ac5fa4581b04f4c2/statements/v3.md",
+    "ledger/problems/op-ac5fa4581b04f4c2/statements/v4.md",
     "ledger/problems/op-ad05396ff490713c/problem.r1.md",
     "ledger/problems/op-ad05396ff490713c/problem.r2.md",
     "ledger/problems/op-ad05396ff490713c/references/01M1Q787QR4GYCCFBEQP0GNFW5.r1.md",
@@ -1929,6 +1947,7 @@
     "ledger/problems/op-c1fa4d3631c33896/problem.r2.md",
     "ledger/problems/op-c1fa4d3631c33896/problem.r3.md",
     "ledger/problems/op-c1fa4d3631c33896/problem.r4.md",
+    "ledger/problems/op-c1fa4d3631c33896/problem.r5.md",
     "ledger/problems/op-c1fa4d3631c33896/references/01M925ER1H2E7S4KMP9CWNR9F8.r1.md",
     "ledger/problems/op-c1fa4d3631c33896/references/01M925ER1H7NZZQ61TT2ED1GQM.r1.md",
     "ledger/problems/op-c1fa4d3631c33896/references/01M925ER1HD24NA7WF2468SHBZ.r1.md",
@@ -3401,6 +3420,7 @@
     "ledger/sources/01M925ER1HQ3W37FT2BQNG3HWD.r2.md",
     "ledger/sources/01M925ER1HQEXR5JT2QFVR23TX.r1.md",
     "ledger/sources/01M925ER1HQK2XSJKREXVVY7MZ.r1.md",
+    "ledger/sources/01M925ER1HQK2XSJKREXVVY7MZ.r2.md",
     "ledger/sources/01M925ER1HR0EH9ZBF4Z2GJHTJ.r1.md",
     "ledger/sources/01M925ER1HR0EH9ZBF4Z2GJHTJ.r2.md",
     "ledger/sources/01M925ER1HRB9R89MEE45CSSS5.r1.md",
@@ -3430,6 +3450,7 @@
     "ledger/sources/01M9GVGF9CWH0Z1PD352GR01WP.r1.md",
     "ledger/sources/01M9GVGF9CWH0Z1PD352GR01WP.r2.md",
     "ledger/sources/01M9GWNFVWV08M8NDAE2J71ANF.r1.md",
+    "ledger/sources/01M9SGV60SDKJHF8MEZ3SS5V26.r1.md",
     "ledger/taxonomy.r1.md",
     "ledger/taxonomy.r2.md",
     "ledger/taxonomy.r3.md",
@@ -6855,7 +6876,28 @@
     "ledger/problems/op-74c4ffb5b042baf2/problem.r6.md": "3454361b80579bcee5aab65e9e64eedcd4250d774f96a520db5b0d90dbc87714",
     "ledger/problems/op-74c4ffb5b042baf2/references/01M8W5GFYZ4VP2T3D37XASQB6N.r2.md": "7049b41c88e8de6b080a9952bb31c2d65ae054bb7c137d6ea4a2f827231bf5e9",
     "ledger/problems/op-8418fbac4739a7b6/problem.r3.md": "25407d41480e0f20afc43d4a7a27f9ab55d9ba558e5975928a5f5a3f4b3b5491",
-    "ledger/problems/op-8418fbac4739a7b6/references/01M8T27BR0ES38PDS6DH526V14.r3.md": "dbbde97de9638dd4124b111926e0e768d650a88920cfe31995bec47ff0e7f6df"
+    "ledger/problems/op-8418fbac4739a7b6/references/01M8T27BR0ES38PDS6DH526V14.r3.md": "dbbde97de9638dd4124b111926e0e768d650a88920cfe31995bec47ff0e7f6df",
+    "ledger/sources/01M9SGV60SDKJHF8MEZ3SS5V26.r1.md": "16c95b4b4d7065fc55bb43b0bb643a36a8181de2eaa8d2c0d7754c4eb344da61",
+    "ledger/problems/op-37f7b003ec78a028/problem.r10.md": "3fc03414d4db58e55932e86095782b0bd513eb36cb7dd6b27c1e0cc1beac4c32",
+    "ledger/problems/op-37f7b003ec78a028/statements/v5.md": "9c26c2992337fe262e4839dea2599d0f2fdb72547f7189c74a75edb6ade06fdd",
+    "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGK1VES53JNB252GH5.r2.md": "5e202427951a64e8e4adf8d7a3bd2edde4581bef55bcd95121ce23491f0090f7",
+    "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGH42FXQ3E8VF1MDK9.r3.md": "cd70c228cfff9ca007b471d01cc5d0850f8bd2bdbf31f2414608489ed0bcc18a",
+    "ledger/problems/op-37f7b003ec78a028/references/01M9SGV60SJKCF3ZC4T3GFANQV.r1.md": "6fccbf5a61a0ac90bc9ce8e7ccdf7ae61ab7214b5e3e65a6127b66973c383aaa",
+    "ledger/problems/op-37f7b003ec78a028/references/01M9SGV60SEW7RMQ6NVZJHHFG0.r1.md": "f04e7a79246fbe057af934f3a622a46ad9c1a53604e68db103e91381f6801b43",
+    "ledger/problems/op-4cf3e7b8663b1d41/problem.r8.md": "9b6b8b0b72247cff598a283b0cbff0f4a3d7d2b9636a87f95989899d1c6174c2",
+    "ledger/problems/op-4cf3e7b8663b1d41/statements/v5.md": "b3350c6140effc0049b91922d13d8bbecca8a62a8fd01932c8a5c16d4ea3e1ca",
+    "ledger/problems/op-71b04d9dbaac8552/problem.r5.md": "0ef40033bf42356e5178fd20dfae3404b892ff2a4db700eac9b348b9b6073223",
+    "ledger/problems/op-71b04d9dbaac8552/statements/v3.md": "53a53088ae5f1736185c48990d558d8b16c6697ab44a145546146034ad935669",
+    "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1HQJYE6DXBYR2RJ9C5.r2.md": "5b375dcfffb9a3d9efbb4099e033111fcb0fefc6afa4586fe259016e01d4e6fe",
+    "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1H9E9TKKPV085XTHZF.r2.md": "6799f0965ad30e0e549afcae223facd4eb5edacd09f8b237834e645103cf7c54",
+    "ledger/problems/op-953280faa99bec1d/problem.r4.md": "23a5d6344c8522d1bf3b228940a978c2535ae043a3aea108972aaf9c14f68f1e",
+    "ledger/problems/op-953280faa99bec1d/statements/v4.md": "a2a3352db8a0b9fec814ca6f5dc61b2341021a9e141cdb251dc2f4f19de767c0",
+    "ledger/problems/op-9a35637e74d92148/problem.r4.md": "14ff84297ce1359d1676aad87c9ebe28737287dee28495fa910bcd13124136c7",
+    "ledger/problems/op-9a35637e74d92148/statements/v3.md": "627519c45afdd0c2f17b3ad1b4471bf1bdf29265655eda1c92928124d9a8d31f",
+    "ledger/problems/op-ac5fa4581b04f4c2/problem.r8.md": "53f752be402116d7ba5a615b511587eb6f543c3004467af2e8780be9cae8de9e",
+    "ledger/problems/op-ac5fa4581b04f4c2/statements/v4.md": "64356531bd6489589c5ea9976cf50c4b55f6d4cf1805efa3f9aae4599f57b0b9",
+    "ledger/problems/op-c1fa4d3631c33896/problem.r5.md": "6b76188ca5eaafa7ece23a73617d08aa2ca5fa5372c18e81b46bb68e82d5fc38",
+    "ledger/sources/01M925ER1HQK2XSJKREXVVY7MZ.r2.md": "4db9a48f7e8ed6edf8924b58ae9a73cadc57b596a44f9a0b2e9214b5b3e6bc07"
   },
   "projections": {
     "ledger/actors/01M1Q787QRVXGPCXG6KEQTF7N1.r1.md": {
@@ -12390,8 +12432,8 @@
       }
     },
     "ledger/problems/op-4cf3e7b8663b1d41/problem.r1.md": {
-      "path": "ledger/problems/op-4cf3e7b8663b1d41/problem.r7.md",
-      "digest": "a359ee6be5c8bf2f6d21137e308789bdf36a5b1f4ca17ee1ab85d0cc9df0c3a8",
+      "path": "ledger/problems/op-4cf3e7b8663b1d41/problem.r8.md",
+      "digest": "1460a7d2dafaea0399c8e0c7c304c790816fa06187426e7c9a6c6a5e28e0586a",
       "fields": {
         "id": "585d2af14763d93eb6ea7b15d7bec1650b93557126cda753b18e393e3396f50f",
         "type": "4fe9111f3ff04295b0e5f2fd9eb8e8493757dc39f18f14b4d5810da0a5a01903",
@@ -12409,11 +12451,11 @@
         "keywords": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "difficulty": "5cdc97dd2e7c0c6ea912130e1da263cb3bdf76913ca1a48cc3633e47a6d73ef5",
         "verificationCost": "5cdc97dd2e7c0c6ea912130e1da263cb3bdf76913ca1a48cc3633e47a6d73ef5",
-        "relatedProblemIds": "a2c6d54f25bdb8538de9a83bd137256c84058db8d7ec6efcb039dfc7a32d54c9",
-        "title": "8e3c3d73c88b9b943b52d3f2ff853515276c83b331ae1ba4711a00b9a8589d11",
+        "relatedProblemIds": "3305897745199eeea941b86eb2e51971c6fba67594587d4e0a6b9ebdee4763cc",
+        "title": "9ba624c5fd405bbbd0f01236c062aaca1c2f3358df243b0f5f1b9f96c5d40366",
         "aliases": "36ca2ca57578661f6f6256f8f56ce90e0188f8981067935079ebb41675402823",
-        "authoredCatalog": "bfb5deb9b232159e2efbd24891764cc30af5ea616581190afb048b04b41aa45f",
-        "body": "7290d8f35dceb13e6d1913da4dcb31e0e50503045edf362865d52785e4c9e3fc"
+        "authoredCatalog": "51cc7d78e6170f126939db7f86966204eba9c32c9aabd097c04a2218f93c9b59",
+        "body": "131640a3f73535e7da1244fb4864547db51551a9c26c9f481a97c975fde73ca6"
       }
     },
     "ledger/problems/op-4cf3e7b8663b1d41/references/01M1Q787QRB384GATWXPADNVAG.r1.md": {
@@ -12489,8 +12531,8 @@
       }
     },
     "ledger/problems/op-4cf3e7b8663b1d41/statements/v1.md": {
-      "path": "ledger/problems/op-4cf3e7b8663b1d41/statements/v4.md",
-      "digest": "5be5b2435a5114e6bb18f97129eef1f0569a6a6e98ccd4be67c3cbef71f13c84",
+      "path": "ledger/problems/op-4cf3e7b8663b1d41/statements/v5.md",
+      "digest": "97b67618ad8e15d05027213d5ffaa5ec4571de35ccf5212c659974f2f488e586",
       "fields": {
         "id": "93885152d068a73483c07c2fa75b6e710c87c56d43cbde5950e57f8f130f38f5",
         "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
@@ -12500,9 +12542,9 @@
         "supersedes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
         "problemId": "585d2af14763d93eb6ea7b15d7bec1650b93557126cda753b18e393e3396f50f",
         "version": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
-        "digest": "747b8e1b16dfafe104070b6f3f7e65afae47ef89907beae4c4015b807bbe8089",
-        "clauses": "64774b17db0f217a6687b70562169ffb834cd3b60fd0736936194fec47845091",
-        "body": "83bc5c1508a663a7ae7c41a3fc1f9ae8cdda9991d1759f88627946e153e9edc1"
+        "digest": "23dc922df99ee0dac5e5bd646db0999697eb0f39072224bd52097c2cbbfec2ae",
+        "clauses": "273232a7d1633827166883d11f0b8e54c1587a6b245131952b1288cff564c010",
+        "body": "6c137407fc0f2d772fb9736e456c741a675bbd4fb9a5df17a90789b932681eb5"
       }
     },
     "ledger/problems/op-5083d02a18761d8a/problem.r1.md": {
@@ -18810,8 +18852,8 @@
       }
     },
     "ledger/problems/op-ac5fa4581b04f4c2/problem.r1.md": {
-      "path": "ledger/problems/op-ac5fa4581b04f4c2/problem.r7.md",
-      "digest": "c87e5c3efef8195832e52c180ff04d1ba3f59ecf97832d936cb3cf181aded350",
+      "path": "ledger/problems/op-ac5fa4581b04f4c2/problem.r8.md",
+      "digest": "55b7454c591618d10cb3250bf3a440af439239b806b61e9742cbc26207863ca0",
       "fields": {
         "id": "5f3ce821cbf61e499d81194359c56a6f338d38c6f17b310221b9d92145a5c6c7",
         "type": "4fe9111f3ff04295b0e5f2fd9eb8e8493757dc39f18f14b4d5810da0a5a01903",
@@ -18832,8 +18874,8 @@
         "relatedProblemIds": "ee47f6f12262ae684842c61b2fa572ba24bceaece3c76b16f20e4201ed7be2c8",
         "title": "ca9b7596481f10dc7c0677d3900b505ead636d9d83985ca611f420c09fd8fa8d",
         "aliases": "8ede4b73e9f472146d9044114f826074eea866e247b8912b5c4d5130a5ee08c6",
-        "authoredCatalog": "6b52c71c69a8fe708e2f9ac5e2c8b07fed6ad5a75d901109041f42bdb7119084",
-        "body": "7d72a221edaa5edbb032101f89d6eb1b5bb21607895a51001a62ea4a9b646db9"
+        "authoredCatalog": "9c55bcf235f0652b19a7d01a752ea1dd445269627db3b2ad4530ead5ee85a702",
+        "body": "26b9487e00a7d6c08b05b8524abf6ec163dc66a8aa6764ce75465c02cf98e0e8"
       }
     },
     "ledger/problems/op-ac5fa4581b04f4c2/references/01M208ED83A0M4VHF284WZ4XBN.r1.md": {
@@ -18963,8 +19005,8 @@
       }
     },
     "ledger/problems/op-ac5fa4581b04f4c2/statements/v1.md": {
-      "path": "ledger/problems/op-ac5fa4581b04f4c2/statements/v3.md",
-      "digest": "5c9f1dacf593c13ac6a44657282f2d7ce0ecfbde152f943e69ec35c21e00a36c",
+      "path": "ledger/problems/op-ac5fa4581b04f4c2/statements/v4.md",
+      "digest": "60eec7125418abe7999233f6d45ce7f32158673ab5a98b73f8d67d36bdef0f90",
       "fields": {
         "id": "f339e2c43d5b744f50850fb41b36cf7c29b25b4b6be8f6546aaf4839335d975f",
         "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
@@ -18974,9 +19016,9 @@
         "supersedes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
         "problemId": "5f3ce821cbf61e499d81194359c56a6f338d38c6f17b310221b9d92145a5c6c7",
         "version": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
-        "digest": "933bf22aac46f3fcaf9d4fd1005757f73f56bc5e8ded9c03c28d6225158b8593",
-        "clauses": "3fc50f2925bba513a9cff6a866737c568af6844c475b741e9de54da08ec2057b",
-        "body": "8005b11e175425f4cf8b0d6b2f8e8d714ae16069383f4816791f2621a012d806"
+        "digest": "189a22c8ac4dcbf091df6d228d2e24e64bea8e1359e1d3e9515e687f7c2a3dbf",
+        "clauses": "24c1ea439a726a478acf6817fb5201a1f3d912e6ffafee541ef54455529d5b6c",
+        "body": "128d08a1326d29658cebeaeecfe7fa689f6fb3a05e3a5009b379da2ee5094698"
       }
     },
     "ledger/problems/op-ad05396ff490713c/problem.r1.md": {
@@ -40544,8 +40586,8 @@
       }
     },
     "ledger/problems/op-953280faa99bec1d/problem.r1.md": {
-      "path": "ledger/problems/op-953280faa99bec1d/problem.r3.md",
-      "digest": "a442731cd7de8b922c080eef6478e9d4b87edc8bdd828919b47413e2674c1836",
+      "path": "ledger/problems/op-953280faa99bec1d/problem.r4.md",
+      "digest": "639123beda5feabc304d11074c86b65565c46962c225a7406df64ac91fc0cbb0",
       "fields": {
         "id": "c3c43d09951023b4260c5cf3cb5e293f9945476a9263b7bd53f6f7860305ece2",
         "type": "4fe9111f3ff04295b0e5f2fd9eb8e8493757dc39f18f14b4d5810da0a5a01903",
@@ -40564,15 +40606,15 @@
         "difficulty": "5cdc97dd2e7c0c6ea912130e1da263cb3bdf76913ca1a48cc3633e47a6d73ef5",
         "verificationCost": "5cdc97dd2e7c0c6ea912130e1da263cb3bdf76913ca1a48cc3633e47a6d73ef5",
         "relatedProblemIds": "516d8fcf9ae14356c22b142409200782f0ccb0a86ba591ecd094e4bd5b52a9d5",
-        "title": "d9eb5c11be68352cc60edf72ad1f823cd063c118c41fdcf1b4d75a22bd973408",
+        "title": "067223acddaa019f22c0cf8e95f3526cba273858417dc885f356d56673b2a4af",
         "aliases": "a39a6c4502fd69a980e3537a504ed7b2c824c87f04b61d02120bcdb5af50a907",
-        "authoredCatalog": "5d1c9f66baa21d135c8163f2f3385c1f13aba52983aeeea40051e4591899bfb4",
-        "body": "7e5443ab8d1185060ead36dc787e56af21e1e19d6b1481033a1bf4a49a76dcc4"
+        "authoredCatalog": "302480123fb161f5e128335556b00790a659db17ebce134f946d3b10926faf34",
+        "body": "b1dd97ad96b0c1b54040f0972981675d95af6abf5f65e05bf355976aebf2e9a1"
       }
     },
     "ledger/problems/op-953280faa99bec1d/statements/v1.md": {
-      "path": "ledger/problems/op-953280faa99bec1d/statements/v3.md",
-      "digest": "4d1422fbab86723953da4443ff77e0a618c38ff7cef408f659a13f0fe5cfbcc2",
+      "path": "ledger/problems/op-953280faa99bec1d/statements/v4.md",
+      "digest": "342ae1d365f7b3641223b520ae393c3fbf1d8da3d7bfcf140c933a7328c19e31",
       "fields": {
         "id": "8ac0997c24ed618d6062ab3ca5dda3c28fa5462aff89d6427d603b4043be0fa6",
         "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
@@ -40582,9 +40624,9 @@
         "supersedes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
         "problemId": "c3c43d09951023b4260c5cf3cb5e293f9945476a9263b7bd53f6f7860305ece2",
         "version": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
-        "digest": "dfd1e398d070608f75bbf7c229512d3e5701bd0eee4661706edebb1c96b9ff72",
-        "clauses": "23a0b32bc59f262484f935d03dfa0d1bc141051d62e872ca0807813c833c1ee6",
-        "body": "e125a4b10819fdb2530fc2882602ceca46d2d1c07bd6beaa21348e391b7efbae"
+        "digest": "3e792312f608beb0c6f52390da3bfd804a8c2eea357a68d1e7ba28ba01bd23f4",
+        "clauses": "7891701b7ed273ed25c983b6172618593eeafffeebe177e004397bb2b09846e2",
+        "body": "2ba2eaf953c90e8a9e24009ff8abf7738ef545cc09deaeac0635ca249c7ea9aa"
       }
     },
     "ledger/problems/op-953280faa99bec1d/references/01M2MCE587ZNEDHBQSKRZ2XV52.r1.md": {
@@ -53439,29 +53481,6 @@
         "body": "85f722f55d84f45769edf75f4774fc41e437d9aa7573331319d08a375789fb9d"
       }
     },
-    "ledger/sources/01M925ER1HQK2XSJKREXVVY7MZ.r1.md": {
-      "path": "ledger/sources/01M925ER1HQK2XSJKREXVVY7MZ.r1.md",
-      "digest": "7e94c5e6ef4fbc8fa9bfd0d03ea078977c447ed4dbc38b72b8428c3494cc37d9",
-      "fields": {
-        "id": "2de017ceb565244e554bd123ab30a86b1344c51b05af1da41d6adc3d4207014f",
-        "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
-        "revision": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
-        "createdBy": "a70f736e8985cd5c6614e0d82e59a2ad2136278e7561b5bf344ee428d887b7a1",
-        "createdAt": "0a0eb35351a3723d4d271359911337791ceee560484c7589d1a1617da400910b",
-        "type": "6165ee130f0082e83c5dbe4e93c65bccc46ae9edddd01edc9586c280109ad96f",
-        "title": "f42b6e8e1e8c0425118b0bd610841acffb15f0d16b4be2d0c15ee56b519ac528",
-        "kind": "6063a1499bc5a6aa28e0a5289578ff7b0ca191322764e50c5bcad0cba5431805",
-        "completeness": "8ac24611cfe47c129e37108bc6adc6843c4fe8fb9c37c27fac8a1835ba660307",
-        "authors": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "venue": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-        "date": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
-        "doi": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-        "arxivId": "8a86bcb114956b0ce7257bf5ccca6fb787d76cb6019a234fe8a0ff2ba3ef7458",
-        "url": "e5d1a71341b1781d74b2ad8eff9db4909c37cb81d2d0c342d70a51a195be51d0",
-        "version": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-        "body": "b99e6f1158454fb649be9f23b152c789ea50ad5b0cea2701f237de9d38865e5f"
-      }
-    },
     "ledger/sources/01M925ER1HRB9R89MEE45CSSS5.r1.md": {
       "path": "ledger/sources/01M925ER1HRB9R89MEE45CSSS5.r1.md",
       "digest": "cb3f13d1eb48dbf8d87d60e3dbfa230c34115ce4d1488081e6d9040aa6328013",
@@ -54827,8 +54846,8 @@
       }
     },
     "ledger/problems/op-71b04d9dbaac8552/problem.r1.md": {
-      "path": "ledger/problems/op-71b04d9dbaac8552/problem.r4.md",
-      "digest": "893ce3a859aede8e31973e24e6f61307455da279b1238a39ee830e44d3779a1d",
+      "path": "ledger/problems/op-71b04d9dbaac8552/problem.r5.md",
+      "digest": "d50ac97800fe0909f23172e85a4d7d73f15ecf169fbc0d0af0e5d132dc6ca32d",
       "fields": {
         "id": "11dc3c02b3bdef2f34489145f322a1af6aab475fe8dea14570fee3b8da7c09e1",
         "type": "4fe9111f3ff04295b0e5f2fd9eb8e8493757dc39f18f14b4d5810da0a5a01903",
@@ -54841,22 +54860,21 @@
         "parentClauseId": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
         "origin": "d9aa02abdaa560f0bd5e8e28f468a4b24a375d5594fc62109e73c52a45ef6002",
         "posed": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-        "areaIds": "bf4523de7e58eb19dafd34e275be852882f4f19a7c0a3e3e187ff8e64670bf79",
-        "topicIds": "7c810849b056fad1191f5b15e280893947a3f8e5f1bcbcc106ac0c3b41dc1d0b",
+        "areaIds": "6c2b351c8f49bfd1aca309ded0666e422e387c443e54b2e15785f2f69c8d360b",
+        "topicIds": "74e290cb00abc416b02794ff4564f2191cb04e6f974ba940ebc3ff4353ff9a03",
         "keywords": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "difficulty": "5cdc97dd2e7c0c6ea912130e1da263cb3bdf76913ca1a48cc3633e47a6d73ef5",
         "verificationCost": "5cdc97dd2e7c0c6ea912130e1da263cb3bdf76913ca1a48cc3633e47a6d73ef5",
         "relatedProblemIds": "179d0040541467c672074a8b212cb25b6d7e1b34012de0b1d0fcf0b1c6df7bce",
         "title": "8e3c3d73c88b9b943b52d3f2ff853515276c83b331ae1ba4711a00b9a8589d11",
         "aliases": "ee896da1a4fd7fc7176d210d9731a92b8b7c4bfd3a0d85358081c15a33ea936f",
-        "equivalentToProblemId": "585d2af14763d93eb6ea7b15d7bec1650b93557126cda753b18e393e3396f50f",
-        "authoredCatalog": "4027811a4a55acd8defb613ef59ed0160732caed9adfaaa3e951e786876fa363",
-        "body": "edb685f49eda674292707b62ca25aaf233487007f549d80350c02e6dab822d3d"
+        "authoredCatalog": "f30758bd1011801b60d5691c5dc9eb5e056ee65c767e1f5fdc844e3551fe54b8",
+        "body": "30626230361c657712253273776789fe916db96c1dc8c87a593992f8d7853c7e"
       }
     },
     "ledger/problems/op-71b04d9dbaac8552/statements/v1.md": {
-      "path": "ledger/problems/op-71b04d9dbaac8552/statements/v2.md",
-      "digest": "30fa262573aa8469b7a1dc68b7b971e6ee95aefca017c5469ba88bd66eb7393d",
+      "path": "ledger/problems/op-71b04d9dbaac8552/statements/v3.md",
+      "digest": "d63b6f46b79daf96b18f048c16e3adb26d831ffae84110483cfb4c15c5e90317",
       "fields": {
         "id": "2775bdb7fd0082b14ee3cbed955a43e6750631fd812ff0f2e7d06c01ff978dca",
         "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
@@ -54866,14 +54884,14 @@
         "supersedes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
         "problemId": "11dc3c02b3bdef2f34489145f322a1af6aab475fe8dea14570fee3b8da7c09e1",
         "version": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
-        "digest": "697b8a61c1cceba2a41862a6596124834aa06a00156447c51704592ecca50873",
-        "clauses": "8ac2c4824844c16d905034f6cbcc2edbc9b3ec81a86b195ec10644b3a747ee84",
-        "body": "d35f93ba8802e26eae6e5aac52e361b7390543ef024d38303f499aad8f0fbc04"
+        "digest": "a0bb955cb3a34c8e1ba2ddedada7a637f3d96706374340946a10daa8ac321a35",
+        "clauses": "a48d55a72bf5020392d416d00c9eaa7f5b81587b09db7354ea8c47f04019b2f0",
+        "body": "eae02f2e8d9cb2ba94042c56eda0388c7988aa198ed5124e0b2ea1d94d214d11"
       }
     },
     "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1HQJYE6DXBYR2RJ9C5.r1.md": {
-      "path": "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1HQJYE6DXBYR2RJ9C5.r1.md",
-      "digest": "7e30c038848079303781fda98978d04aa17518b1465969a9164d450cd916c52f",
+      "path": "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1HQJYE6DXBYR2RJ9C5.r2.md",
+      "digest": "7a96c98c59ecf3987460529e24dd8c5e3a8437878e53f3f13999ff42cbff7a55",
       "fields": {
         "id": "003b2cebb4947cee6e7323ceed24bc2d9c8839c0483f03189e969c0c9fdd49a8",
         "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
@@ -54881,17 +54899,17 @@
         "createdBy": "a70f736e8985cd5c6614e0d82e59a2ad2136278e7561b5bf344ee428d887b7a1",
         "createdAt": "0a0eb35351a3723d4d271359911337791ceee560484c7589d1a1617da400910b",
         "type": "62bf2677b9ec30fcd1213616c78b6ede91fcf2778e6e1e06139f7a0ee9a2f22b",
-        "sourceId": "916bdd6add04a0232ffe0239bab365adfa6bf15ff7c5a32024807a9113bbac8d",
+        "sourceId": "bbc464685d2b5237c5ae44c06673b390ef1cc8d4bb0ce2c1468b08b7714040e0",
         "targetType": "addacb98157ad3b5e9173e8e75df27123d7d7a8d0d476c1f6a03196a4ade7e31",
         "targetId": "11dc3c02b3bdef2f34489145f322a1af6aab475fe8dea14570fee3b8da7c09e1",
         "role": "64459abac5e107992b2be79012f2de339b6a00b114143d92004d65d510749529",
         "locator": "01ce2d700ec2007dad86e697862ea43ad9281b427383915699978f6c1e14cbdc",
-        "body": "85f722f55d84f45769edf75f4774fc41e437d9aa7573331319d08a375789fb9d"
+        "body": "fa27b3728373364059266a394aff00fed0de28e315f6eb3aafc1e2b08bdad935"
       }
     },
     "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1H9E9TKKPV085XTHZF.r1.md": {
-      "path": "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1H9E9TKKPV085XTHZF.r1.md",
-      "digest": "a8423c73dc103c08089b14b156eb796bc725f13778f1e8ccc9239e57b9378106",
+      "path": "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1H9E9TKKPV085XTHZF.r2.md",
+      "digest": "0f9c50d53145524763ec29eb5d2bec5d84c0f4afb49b700ddb26c853d55038c5",
       "fields": {
         "id": "308766946171bd47c1abba5e85543d1b9971438d38ba9fa2a9fe5126e6ea0dc3",
         "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
@@ -54899,12 +54917,12 @@
         "createdBy": "a70f736e8985cd5c6614e0d82e59a2ad2136278e7561b5bf344ee428d887b7a1",
         "createdAt": "0a0eb35351a3723d4d271359911337791ceee560484c7589d1a1617da400910b",
         "type": "62bf2677b9ec30fcd1213616c78b6ede91fcf2778e6e1e06139f7a0ee9a2f22b",
-        "sourceId": "2de017ceb565244e554bd123ab30a86b1344c51b05af1da41d6adc3d4207014f",
+        "sourceId": "5ea89b64478650faddb131facfde4c89d1188577ebd42167e719092513ea3463",
         "targetType": "addacb98157ad3b5e9173e8e75df27123d7d7a8d0d476c1f6a03196a4ade7e31",
         "targetId": "11dc3c02b3bdef2f34489145f322a1af6aab475fe8dea14570fee3b8da7c09e1",
         "role": "f8d9a80af3b79c0e63f54cb2140df8adbe7bc15a3c62cbd4c401130409be9e4c",
         "locator": "4e035d63aae48fd5fe14bd91b862402bed6132e28256b02afdc98abe058a7385",
-        "body": "b99e6f1158454fb649be9f23b152c789ea50ad5b0cea2701f237de9d38865e5f"
+        "body": "a688e2514e5dcdbf95fa58f3c6559d3cecbbd80f7c3138554e0df4d5c865430a"
       }
     },
     "ledger/problems/op-71b04d9dbaac8552/references/01M925ER1HS0RJSNB7FS4YG7ET.r1.md": {
@@ -55264,8 +55282,8 @@
       }
     },
     "ledger/problems/op-9a35637e74d92148/problem.r1.md": {
-      "path": "ledger/problems/op-9a35637e74d92148/problem.r3.md",
-      "digest": "9a0db58df7c746e7afdc6d9f6070fbbf59fffd62e5604a11d19521db708f2b3a",
+      "path": "ledger/problems/op-9a35637e74d92148/problem.r4.md",
+      "digest": "62fdedd1ca09ca07e1d9536e7016eb899863e3ed9066647a1e90664e89ebfa63",
       "fields": {
         "id": "daf430dbcb1393b3f095240e5ba56b827954b1be1a5715980bdc8d54c387bef1",
         "type": "4fe9111f3ff04295b0e5f2fd9eb8e8493757dc39f18f14b4d5810da0a5a01903",
@@ -55286,13 +55304,13 @@
         "relatedProblemIds": "8f94ae8443f50a04eb660762da6e1ff941d8366081393cb9ad781e0d1c234d27",
         "title": "2a5c3bc366180ec707ae6c576e99a717d78c6633624c1322aaf0c1637765af07",
         "aliases": "015320fd57806e137cbd2b000b971e1ae3533a28ce5a476d93d0cc9989353a93",
-        "authoredCatalog": "074fb2c4391c8fec9cb4e1991efddaf964d31ad4f68e2f1e40b40e7df47ab0d3",
-        "body": "c71dfc346e3932329b32cd409424e381c737a6556776e4c3b525b3af8f96bc97"
+        "authoredCatalog": "8fbefd3aee5ce8654ce792aa69132973cc2092568d8bcac3b3f32c994890ed7e",
+        "body": "1daf687b0f70eb2711169342e17cd810f8a60d75cd5cbfd12da91a84a0401db1"
       }
     },
     "ledger/problems/op-9a35637e74d92148/statements/v1.md": {
-      "path": "ledger/problems/op-9a35637e74d92148/statements/v2.md",
-      "digest": "eb0c6c4f96e21fadf586c2d950c1c1716da1be9a4aa511eb051ccd8358fe7842",
+      "path": "ledger/problems/op-9a35637e74d92148/statements/v3.md",
+      "digest": "e72b51c636f0ebfe8836f3d8a703a8b7a1323f46710c80131daf3bb5aee20170",
       "fields": {
         "id": "92c94d842684313c03532424cacb7c3b6e250de5a35598686a029a03d73f40d0",
         "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
@@ -55302,9 +55320,9 @@
         "supersedes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
         "problemId": "daf430dbcb1393b3f095240e5ba56b827954b1be1a5715980bdc8d54c387bef1",
         "version": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
-        "digest": "7621bf5bbbeba769f3c15b822945a90d8178bf610c36f989d005aaaac84bd558",
-        "clauses": "e0b2c6c752f9012112558dcf465782acd16e586aa0b7e1731aba03453fc18eea",
-        "body": "c1c4cec5620ff59a1b7abe2d5a1e98ca2cb83171c33cc381aa4bd19800134741"
+        "digest": "20421f639e2531ae70c029893e1782660ce0606f3e355128bc1bef823043fa36",
+        "clauses": "cb486514c980dbd7cb41635e5c075420de0981ddfc6497549f9c7d76dcbee754",
+        "body": "70a972d070d2767e09dd306552a9f97c4d50a4b587410e93b71005d0c7976573"
       }
     },
     "ledger/problems/op-9a35637e74d92148/references/01M925ER1HY6K8AR7P8S069P2J.r1.md": {
@@ -55638,8 +55656,8 @@
       }
     },
     "ledger/problems/op-c1fa4d3631c33896/problem.r1.md": {
-      "path": "ledger/problems/op-c1fa4d3631c33896/problem.r4.md",
-      "digest": "41e60b1028b1de7f8161a8105bcdfcf1fba0307a0e3d3790690ebc33fc04abd9",
+      "path": "ledger/problems/op-c1fa4d3631c33896/problem.r5.md",
+      "digest": "d2cceb62665da95deee611f21ae8c45a364e9b4af6ad0a4440f2c741b8362bd8",
       "fields": {
         "id": "4dc87370f1319366c463bc45ecbf0185a1b235a925e593a341c4c8a1d2c28d60",
         "type": "4fe9111f3ff04295b0e5f2fd9eb8e8493757dc39f18f14b4d5810da0a5a01903",
@@ -55657,10 +55675,10 @@
         "keywords": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "difficulty": "5cdc97dd2e7c0c6ea912130e1da263cb3bdf76913ca1a48cc3633e47a6d73ef5",
         "verificationCost": "5cdc97dd2e7c0c6ea912130e1da263cb3bdf76913ca1a48cc3633e47a6d73ef5",
-        "relatedProblemIds": "ec46934e990da4da6f90998396c7acdcedad31aeb98f9f1a41e8872e346a5ebf",
+        "relatedProblemIds": "09f9cb38e7a2387a8bb24627447d951a89f79bad2676023d7c86461371713ec5",
         "title": "dcf878ebe61fd74b500d9111f73bb1a2d99500e5ffd182914dc45a17e0713480",
         "aliases": "d23b057eb6ef7cd884d57774eedbcf27b1352a5339620db7554c9fc42baace69",
-        "authoredCatalog": "945ca05278aed2db64be2d33aa1e9d5734530cd739c69cdd9aa9f3ffed194f11",
+        "authoredCatalog": "44f9d25712828b5656b5e71794b731ac427e7e0670af4ab0069f040c18059c3f",
         "body": "03f34bb5f890560df1b0a5f54d7e268c97e63543430d23505f04d4b798983488"
       }
     },
@@ -56568,8 +56586,8 @@
       }
     },
     "ledger/problems/op-37f7b003ec78a028/problem.r1.md": {
-      "path": "ledger/problems/op-37f7b003ec78a028/problem.r9.md",
-      "digest": "b5d399b634137108e741c00fc9a074c6baf65ede9fb8dece5edd47b2f918b0f1",
+      "path": "ledger/problems/op-37f7b003ec78a028/problem.r10.md",
+      "digest": "2818f807e30c41ceb362d3a813d664c381f80551905c9e3120c6646231fc59dd",
       "fields": {
         "id": "26de47e1b717d99550f2dd189da729b45935cacf1ded94b649b8bddad6affbbb",
         "type": "4fe9111f3ff04295b0e5f2fd9eb8e8493757dc39f18f14b4d5810da0a5a01903",
@@ -56587,11 +56605,11 @@
         "keywords": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "difficulty": "5cdc97dd2e7c0c6ea912130e1da263cb3bdf76913ca1a48cc3633e47a6d73ef5",
         "verificationCost": "5cdc97dd2e7c0c6ea912130e1da263cb3bdf76913ca1a48cc3633e47a6d73ef5",
-        "relatedProblemIds": "495b5ac4d286efc3e460380e47f7dc669b37b6c6fd5c9a0e88d8a3965256765e",
+        "relatedProblemIds": "bd5dba86aebda932591f358a22e8c0df402a7a2c248f31ecba69e9f4b65ce099",
         "title": "463b2b6ebfe969cf76fe35985f562a0e92abf3db2886c1256f07a22f364ff0be",
         "aliases": "ea2241e0ae556170d54428349a81484bd691e6bb5ca8bdc0e7a7e8f7bccd8af3",
-        "authoredCatalog": "f82ca1679753e85f820fc8f1c37f545edd95f50612a7f7d53d0330ed8a4381ff",
-        "body": "75de657ccd7bf8de5b41a8aec0c943d70ed4b48290b069992784511be228ce42"
+        "authoredCatalog": "1424e05527693e3361e08ff991c6be4beb397514fd7c36f897a08516d5384277",
+        "body": "b1677ea32f6d978c6944a9e432d1e7a9b28f59af793ced259b6f2c5f98505ceb"
       }
     },
     "ledger/problems/op-37f7b003ec78a028/references/01M208F1XG4A8SDNZWS4VRRV8X.r1.md": {
@@ -56703,8 +56721,8 @@
       }
     },
     "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGH42FXQ3E8VF1MDK9.r1.md": {
-      "path": "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGH42FXQ3E8VF1MDK9.r2.md",
-      "digest": "cc4910bc2b31fa858ce006da694b5ee22cfd196460e11540b88d09047cc23eed",
+      "path": "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGH42FXQ3E8VF1MDK9.r3.md",
+      "digest": "681d0b6f18ccfff4e379141e14f92d6fd52f7230d7c261ce941ac8107fb698a3",
       "fields": {
         "id": "e1edbcbe4c2cc6ad0c644a456a0542488cbb175f9a7b24250f94fe868f83a9aa",
         "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
@@ -56715,7 +56733,7 @@
         "sourceId": "17c8e66a7b976a05945c610bc6029f018b6eebb716b9dc3adb1279b511f090d6",
         "targetType": "addacb98157ad3b5e9173e8e75df27123d7d7a8d0d476c1f6a03196a4ade7e31",
         "targetId": "26de47e1b717d99550f2dd189da729b45935cacf1ded94b649b8bddad6affbbb",
-        "role": "64459abac5e107992b2be79012f2de339b6a00b114143d92004d65d510749529",
+        "role": "f8d9a80af3b79c0e63f54cb2140df8adbe7bc15a3c62cbd4c401130409be9e4c",
         "locator": "75ca557b76a1d54ff9223356d85c64f89693f869c16317c7da69414d8ffc4f77",
         "body": "d3938c151c9fd07205c3817f284ba144c71fa97f809d1d30fdcd2c3f3116dae8"
       }
@@ -56739,8 +56757,8 @@
       }
     },
     "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGK1VES53JNB252GH5.r1.md": {
-      "path": "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGK1VES53JNB252GH5.r1.md",
-      "digest": "302fde17070810b280422d9342c6c19104a1fdf10c1dc8392b84ad6d888d52af",
+      "path": "ledger/problems/op-37f7b003ec78a028/references/01M208F1XGK1VES53JNB252GH5.r2.md",
+      "digest": "bf3e7851ba85fe79700acc0be4e303c91545d032e0ff5008891b69af006491e5",
       "fields": {
         "id": "e6285fa5247101def9e300d63c4013a8f71cd6fcfd979f283a83a016b0aa9e47",
         "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
@@ -56751,7 +56769,7 @@
         "sourceId": "514a3cabf89114977edee7072f22d07df3ac4e9e8ab621c3d1448bc6cd2cfc51",
         "targetType": "addacb98157ad3b5e9173e8e75df27123d7d7a8d0d476c1f6a03196a4ade7e31",
         "targetId": "26de47e1b717d99550f2dd189da729b45935cacf1ded94b649b8bddad6affbbb",
-        "role": "f8d9a80af3b79c0e63f54cb2140df8adbe7bc15a3c62cbd4c401130409be9e4c",
+        "role": "64459abac5e107992b2be79012f2de339b6a00b114143d92004d65d510749529",
         "locator": "b2fd4199ee0a9e2d3d2b60f9af23a1e9fdf5dce8fe58d56bd691cdcc536cdf40",
         "body": "a6e1bf5d698f5ebd8ab5b45fb029518df4d2c4af02ec5be91faf7a7070e9e4e1"
       }
@@ -56793,8 +56811,8 @@
       }
     },
     "ledger/problems/op-37f7b003ec78a028/statements/v1.md": {
-      "path": "ledger/problems/op-37f7b003ec78a028/statements/v4.md",
-      "digest": "2ce3eb9e9cee149e1edafd50bdb99e49d76df99246f4db45cd853b774b42bf28",
+      "path": "ledger/problems/op-37f7b003ec78a028/statements/v5.md",
+      "digest": "9f26b8e98414f905909e60707458e9a11c27c1ae957c94f5e0032a3a4b18cb57",
       "fields": {
         "id": "1f24ea0d6edcf7583ee15a533ffd068f8d7354598138b9f4426e5fc34c54cd05",
         "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
@@ -56804,9 +56822,9 @@
         "supersedes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
         "problemId": "26de47e1b717d99550f2dd189da729b45935cacf1ded94b649b8bddad6affbbb",
         "version": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
-        "digest": "a201617545c568136d64e1ca28dc245629f78c2d079179e2e9c31c64b212ccdc",
-        "clauses": "64264bcc1c68545c01c8b61178591eb2c7ff79104f279fc1467566c6d9954456",
-        "body": "d2a96548acf2ba7a6d425221af8babe46311d2f01e2b8408436e94c337cfc832"
+        "digest": "a871f326ce770d0bd3275a7baa836016fb5a668d1897c23ebfe03d8be54d9145",
+        "clauses": "d713acdb5a7802bd8047dbd260604708c4ddf84ef89b87beffc76547c6acafa6",
+        "body": "656768d434e70147a9fa1e165e59a24c762176d7f219699a5b410ab50aeb4dff"
       }
     },
     "ledger/sources/01M925ER1HT8Z6KJGBEFSGEVD5.r1.md": {
@@ -57480,6 +57498,65 @@
         "version": "cc11310c456c3690d5a74c23aa31cc25b4e74cdae146c71e54ad9dbc1d109fde",
         "body": "da7d0fc3bd41acc9b56cdf3db79d15a7f26d52f1b1d6d3f39239a45d02cd8756"
       }
+    },
+    "ledger/sources/01M9SGV60SDKJHF8MEZ3SS5V26.r1.md": {
+      "path": "ledger/sources/01M9SGV60SDKJHF8MEZ3SS5V26.r1.md",
+      "digest": "4753263cf348ede10f5f351553f8f735fcffd78ae27f85fe0035bbbfa4e3555c",
+      "fields": {
+        "id": "e6060747e5d0bb56052dd62c698dfdc63ceaa06d8e18ebfeb60c7a16b90dc501",
+        "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
+        "revision": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "createdBy": "a70f736e8985cd5c6614e0d82e59a2ad2136278e7561b5bf344ee428d887b7a1",
+        "createdAt": "0a0eb35351a3723d4d271359911337791ceee560484c7589d1a1617da400910b",
+        "type": "6165ee130f0082e83c5dbe4e93c65bccc46ae9edddd01edc9586c280109ad96f",
+        "title": "64dc9a248122b6d44076b4375a58ee4eddd580f3f0404cf80236e78c4ba32769",
+        "kind": "bc14f33623eee37cb4fa2a3c8423b9bc8723a4aaed04de7dbafd9391779c6061",
+        "completeness": "8ac24611cfe47c129e37108bc6adc6843c4fe8fb9c37c27fac8a1835ba660307",
+        "authors": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "venue": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "date": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+        "doi": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "arxivId": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "url": "80286063d9dc1cc5fa72fde84c636ef5eee3924686702303d5971e6cea3e7216",
+        "version": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "body": "b7fb55051ee4926c12b6a913e87e84e1a247711b41c12a8514f90246182a745d"
+      }
+    },
+    "ledger/problems/op-37f7b003ec78a028/references/01M9SGV60SJKCF3ZC4T3GFANQV.r1.md": {
+      "path": "ledger/problems/op-37f7b003ec78a028/references/01M9SGV60SJKCF3ZC4T3GFANQV.r1.md",
+      "digest": "9ff3fca813d40ea03e166d5740e58d847aec2cd8b4fc46bee282fd904e9e8693",
+      "fields": {
+        "id": "9e56df849eab68c3bda227f6eb3afb1704a4d94006be26480ff48c792329877d",
+        "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
+        "revision": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "createdBy": "a70f736e8985cd5c6614e0d82e59a2ad2136278e7561b5bf344ee428d887b7a1",
+        "createdAt": "0a0eb35351a3723d4d271359911337791ceee560484c7589d1a1617da400910b",
+        "type": "62bf2677b9ec30fcd1213616c78b6ede91fcf2778e6e1e06139f7a0ee9a2f22b",
+        "sourceId": "26a27b36d36ff45dd61e975276fdd2078d71756d6b24c04caf060ed801cb6d38",
+        "targetType": "addacb98157ad3b5e9173e8e75df27123d7d7a8d0d476c1f6a03196a4ade7e31",
+        "targetId": "26de47e1b717d99550f2dd189da729b45935cacf1ded94b649b8bddad6affbbb",
+        "role": "f8d9a80af3b79c0e63f54cb2140df8adbe7bc15a3c62cbd4c401130409be9e4c",
+        "locator": "307d9669c147ee96a11ce2a1c4715ea6495add8562153fb93fb221af633df5f4",
+        "body": "11ef2f606b2b52752f457a4419b5c6fe9f5e759efc49b4edcdb2d6865e9c4d4e"
+      }
+    },
+    "ledger/problems/op-37f7b003ec78a028/references/01M9SGV60SEW7RMQ6NVZJHHFG0.r1.md": {
+      "path": "ledger/problems/op-37f7b003ec78a028/references/01M9SGV60SEW7RMQ6NVZJHHFG0.r1.md",
+      "digest": "992157b602b8449c1a6253406b8c78f8d93d08159a58753d023626da0b4e78ea",
+      "fields": {
+        "id": "942e5750239be4ed425b099780f697f74369b1ab31aecab57fddefd8f8cc3d32",
+        "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
+        "revision": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "createdBy": "a70f736e8985cd5c6614e0d82e59a2ad2136278e7561b5bf344ee428d887b7a1",
+        "createdAt": "0a0eb35351a3723d4d271359911337791ceee560484c7589d1a1617da400910b",
+        "type": "62bf2677b9ec30fcd1213616c78b6ede91fcf2778e6e1e06139f7a0ee9a2f22b",
+        "sourceId": "e6060747e5d0bb56052dd62c698dfdc63ceaa06d8e18ebfeb60c7a16b90dc501",
+        "targetType": "addacb98157ad3b5e9173e8e75df27123d7d7a8d0d476c1f6a03196a4ade7e31",
+        "targetId": "26de47e1b717d99550f2dd189da729b45935cacf1ded94b649b8bddad6affbbb",
+        "role": "f8d9a80af3b79c0e63f54cb2140df8adbe7bc15a3c62cbd4c401130409be9e4c",
+        "locator": "4fd8b0f7f74da360284c749c7037352bd99677573babb4b300de2af30b6d56a3",
+        "body": "b7fb55051ee4926c12b6a913e87e84e1a247711b41c12a8514f90246182a745d"
+      }
     }
   },
   "retiredProjections": {
@@ -57949,6 +58026,29 @@
         "url": "b8579cda10948dfde25db766dd5e71340302d5cf100ba2689579928a18fb35a1",
         "version": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
         "body": "09a166878425d7ebd0a13c00c0ad9c733f710cede98cbdca23fe5a48dd5a48f5"
+      }
+    },
+    "ledger/sources/01M925ER1HQK2XSJKREXVVY7MZ.r1.md": {
+      "path": "ledger/sources/01M925ER1HQK2XSJKREXVVY7MZ.r2.md",
+      "digest": "7e94c5e6ef4fbc8fa9bfd0d03ea078977c447ed4dbc38b72b8428c3494cc37d9",
+      "fields": {
+        "id": "2de017ceb565244e554bd123ab30a86b1344c51b05af1da41d6adc3d4207014f",
+        "schemaVersion": "a51162aeeb057ca4e3df627977231de20b581f0d0d418ca3a111bc0e408ac6cc",
+        "revision": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "createdBy": "a70f736e8985cd5c6614e0d82e59a2ad2136278e7561b5bf344ee428d887b7a1",
+        "createdAt": "0a0eb35351a3723d4d271359911337791ceee560484c7589d1a1617da400910b",
+        "type": "6165ee130f0082e83c5dbe4e93c65bccc46ae9edddd01edc9586c280109ad96f",
+        "title": "f42b6e8e1e8c0425118b0bd610841acffb15f0d16b4be2d0c15ee56b519ac528",
+        "kind": "6063a1499bc5a6aa28e0a5289578ff7b0ca191322764e50c5bcad0cba5431805",
+        "completeness": "8ac24611cfe47c129e37108bc6adc6843c4fe8fb9c37c27fac8a1835ba660307",
+        "authors": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "venue": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "date": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+        "doi": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "arxivId": "8a86bcb114956b0ce7257bf5ccca6fb787d76cb6019a234fe8a0ff2ba3ef7458",
+        "url": "e5d1a71341b1781d74b2ad8eff9db4909c37cb81d2d0c342d70a51a195be51d0",
+        "version": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "body": "b99e6f1158454fb649be9f23b152c789ea50ad5b0cea2701f237de9d38865e5f"
       }
     }
   },
@@ -59511,6 +59611,9 @@
     "reference:op_3b3bfcda365a83a9:ref:3b3b-zhou26": "01M8W6FMXCK8MHPZEP6QZ3K2NH",
     "reference:op_3b3bfcda365a83a9:ref:3b3b-openai26": "01M8W6FMXC5XXGR8QXF11SGBB5",
     "reference:op_ac5fa4581b04f4c2:ref:epur-werner-nonadditivity": "01M8W6FMXCR2PXT5AKRESE4PC4",
-    "source:arxiv:2611.34921v2": "01M9725Q646Y1B7PR7FES20940"
+    "source:arxiv:2611.34921v2": "01M9725Q646Y1B7PR7FES20940",
+    "source:url:https://hexagonmath.org/2612.01599v1": "01M9SGV60SDKJHF8MEZ3SS5V26",
+    "reference:op_37f7b003ec78a028:ref:srtk-lz26": "01M9SGV60SJKCF3ZC4T3GFANQV",
+    "reference:op_37f7b003ec78a028:ref:srtk-ld26": "01M9SGV60SEW7RMQ6NVZJHHFG0"
   }
 }
