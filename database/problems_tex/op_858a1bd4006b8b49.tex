@@ -1,0 +1,67 @@
+% Problem record op_858a1bd4006b8b49. This TeX file is derived from
+% database/problems_json/op_858a1bd4006b8b49.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Can strong data locking beat a channel’s quantum capacity?}
+\label{sec:op_858a1bd4006b8b49}
+
+\paragraph{Problem.}
+In quantum data locking, Alice and Bob use a short secret key to choose how a classical message is encoded and read. Let $\mathcal N$ be a finite-dimensional memoryless quantum channel. For $n$ uses, Alice draws a uniform message $m$ from a set of size $M_n=\lfloor 2^{nR}\rfloor$. Alice and Bob share an independent, uniform key $k$ from a set of size $K_n$, with $\log_2 K_n=o(n)$. Alice prepares the state $\rho_{m,k}$ on the channel inputs. Bob receives $\mathcal N^{\otimes n}(\rho_{m,k})$ and uses $k$ to choose his decoding measurement. His probability of decoding incorrectly, averaged over the message and key, must vanish as $n$ grows.
+
+For strong locking, consider what Eve could learn if she intercepted the entire encoded state before transmission. Without the key, the state she sees for message $m$ is $\bar\rho_m=K_n^{-1}\sum_k\rho_{m,k}$. Eve may perform any joint measurement $\{E_y\}_y$ on the $n$ inputs. Given an outcome $y$ of positive probability, Bayes’ rule gives her posterior distribution
+\begin{equation}
+p(m\mid y)=\frac{\operatorname{Tr}(E_y\bar\rho_m)}
+{\sum_{j=1}^{M_n}\operatorname{Tr}(E_y\bar\rho_j)}.
+\label{eq:q06-posterior}
+\end{equation}
+A strong locking code requires that, for every such measurement and outcome,
+\begin{equation}
+\frac12\sum_{m=1}^{M_n}\left\lvert p(m\mid y)-\frac1{M_n}\right\rvert
+\leq\varepsilon_n,\qquad \lim_{n\to\infty}\varepsilon_n=0.
+\label{eq:q06-locking}
+\end{equation}
+Thus even a rare measurement outcome can change Eve’s probability for any set of messages by at most $\varepsilon_n$.
+
+Let $L_{\mathrm S}(\mathcal N)$ be the supremum of rates $R$ achievable under these reliability and security conditions, and let $Q(\mathcal N)$ be the unassisted quantum capacity. Does there exist a finite-dimensional memoryless channel $\mathcal N$ for which $L_{\mathrm S}(\mathcal N)>Q(\mathcal N)$?
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Guha and coauthors defined the strong locking capacity and asked whether it can strictly exceed quantum capacity \sourcecite{ref:q06-ghk14}{GHK14}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item A noiseless locking code followed by a quantum error-correcting code achieves the unassisted quantum capacity under the strong locking criterion \sourcecite{ref:q06-ghk14}{GHK14}.
+
+  \item Winter proved that weak locking capacity can exceed private capacity. In the weak criterion Eve measures the complementary channel output \sourcecite{ref:q06-win14}{Win14}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[GHK14]}]\label{ref:q06-ghk14}
+  Saikat Guha, Patrick Hayden, Hari Krovi, Seth Lloyd, Cosmo Lupo, Jeffrey H. Shapiro, Masahiro Takeoka, and Mark M. Wilde, \emph{Quantum enigma machines and the locking capacity of a quantum channel}. Physical Review X vol. 4, no. 1, page 011016 (January 2014). \href{https://arxiv.org/abs/1307.5368}{arXiv:1307.5368}. \href{https://doi.org/10.1103/PhysRevX.4.011016}{doi:10.1103/PhysRevX.4.011016}.
+
+  \item[\textup{[Win14]}]\label{ref:q06-win14}
+  A. Winter, ``Weak Locking Capacity of Quantum Channels Can be Much Larger Than Private Capacity,'' \emph{Journal of Cryptology} \textbf{30}, 1--21 (2017). \href{https://doi.org/10.1007/s00145-015-9215-3}{doi:10.1007/s00145-015-9215-3}; \href{https://arxiv.org/abs/1403.6361}{arXiv:1403.6361}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The question asks whether one can communicate at a rate above quantum capacity while keeping the posterior distribution close to uniform for every measurement on the encoded channel inputs.
+
+\subsection*{Field}
+
+Quantum Information Theory; Cryptography
+
+\subsection*{Topic}
+
+Quantum capacity; Private capacity
+
+\subsection*{ID}
+
+\texttt{op\_858a1bd4006b8b49}

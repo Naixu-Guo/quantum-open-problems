@@ -103,6 +103,19 @@ test("pinned OpenAI manuscripts use document URL checks without a registry or ar
   await assert.rejects(verifyArchivalDocuments([mutable], noFetch), /supported document source/);
 });
 
+test("Hexagon manuscripts alone satisfy progress and proposal intake without registry fetching", async () => {
+  const manuscript = "https://hexagonmath.org/2611.01104v1";
+  const links = ["https://hexagonmath.org/pdf/2611.01104v1"];
+  const parsed = parseResearchUpdate(report({ archivalLinks: links }), false);
+  assert.deepEqual(parsed.payload.archivalLinks, [manuscript]);
+  assert.deepEqual(parseSubmission(proposal({ progress: "The linked manuscript reports this result.", archivalLinks: links }), false).payload.archivalLinks, [manuscript]);
+  const noFetch: typeof fetch = async () => { assert.fail("supported Hexagon links use the same URL checks as other preprint repositories"); };
+  await verifyArchivalDocuments(parsed.payload.archivalLinks!, noFetch);
+  const unrelated = "https://hexagonmath.org/about";
+  assert.throws(() => parseResearchUpdate(report({ archivalLinks: [unrelated] }), false), /supported document source/);
+  await assert.rejects(verifyArchivalDocuments([unrelated], noFetch), /supported document source/);
+});
+
 test("HTTP progress filing is opt-in, source-gated, private, rate-limited, and never changes the catalog", async t => {
   const contractDir = path.resolve(import.meta.dirname, "../../contract");
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "qop-progress-"));

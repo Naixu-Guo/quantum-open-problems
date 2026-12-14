@@ -19,6 +19,44 @@ test("new progress cannot substitute arbitrary links, home pages, credentials, o
     assert.throws(() => normalizeArchivalLink(value), undefined, String(value));
 });
 
+test("Hexagon manuscript records and PDFs preserve the explicitly cited version", () => {
+  for (const [input, url] of [
+    ["https://hexagonmath.org/2611.01104v1", "https://hexagonmath.org/2611.01104v1"],
+    ["https://hexagonmath.org/abs/2611.01104v1", "https://hexagonmath.org/2611.01104v1"],
+    ["http://hexagonmath.org/pdf/2611.01104v1", "https://hexagonmath.org/2611.01104v1"],
+    ["https://hexagonmath.org/pdf/2611.01104v12/", "https://hexagonmath.org/2611.01104v12"],
+    ["https://hexagonmath.org/2611.01104/", "https://hexagonmath.org/2611.01104"],
+  ]) assert.deepEqual(normalizeArchivalLink(input), { url, type: "preprint" });
+});
+
+test("Hexagon support accepts only manuscript routes on the official host", () => {
+  for (const value of [
+    "https://hexagonmath.org/",
+    "https://hexagonmath.org/about",
+    "https://hexagonmath.org/admin",
+    "https://hexagonmath.org/sign-in",
+    "https://hexagonmath.org/abs/",
+    "https://hexagonmath.org/api/v1/works/2611.01104v1",
+    "https://hexagonmath.org/src/2611.01104v1",
+    "https://hexagonmath.org/2611.01104v1/source",
+    "https://hexagonmath.org/2613.01104v1",
+    "https://hexagonmath.org/2611.1104v1",
+    "https://hexagonmath.org/2611.01104v0",
+    "https://hexagonmath.org/2611.01104v01",
+    "https://hexagonmath.org/pdf/2611.01104v1.pdf",
+    "https://hexagonmath.org/pdf%2f2611.01104v1",
+    "https://hexagonmath.org/pdf/%32%36%31%31.01104v1",
+    "https://hexagonmath.org/2611.01104v1?download=1",
+    "https://hexagonmath.org/2611.01104v1?",
+    "https://hexagonmath.org/pdf/2611.01104v1#page=1",
+    "https://hexagonmath.org/2611.01104v1#",
+    "https://hexagonmath.org.example.org/2611.01104v1",
+    "https://www.hexagonmath.org/2611.01104v1",
+    "https://user:password@hexagonmath.org/2611.01104v1",
+    "https://hexagonmath.org:9000/2611.01104v1",
+  ]) assert.throws(() => normalizeArchivalLink(value), undefined, value);
+});
+
 test("ECCC accepts report manuscripts and preserves explicit revision downloads", () => {
   for (const [input, url] of [
     ["http://eccc.weizmann.ac.il/report/2026/258", "https://eccc.weizmann.ac.il/report/2026/258/"],

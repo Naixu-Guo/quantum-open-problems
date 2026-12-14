@@ -82,14 +82,20 @@ an explicit conjecture about compositions of PPT maps
   resolving the unrestricted conjecture
   \sourcecite{ref:p32-nechita-park}{NP26}.
 
-  \item Historical GitHub report (2026-09-08): MinboGaoTHU reported random-covariant-channel evidence and a qutrit result for the PPT-squared conjecture. \href{https://github.com/Naixu-Guo/quantum-open-problems/pull/23}{Pull request \#23}.
-
   \item OpenAI reports a trace-preserving PPT channel
   $\Theta:M_{21}(\mathbb C)\to M_{21}(\mathbb C)$ whose square
   $\Theta\circ\Theta$ is not entanglement breaking
   (Theorem~1.3, p.~2) \sourcecite{ref:p32-openai-counterexample}{OAI26}.
   Taking both maps to be $\Theta$ gives a counterexample to the
   unrestricted two-composition conjecture.
+
+  \item Das, B\"auml, and Horodecki report that the composition of any two
+  compatible finite-dimensional PPT channels is key breaking. Its
+  secret-key-agreement capacity is zero even under adaptive protocols
+  with unlimited two-way public communication, with an exponential strong
+  converse (Theorem~1) \sourcecite{ref:p32-das-baeuml-horodecki}{DBH26}.
+  The composed channel may still have an entangled Choi state, so this
+  establishes the key-breaking analogue of the PPT-squared conjecture.
 \end{itemize}
 
 \subsection*{References}
@@ -141,6 +147,12 @@ an explicit conjecture about compositions of PPT maps
   \item[\textup{[OAI26]}]\label{ref:p32-openai-counterexample}
   OpenAI, ``Entanglement with zero distillable secret key in local dimension ten,'' OpenAI Math Release preprint, 27 September 2026.
 \href{https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026/paper.pdf}{manuscript (release version)}.
+
+  \item[\textup{[DBH26]}]\label{ref:p32-das-baeuml-horodecki}
+  S. Das, S. B\"auml, and K. Horodecki, ``The composition of any two PPT
+  channels is key breaking,'' arXiv:2612.02372v1 (2026), preliminary
+  preprint, 1 December 2026.
+  \href{https://arxiv.org/abs/2612.02372v1}{arXiv:2612.02372v1}.
 \end{enumerate}
 
 \subsection*{Comment}

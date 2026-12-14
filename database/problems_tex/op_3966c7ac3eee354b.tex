@@ -1,0 +1,71 @@
+% Problem record op_3966c7ac3eee354b. This TeX file is derived from
+% database/problems_json/op_3966c7ac3eee354b.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Exact tensorization of the qudit depolarizing log-Sobolev constant}
+\label{sec:op_3966c7ac3eee354b}
+
+\paragraph{Problem.}
+Consider $n$ identical qudits, each subject to independent depolarizing noise with the same full-rank stationary state $\sigma$ on $\mathbb C^d$, where $d\geq3$ and $\operatorname{Tr}\sigma=1$. On a single qudit the noise gradually replaces an observable $X$ by its stationary mean times the identity $I$. In the Heisenberg picture, the semigroup $T_t$ and its generator $\mathcal L$ are defined for $t\geq0$ by
+\begin{equation}
+\begin{aligned}
+T_t(X)&:=e^{-t}X+(1-e^{-t})\operatorname{Tr}(\sigma X)I,\\
+\mathcal L(X)&:=X-\operatorname{Tr}(\sigma X)I,\qquad T_t=e^{-t\mathcal L}.
+\end{aligned}
+\label{eq:q11-noise}
+\end{equation}
+On $n$ qudits the stationary state is $\tau:=\sigma^{\otimes n}$ and $T_t^{\otimes n}=e^{-t\mathcal L_n}$. The generator $\mathcal L_n$ is the sum of $n$ local generators, each acting as $\mathcal L$ on one site and as the identity map on the others.
+
+The order-two logarithmic Sobolev inequality compares the entropy of an observable with the rate at which the noise dissipates its squared norm. Take a positive definite observable $X$ on all $n$ sites. Set $Y:=(\tau^{1/4}X\tau^{1/4})^2$, $m:=\operatorname{Tr}Y$, and $\rho_X:=Y/m$. The number $m$ is the squared weighted $L_2$ norm of $X$. Using the ordinary matrix trace and natural logarithms, define the weighted entropy and Dirichlet form by
+\begin{equation}
+\begin{aligned}
+\operatorname{Ent}_{2,\tau}(X)&:=m\operatorname{Tr}\bigl[\rho_X(\ln\rho_X-\ln\tau)\bigr],\\
+\mathcal E_n(X)&:=\operatorname{Tr}\bigl[\tau^{1/2}X\tau^{1/2}\mathcal L_n(X)\bigr].
+\end{aligned}
+\label{eq:q11-functionals}
+\end{equation}
+The Dirichlet form is half the initial rate of decrease of the squared weighted norm under $T_t^{\otimes n}$. The optimal constant $\alpha_n$ is the largest $\alpha$ for which $\alpha\operatorname{Ent}_{2,\tau}(X)\leq\mathcal E_n(X)$ holds for every such $X$. Scalar multiples of the identity have zero entropy and zero Dirichlet form, so they impose no constraint. For a single site, writing $\lambda$ for the smallest eigenvalue of $\sigma$, the known value is $\alpha_1=(1-2\lambda)/\ln((1-\lambda)/\lambda)$ \sourcecite{ref:q11-bdr20}{BDR20}.
+
+Does $\alpha_n=\alpha_1$ hold for every positive integer $n$ and every such $\sigma$, even when the observable acts jointly on all $n$ qudits?
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Dong, Gao, Ou, Yao and Zhou pose exact tensorization of the logarithmic Sobolev constant beyond qubits in their discussion of open problems \sourcecite{ref:q11-dgo26}{DGO26}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Beigi, Datta and Rouzé evaluated the single-site constant for the generalized depolarizing semigroup and proved exact tensorization in local dimension two \sourcecite{ref:q11-bdr20}{BDR20}.
+
+  \item In every local dimension and at every tensor power, Dong and coauthors lower-bound the product constant by $2/(3\ln 2)$ times the single-site value \sourcecite{ref:q11-dgo26}{DGO26}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[DGO26]}]\label{ref:q11-dgo26}
+  Yangjing Dong, Li Gao, Fengning Ou, Penghui Yao, and Haigang Zhou, \emph{Dimension-Free Approximate Tensorization of Quantum Hypercontractivity for Qudit Depolarizing Semigroups}. Preprint (2026). \href{https://arxiv.org/abs/2606.17729}{arXiv:2606.17729}.
+
+  \item[\textup{[BDR20]}]\label{ref:q11-bdr20}
+  Salman Beigi, Nilanjana Datta, and Cambyse Rouzé, \emph{Quantum reverse hypercontractivity: its tensorization and application to strong converses}. Communications in Mathematical Physics 376(2), 753-794 (2020). \href{https://arxiv.org/abs/1804.10100}{arXiv:1804.10100}. \href{https://doi.org/10.1007/s00220-020-03739-8}{doi:10.1007/s00220-020-03739-8}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+Testing the product inequality on an observable supported on one site gives the single-site value as an upper bound. The question is whether one can attain this bound for every blocklength.
+
+\subsection*{Field}
+
+Quantum Information Theory
+
+\subsection*{Topic}
+
+Matrix and entropy inequalities; Open quantum systems
+
+\subsection*{ID}
+
+\texttt{op\_3966c7ac3eee354b}

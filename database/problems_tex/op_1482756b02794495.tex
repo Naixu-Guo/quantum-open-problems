@@ -20,38 +20,61 @@ For compatible states, let
   \label{eq:p68-state-divergences}
 \end{equation}
 with the standard support conventions.  For either divergence
-$\mathbf D\in\{D_{\max},\widehat D_\alpha\}$, define its channel extension
+$\mathbf D\in\{D_{\max},\widehat D_\alpha\}$ and channels
+$\mathcal N,\mathcal M:X\to Y$, define the channel extension
 and channel-amortized extension by
 \begin{equation}
   \begin{aligned}
   \mathbf D_{\rm ch}(\mathcal N\|\mathcal M)
-    &:=\sup_{\rho_{RA}}
+    &:=\sup_{\rho_{SX}}
        \mathbf D(\mathcal N(\rho)\|\mathcal M(\rho)),\\
   \mathbf D_{\rm ch}^{A}(\mathcal N\|\mathcal M)
-    &:=\sup_{\rho_{RA},\sigma_{RA}}
+    &:=\sup_{\rho_{SX},\sigma_{SX}}
        \{\mathbf D(\mathcal N(\rho)\|\mathcal M(\sigma))
          -\mathbf D(\rho\|\sigma)\},
   \end{aligned}
   \label{eq:p68-channel-amortization}
 \end{equation}
-In Eq.~\eqref{eq:p68-channel-amortization}, identity maps on $R$ are implicit,
-and the optimizations allow an arbitrary reference of sufficient finite
-dimension.  For superchannels
-$\Theta_1,\Theta_2$, set
+In Eq.~\eqref{eq:p68-channel-amortization}, identity maps on $S$ are
+implicit, and each optimization allows an arbitrary finite-dimensional
+state reference. Let $\Theta_1,\Theta_2$ map channels $A\to B$ to
+channels $C\to D$. Define the slot-unassisted quantities by
 \begin{equation}
   \begin{aligned}
   \mathbf D_{\rm sc}(\Theta_1\|\Theta_2)
-    &:=\sup_{\mathcal N}
+    &:=\sup_{\mathcal N:A\to B}
       \mathbf D_{\rm ch}(\Theta_1(\mathcal N)\|\Theta_2(\mathcal N)),\\
   \mathbf D_{\rm sc}^{A}(\Theta_1\|\Theta_2)
-    &:=\sup_{\mathcal N,\mathcal M}
+    &:=\sup_{\mathcal N,\mathcal M:A\to B}
       \{\mathbf D_{\rm ch}^{A}
           (\Theta_1(\mathcal N)\|\Theta_2(\mathcal M))
         -\mathbf D_{\rm ch}^{A}(\mathcal N\|\mathcal M)\}.
   \end{aligned}
   \label{eq:p68-superchannel-amortization}
 \end{equation}
-Is
+For comparison, slot assistance allows a joint channel on $AR\to BR$.
+Write $\Theta_i^R:=\Theta_i\otimes\mathcal I_R$ for the extension
+acting trivially on $R$, where $\mathcal I_R$ is the identity
+superchannel. The corresponding quantities are
+\begin{equation}
+  \begin{aligned}
+  \mathbf D_{\rm sc,ref}(\Theta_1\|\Theta_2)
+    &:=\sup_{\substack{R\\\mathcal N:AR\to BR}}
+      \mathbf D_{\rm ch}
+        (\Theta_1^R(\mathcal N)\|\Theta_2^R(\mathcal N)),\\
+  \mathbf D_{\rm sc,ref}^{A}(\Theta_1\|\Theta_2)
+    &:=\sup_{\substack{R\\\mathcal N,\mathcal M:AR\to BR}}
+      \{\mathbf D_{\rm ch}^{A}
+        (\Theta_1^R(\mathcal N)\|\Theta_2^R(\mathcal M))
+        -\mathbf D_{\rm ch}^{A}(\mathcal N\|\mathcal M)\}.
+  \end{aligned}
+  \label{eq:p68-reference-assisted-amortization}
+\end{equation}
+Here $R$ ranges over all positive finite dimensions; the inserted
+channels need not factor across the slot and reference.
+Every channel divergence independently optimizes its state reference $S$.
+For the slot-unassisted quantities in
+Eq.~\eqref{eq:p68-superchannel-amortization}, is
 \begin{equation}
   \mathbf D_{\rm sc}^{A}(\Theta_1\|\Theta_2)
   =\mathbf D_{\rm sc}(\Theta_1\|\Theta_2)
@@ -59,21 +82,21 @@ Is
 \end{equation}
 for $\mathbf D=\widehat D_\alpha$ in Eq.~\eqref{eq:p68-state-divergences},
 $1<\alpha\leq2$, and all superchannel pairs? The definitions also include $D_{\max}$ to state its settled
-subcase below. The amortized suprema use pairs with finite subtracted
-divergence; other infinite values have the standard support convention.
+subcase below. For both conventions, every amortized supremum uses
+only pairs with finite subtracted divergence; other infinite values
+follow the standard support convention.
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
-Hirche's Remark 5.4, after Eqs.~(75)--(77), leaves amortization collapse
-open in general superchannel discrimination settings
-\sourcecite{ref:p68-hirche}{Hir23}. For the nested definition in
-Eq.~\eqref{eq:p68-superchannel-amortization}, the max-relative-entropy
-case follows directly from CP order, as shown below; the remaining target
-here is the geometric R\'enyi case.
+Hirche's Remark 5.4, after Eqs.~(75)--(77), asked about amortization
+collapse in general superchannel discrimination settings. His
+Eqs.~(33) and (39) define the ordinary and nested amortized quantities
+with a reference passing through the inserted channel
+\sourcecite{ref:p68-hirche}{Hir23}.
 
 \subsection*{Progress}
 
@@ -126,6 +149,30 @@ This is a direct consequence of the cited channel CP-order characterization
 \sourcecite{ref:p68-wilde-berta-hirche-kaur}{WBHK20}; it does not prove
 collapse of Hirche's larger fully amortized quantities
 \sourcecite{ref:p68-hirche}{Hir23}.
+
+  \item The equality in Eq.~\eqref{eq:p68-superchannel-collapse} is false.
+Savadatti's Theorem~1 gives a slot-unassisted counterexample for every
+$1<\alpha\leq2$. It uses two superchannels that prepare different
+diagonal qutrit states, apply the inserted qutrit-to-qubit channel,
+and dephase the output. At $\alpha=2$ the shared-channel optimum is
+$\log_2(3/2)$, while a pair of distinct insertions achieves
+$\log_2(183/116)>\log_2(3/2)$ after subtracting its channel divergence.
+On the same example, an assisted insertion can retain all three input
+labels in $R$, giving ordinary and nested amortized values of
+$\log_2(5/3)$ at $\alpha=2$
+\sourcecite{ref:p68-savadatti26}{Sav26}
+(\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/155}{GitHub \#155}).
+
+  \item For the distinct slot-assisted quantities in
+Eq.~\eqref{eq:p68-reference-assisted-amortization}, Mohr's Theorem~1
+proves nested amortization collapse for every pair of finite-dimensional
+deterministic physical superchannels and every $1<\alpha\leq2$.
+The equality
+includes singular supports and infinite divergences. An inserted
+reference of dimension $\dim(C)\dim(A)\dim(B)$ suffices for the ordinary
+supremum, where $C$ is the input of the output channel
+\sourcecite{ref:p68-mohr26}{Moh26}
+(\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/137}{GitHub \#137}).
 \end{itemize}
 
 \subsection*{References}
@@ -153,16 +200,26 @@ collapse of Hirche's larger fully amortized quantities
   \emph{Quantum} \textbf{7}, 1064 (2023).
   \href{https://doi.org/10.22331/q-2023-07-25-1064}{doi:10.22331/q-2023-07-25-1064};
   \href{https://arxiv.org/abs/2103.02404}{arXiv:2103.02404}.
+
+  \item[\textup{[Moh26]}]\label{ref:p68-mohr26}
+  V. Mohr, ``Amortization collapse for reference stabilized geometric
+  R\'enyi superchannel divergences,'' Zenodo preprint (2026).
+  \href{https://doi.org/10.5281/zenodo.23215121}{doi:10.5281/zenodo.23215121}.
+
+  \item[\textup{[Sav26]}]\label{ref:p68-savadatti26}
+  S. Savadatti, ``Failure of Geometric R\'enyi Amortization Collapse
+  Without Slot Assistance,'' Zenodo preprint (2026).
+  \href{https://doi.org/10.5281/zenodo.24266097}{doi:10.5281/zenodo.24266097}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The remaining displayed question is geometric R\'enyi amortization
-collapse for nested-adaptive superchannel discrimination. The
-max-relative-entropy subcase is settled by
-Eq.~\eqref{eq:p68-nested-max-order}. Whether the larger fully amortized
-divergences controlling braided and fully general strategies collapse is a
-further, stronger question.
+The state-test reference $S$ and the slot register $R$ are distinct
+resources: only the latter enlarges the inserted channel's input
+and output. These results concern the nested quantities for
+$1<\alpha\leq2$. Hirche's larger fully amortized divergence in
+Eq.~(40) is a separate question
+\sourcecite{ref:p68-hirche}{Hir23}.
 
 \subsection*{Field}
 

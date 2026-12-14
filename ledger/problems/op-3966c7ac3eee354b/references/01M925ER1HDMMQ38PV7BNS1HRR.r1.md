@@ -1,0 +1,14 @@
+---
+id: "01M925ER1HDMMQ38PV7BNS1HRR"
+schemaVersion: "1.0"
+revision: 1
+createdBy: "01M1VDQX7KEACQQ8KY2HZ5DTFK"
+createdAt: "2026-12-05T03:55:07.355Z"
+type: "Reference"
+sourceId: "01M925ER1H0FWWHZ3M2KSRX29C"
+targetType: "problem"
+targetId: "01M91W5DNEZMMVHRWAQWANKQEZ"
+role: "related"
+locator: "BDR20"
+---
+Salman Beigi, Nilanjana Datta, and Cambyse Rouzé, *Quantum reverse hypercontractivity: its tensorization and application to strong converses*. Communications in Mathematical Physics 376(2), 753-794 (2020). [arXiv:1804.10100](https://arxiv.org/abs/1804.10100). [doi:10.1007/s00220-020-03739-8](https://doi.org/10.1007/s00220-020-03739-8).

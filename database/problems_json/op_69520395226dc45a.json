@@ -53,8 +53,8 @@
     "Other repeated-composition theorems prove eventual entanglement\n  breaking for broad PPT families, but not after exactly two maps\n  \\sourcecite{ref:p32-kennedy}{KMP18}.",
     "A 2026 qutrit theorem proves a stronger statement for cones larger\n  than the PPT cone: the composition of any completely positive map whose\n  Choi matrix is $1$-undistillable with any map whose Choi matrix has\n  Schmidt number at most two is entanglement breaking in either order, and\n  the $1$-undistillable cone is exactly the largest qutrit cone with this\n  property.  The result also extends to arbitrary selective measurements\n  on the intermediate systems, but its dimension-specific hypothesis\n  does not cover higher dimensions \\sourcecite{ref:p32-an-lee}{AL26}.",
     "Nechita and Park introduced random covariant channels, including random\n  diagonal-orthogonal-covariant channels, and proved that the composition of\n  two random diagonal-orthogonal-covariant channels is generically\n  entanglement breaking, giving higher-dimensional generic evidence without\n  resolving the unrestricted conjecture\n  \\sourcecite{ref:p32-nechita-park}{NP26}.",
-    "Historical GitHub report (2026-09-08): MinboGaoTHU reported random-covariant-channel evidence and a qutrit result for the PPT-squared conjecture. \\href{https://github.com/Naixu-Guo/quantum-open-problems/pull/23}{Pull request \\#23}.",
-    "OpenAI reports a trace-preserving PPT channel\n  $\\Theta:M_{21}(\\mathbb C)\\to M_{21}(\\mathbb C)$ whose square\n  $\\Theta\\circ\\Theta$ is not entanglement breaking\n  (Theorem~1.3, p.~2) \\sourcecite{ref:p32-openai-counterexample}{OAI26}.\n  Taking both maps to be $\\Theta$ gives a counterexample to the\n  unrestricted two-composition conjecture."
+    "OpenAI reports a trace-preserving PPT channel\n  $\\Theta:M_{21}(\\mathbb C)\\to M_{21}(\\mathbb C)$ whose square\n  $\\Theta\\circ\\Theta$ is not entanglement breaking\n  (Theorem~1.3, p.~2) \\sourcecite{ref:p32-openai-counterexample}{OAI26}.\n  Taking both maps to be $\\Theta$ gives a counterexample to the\n  unrestricted two-composition conjecture.",
+    "Das, B\\\"auml, and Horodecki report that the composition of any two\n  compatible finite-dimensional PPT channels is key breaking. Its\n  secret-key-agreement capacity is zero even under adaptive protocols\n  with unlimited two-way public communication, with an exponential strong\n  converse (Theorem~1) \\sourcecite{ref:p32-das-baeuml-horodecki}{DBH26}.\n  The composed channel may still have an entangled Choi state, so this\n  establishes the key-breaking analogue of the PPT-squared conjecture."
   ],
   "references": [
     {
@@ -96,6 +96,11 @@
       "key": "OAI26",
       "label": "ref:p32-openai-counterexample",
       "tex": "OpenAI, ``Entanglement with zero distillable secret key in local dimension ten,'' OpenAI Math Release preprint, 27 September 2026.\n\\href{https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026/paper.pdf}{manuscript (release version)}."
+    },
+    {
+      "key": "DBH26",
+      "label": "ref:p32-das-baeuml-horodecki",
+      "tex": "S. Das, S. B\\\"auml, and K. Horodecki, ``The composition of any two PPT\n  channels is key breaking,'' arXiv:2612.02372v1 (2026), preliminary\n  preprint, 1 December 2026.\n  \\href{https://arxiv.org/abs/2612.02372v1}{arXiv:2612.02372v1}."
     }
   ],
   "comment": "The catalog designates the unrestricted conjecture Solved by the reported\n  counterexample in \\sourcecite{ref:p32-openai-counterexample}{OAI26}, a\n  preprint. The positive results in dimensions two and three and for the\n  structured families listed in Progress remain valid. The construction\n  uses dimension $21$ and does not determine the smallest counterexample\n  dimension."

@@ -7,12 +7,12 @@
 \paragraph{Problem.}
 Alice, Bob, and Charlie share $n$ perfect Bell pairs on each of the edges $AB$, $BC$, and $CA$. Let $\Phi_2$ be the projector onto $(\ket{00}+\ket{11})/\sqrt{2}$. The state of one triangle is $\tau_\triangle=\Phi_2^{AB}\otimes\Phi_2^{BC}\otimes\Phi_2^{CA}$.
 
-For a proposed rate $r$, the parties aim to distill $\lfloor rn\rfloor$ copies of the tripartite W state with vanishing trace-distance error on the full target. Let $\mathrm{W}_3$ be the projector onto $(\ket{100}+\ket{010}+\ket{001})/\sqrt{3}$.
+For a proposed rate $r$, the parties aim to distill $\lfloor rn\rfloor$ copies of the tripartite W state with vanishing trace-norm error on the full target. Let $\mathrm{W}_3$ be the projector onto $(\ket{100}+\ket{010}+\ket{001})/\sqrt{3}$.
 
 What is the optimal LOCC distillation rate $R_{\triangle\to\mathrm{W}}$? The rate is defined by
 \begin{equation}
   R_{\triangle\to\mathrm{W}}=\sup\left\{r\geq 0:\lim_{n\to\infty}\inf_{\Lambda_n\in\mathrm{LOCC}}
-  \tfrac12\left\lVert\Lambda_n\bigl(\tau_\triangle^{\otimes n}\bigr)
+  \left\lVert\Lambda_n\bigl(\tau_\triangle^{\otimes n}\bigr)
   -\mathrm{W}_3^{\otimes\lfloor rn\rfloor}\right\rVert_1=0\right\}.
   \label{eq:triangle-w-rate}
 \end{equation}

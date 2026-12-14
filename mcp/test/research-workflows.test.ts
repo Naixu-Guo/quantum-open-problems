@@ -137,7 +137,24 @@ test("maintained catalog research workflows through the official HTTP SDK", { ti
   const thermal = record("op_2beed65d248be57a");
   const petz = record("op_87c77263c8bab523");
   const amplitude = record("op_fcd21a1a5021e464");
-  const ids = (page: SearchPage) => page.problems.map(problem => problem.id);
+  const ids = (page: Pick<SearchPage, "problems">) => page.problems.map(problem => problem.id);
+  const allSummaries = async (filters: Json) => {
+    const args = { ...filters, limit: 200 };
+    let page = await call<SearchPage>("search_problems", args);
+    const { catalogVersion, total } = page;
+    const problems = [...page.problems];
+    while (page.nextCursor !== null) {
+      assert.ok(problems.length < total, "Summary pagination must terminate");
+      page = await call<SearchPage>("search_problems", { ...args, cursor: page.nextCursor });
+      assert.equal(page.catalogVersion, catalogVersion);
+      assert.equal(page.total, total);
+      assert.ok(page.problems.length > 0, "Each continuation adds records");
+      problems.push(...page.problems);
+    }
+    assert.equal(problems.length, total);
+    assert.equal(new Set(ids({ problems })).size, total);
+    return { problems, total, catalogVersion };
+  };
 
   await t.test("sampling is not cached and ambiguous or empty read parameters are rejected", async () => {
     const sample = await fetch(`${origin}/api/v1/problems/sample?status=Unsolved`);
@@ -300,7 +317,7 @@ test("maintained catalog research workflows through the official HTTP SDK", { ti
       { area: "Quantum Computation", status: "Unsolved", sort: "title" },
       { status: "Unsolved", sort: "title" },
     ]) {
-      const summary = await call<SearchPage>("search_problems", { ...filters, limit: 200 });
+      const summary = await allSummaries(filters);
       const expectedRecords = records.filter(record => record.status === "Unsolved" && (!filters.area || record.fields.some(f => ["Quantum Algorithms", "Quantum Complexity"].includes(f))));
       assert.deepEqual(new Set(ids(summary)), new Set(expectedRecords.map(record => record.ulid)));
       const collected: string[] = [];
@@ -455,7 +472,7 @@ test("maintained catalog research workflows through the official HTTP SDK", { ti
   });
 
   await t.test("sampling uses every matching candidate, including the final row beyond a default page", async t => {
-    const all = await call<SearchPage>("search_problems", { status: "Unsolved", limit: 200 });
+    const all = await allSummaries({ status: "Unsolved" });
     assert.ok(all.total > 50, "The fixture exercises candidates beyond the default first page");
     let upperBound: number | undefined;
     const originalRandomInt = crypto.randomInt;
@@ -480,7 +497,7 @@ test("maintained catalog research workflows through the official HTTP SDK", { ti
       assert.equal(crypto.randomInt, originalRandomInt);
       syncBuiltinESMExports();
     }
-    const algorithms = await call<SearchPage>("search_problems", { area: "Quantum algorithm", status: "Unsolved", limit: 200 });
+    const algorithms = await allSummaries({ area: "Quantum algorithm", status: "Unsolved" });
     const sample = await call<Sample>("sample_problem", { area: "Quantum algorithm" });
     assert.equal(sample.total, algorithms.total);
     assert.ok(sample.problem && ids(algorithms).includes(sample.problem.id));

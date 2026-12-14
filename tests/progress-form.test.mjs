@@ -21,6 +21,20 @@ test("new progress requires a supported document link for every report type", ()
   assert.equal(check({ ...example(), archivalLinks: ["2601.12345v2"] }).report.archivalLinks[0], `${source}v2`);
 });
 
+test("a Hexagon manuscript alone satisfies the form and survives the GitHub handoff", () => {
+  const manuscript = "https://hexagonmath.org/2611.01104v1";
+  const { report, errors } = check({ ...example(), archivalLinks: ["https://hexagonmath.org/pdf/2611.01104v1"],
+    citation: "K. Zhou, Uniform Quantum Fourier Transforms from Fast Integer Multiplication, Hexagon:2611.01104v1 (2026)." });
+  assert.deepEqual(errors, []);
+  assert.deepEqual(report.archivalLinks, [manuscript], "no second manuscript is needed to make the primary source eligible");
+  assert.match(publicProgressText(report), /https:\/\/hexagonmath\.org\/2611\.01104v1/u);
+  const url = new URL(githubReportUrl(report, config.repositoryUrl));
+  assert.equal(url.searchParams.get("archival_links"), manuscript);
+  const page = renderProgressContribute({ config, root: "../../", records: [{ id: "op001", title: { text: "An example problem" } }] });
+  assert.match(page, /Hexagon manuscript/u);
+  assert.equal(Object.hasOwn(report, "status"), false, "source eligibility cannot set a research status");
+});
+
 test("historical requests need an original project report, not a manuscript or a new status", () => {
   const report = { ...example(), kind: "historical", archivalLinks: [], historicalUrl: original };
   assert.deepEqual(check(report).errors, []);

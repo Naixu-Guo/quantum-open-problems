@@ -14,9 +14,10 @@
 % 2. Put only the descriptive title in \section; the site never shows a
 %    problem number, so do not prefix the title with "Problem N".
 % 3. Put every displayed expression in a numbered equation environment, give
-%    it a unique label of the form eq:<prefix>-description, and cite it with
-%    \eqref. Choose a short prefix unique to this record (for example the last
-%    four characters of the ID).
+%    it a unique label of the form eq:<prefix>-description, and integrate it
+%    grammatically into the surrounding sentence. Use \eqref for helpful later
+%    references; avoid forward references unless essential. Choose a short
+%    prefix unique to this record (for example the last four characters of the ID).
 % 4. Use record-specific reference labels of the form ref:<prefix>-description.
 % 5. Make each problem statement independent and self-contained. Describe
 %    relationships to other problems only in the Comment subsection.
@@ -37,11 +38,12 @@
 
 \paragraph{Problem.}
 State the problem here without relying on another problem's definitions or
-notation.  Introduce each displayed equation in the prose, then use a numbered
-and labeled equation environment.  Refer back to every display using
-\eqref{eq:PREFIX-description}.
+notation. Integrate each display into its surrounding sentence and use a
+numbered, labeled equation environment. Use equation references only when they
+help the reader, normally after the equation has appeared. For example, a
+fixed point $x$ of a map $f$ satisfies
 \begin{equation}
-  f(x)=x,
+  f(x)=x.
   \label{eq:PREFIX-description}
 \end{equation}
 

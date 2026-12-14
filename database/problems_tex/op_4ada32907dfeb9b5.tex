@@ -7,12 +7,12 @@
 \paragraph{Problem.}
 Alice, Bob, and Charlie share $n$ copies of a triangle of dephased Bell pairs. Let $\Phi_2$ be the projector onto $(\ket{00}+\ket{11})/\sqrt{2}$ and $\Phi_2^-$ the projector onto $(\ket{00}-\ket{11})/\sqrt{2}$. An independent phase flip on each edge, with known probability $p$, gives the edge state $\sigma_p=(1-p)\Phi_2+p\Phi_2^-$. The state of one triangle is $\tau_p=\sigma_p^{AB}\otimes\sigma_p^{BC}\otimes\sigma_p^{CA}$. The parties receive only the edge qubits.
 
-For a proposed rate $r$, the parties aim to distill $\lfloor rn\rfloor$ copies of the tripartite GHZ state with vanishing trace-distance error on the full target. Let $\mathrm{GHZ}_3$ be the projector onto $(\ket{000}+\ket{111})/\sqrt{2}$.
+For a proposed rate $r$, the parties aim to distill $\lfloor rn\rfloor$ copies of the tripartite GHZ state with vanishing trace-norm error on the full target. Let $\mathrm{GHZ}_3$ be the projector onto $(\ket{000}+\ket{111})/\sqrt{2}$.
 
 What is the optimal LOCC distillation rate $R_\triangle(p)$ for $0<p<1/2$? The rate is defined by
 \begin{equation}
   R_\triangle(p)=\sup\left\{r\geq 0:\lim_{n\to\infty}\inf_{\Lambda_n\in\mathrm{LOCC}}
-  \tfrac12\left\lVert\Lambda_n\bigl(\tau_p^{\otimes n}\bigr)
+  \left\lVert\Lambda_n\bigl(\tau_p^{\otimes n}\bigr)
   -\mathrm{GHZ}_3^{\otimes\lfloor rn\rfloor}\right\rVert_1=0\right\}.
   \label{eq:deph-triangle-rate}
 \end{equation}

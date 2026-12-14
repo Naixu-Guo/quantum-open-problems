@@ -1,0 +1,57 @@
+% Problem record op_be6ef344bdef0646. This TeX file is derived from
+% database/problems_json/op_be6ef344bdef0646.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Classical versus quantum advice for BQP}
+\label{sec:op_be6ef344bdef0646}
+
+\paragraph{Problem.}
+Does $\mathsf{BQP}/\mathsf{poly}=\mathsf{BQP}/\mathsf{qpoly}$ hold for total decision languages without an oracle? A uniform polynomial-time quantum algorithm receives a trusted polynomial-size advice string or quantum state depending only on the input length $n$. A fresh copy of the same advice must work for every input of length $n$, with error at most $1/3$ on each input.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Aaronson studied quantum advice for bounded-error decision algorithms \sourcecite{ref:cc29-aar04}{Aar04}. Aaronson, Buhrman, and Kretschmer explicitly asked whether classical advice suffices for the same languages \sourcecite{ref:cc29-abk23}{ABK23}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Classical advice can be encoded in computational basis states, so $\mathsf{BQP}/\mathsf{poly}\subseteq\mathsf{BQP}/\mathsf{qpoly}$. Aaronson and Drucker proved $\mathsf{BQP}/\mathsf{qpoly}\subseteq\mathsf{QMA}/\mathsf{poly}$, where the simulation can also use an untrusted quantum witness \sourcecite{ref:cc29-ad10}{AD10}.
+
+  \item Aaronson, Buhrman, and Kretschmer proved an unconditional advantage for quantum advice on relational problems, in which more than one output may be valid \sourcecite{ref:cc29-abk23}{ABK23}. For decision languages, Bostanci, Huang, and Vaikuntanathan separated the advice classes relative to a classical oracle \sourcecite{ref:cc29-bhv26}{BHV26}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Aar04]}]\label{ref:cc29-aar04}
+  Scott Aaronson, “Limitations of Quantum Advice and One-Way Communication,” preprint (2004). \href{https://arxiv.org/abs/quant-ph/0402095}{arXiv:quant-ph/0402095}.
+
+  \item[\textup{[AD10]}]\label{ref:cc29-ad10}
+  S. Aaronson and A. Drucker, ``A Full Characterization of Quantum Advice,'' \emph{SIAM Journal on Computing} \textbf{43}, 1131--1183 (2014). \href{https://doi.org/10.1137/110856939}{doi:10.1137/110856939}; \href{https://arxiv.org/abs/1004.0377}{arXiv:1004.0377}.
+
+  \item[\textup{[ABK23]}]\label{ref:cc29-abk23}
+  Scott Aaronson, Harry Buhrman, and William Kretschmer, “A Qubit, a Coin, and an Advice String Walk Into a Relational Problem,” preprint (2023). \href{https://arxiv.org/abs/2302.10332}{arXiv:2302.10332}.
+
+  \item[\textup{[BHV26]}]\label{ref:cc29-bhv26}
+  John Bostanci, Andrew Huang, and Vinod Vaikuntanathan, “Separating Quantum and Classical Advice with Good Codes,” preprint (2026). \href{https://arxiv.org/abs/2602.09385}{arXiv:2602.09385}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+For a total decision language, the advice for a given length must enable the algorithm to return the prescribed membership bit on every input of that length. The power of classical and quantum advice under this requirement remains open without an oracle.
+
+\subsection*{Field}
+
+Quantum Complexity
+
+\subsection*{Topic}
+
+Computational complexity and computability
+
+\subsection*{ID}
+
+\texttt{op\_be6ef344bdef0646}

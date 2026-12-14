@@ -1,0 +1,56 @@
+% Problem record op_c3da436266e42711. This TeX file is derived from
+% database/problems_json/op_c3da436266e42711.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Nontrivial tensor-stable positive maps}
+\label{sec:op_c3da436266e42711}
+
+\paragraph{Problem.}
+Does there exist a complex-linear map $L:M_{d_A}(\mathbb C)\to M_{d_B}(\mathbb C)$ in fixed finite dimensions $d_A,d_B\geq2$ that is positive under every tensor power and is neither completely positive nor completely copositive?
+
+Positivity under every tensor power means that
+\begin{equation}
+L^{\otimes n}(X)\succeq0\qquad\text{for every integer }n\geq1\text{ and every }X\succeq0\text{ in }M_{d_A^n}(\mathbb C).
+\label{eq:p40-powers}
+\end{equation}
+Complete copositivity means that $T\circ L$ is completely positive, where $T$ denotes transposition on the output.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Müller-Hermes, Reeb and Wolf formulate the all-powers question \sourcecite{ref:p40-mrw16}{MRW16}. It also appears as Open Problem S8 of Das, Bäuml and Horodecki \sourcecite{ref:p40-dbh26}{DBH26}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item For each prescribed finite $n$, Müller-Hermes, Reeb and Wolf construct a map that is neither completely positive nor completely copositive and whose $n$th tensor power is positive. They also rule out a map satisfying Eq.~\eqref{eq:p40-powers} when either the input or the output is two dimensional \sourcecite{ref:p40-mrw16}{MRW16}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[MRW16]}]\label{ref:p40-mrw16}
+  A. Müller-Hermes, D. Reeb and M. M. Wolf, ``Positivity of linear maps under tensor powers,'' \emph{Journal of Mathematical Physics} \textbf{57}, 015202 (2016). \href{https://arxiv.org/abs/1502.05630}{arXiv:1502.05630}.
+
+  \item[\textup{[DBH26]}]\label{ref:p40-dbh26}
+  S. Das, S. Bäuml and K. Horodecki, ``The composition of any two PPT channels is key breaking,'' preprint (2026). \href{https://arxiv.org/abs/2612.02372v1}{arXiv:2612.02372v1}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The quantifier over $n$ applies to a single fixed map. The remaining dimensions therefore satisfy $d_A,d_B\geq3$. Müller-Hermes, Reeb and Wolf show that an affirmative answer would imply NPT bound entanglement \sourcecite{ref:p40-mrw16}{MRW16}. The converse remains open. In particular, taking the partial transpose of a state as a Choi operator yields a completely copositive map \sourcecite{ref:p40-dbh26}{DBH26}.
+
+\subsection*{Field}
+
+Quantum Information Theory
+
+\subsection*{Topic}
+
+Quantum channel structure; Matrix and entropy inequalities; Bound entanglement
+
+\subsection*{ID}
+
+\texttt{op\_c3da436266e42711}

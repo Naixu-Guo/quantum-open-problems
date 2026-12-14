@@ -1,8 +1,8 @@
 /** Source identification for documented reports, not an assessment of their claims. */
-export const SOURCE_GUIDANCE = "Use an arXiv or Zenodo manuscript, a supported preprint repository, a journal article, or a paper DOI. GitHub posts, personal pages, shared files, and attachments alone are insufficient for new progress.";
+export const SOURCE_GUIDANCE = "Use an arXiv, Zenodo, or Hexagon manuscript, a supported preprint repository, a journal article, or a paper DOI. GitHub posts, personal pages, shared files, and attachments alone are insufficient for new progress.";
 
 export const SUPPORTED_SOURCE_NAMES = Object.freeze([
-  "arXiv", "Zenodo manuscripts", "IACR ePrint", "ECCC reports", "HAL", "OSF Preprints",
+  "arXiv", "Zenodo manuscripts", "Hexagon manuscripts", "IACR ePrint", "ECCC reports", "HAL", "OSF Preprints",
   "bioRxiv", "medRxiv", "Preprints.org", "paper DOIs",
   "OpenAI math manuscript PDFs pinned to a full commit hash",
   "APS", "IOP", "Springer", "Nature", "Science", "ACM", "SIAM", "Wiley",
@@ -57,6 +57,12 @@ export function normalizeArchivalLink(value) {
   if (host === "zenodo.org") {
     const match = /^\/records?\/([1-9]\d*)(?:\/?|\/files\/[^/]+)$/u.exec(pathname);
     if (match) return { url: `https://zenodo.org/records/${match[1]}`, type: "zenodo" };
+  }
+  // Hexagon record and reading-PDF links identify the same manuscript version.
+  // Use the raw path and exact host so encoded separators and other routes do not qualify.
+  const hexagon = /^\/(?:(?:abs|pdf)\/)?(\d{2}(?:0[1-9]|1[0-2])\.\d{5}(?:v[1-9]\d*)?)\/?$/u.exec(url.pathname);
+  if (url.hostname === "hexagonmath.org" && !/[?#]/u.test(text) && hexagon) {
+    return { url: `https://hexagonmath.org/${hexagon[1]}`, type: "preprint" };
   }
   if (host === "eprint.iacr.org" && /^\/\d{4}\/\d+(?:\.pdf)?\/?$/u.test(pathname)) {
     return { url: `https://${host}${pathname.replace(/\.pdf$/u, "").replace(/\/$/u, "")}`, type: "preprint" };
