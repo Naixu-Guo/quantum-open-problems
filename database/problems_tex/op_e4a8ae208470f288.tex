@@ -95,18 +95,39 @@ quantum memory in three spatial dimensions as an outstanding open problem
   lifetime required by Eq.~\eqref{eq:p9-self-correction-condition}
   \sourcecite{ref:p9-baspin}{Bas25}.
 
-  \item A 2026 preprint by Balasubramanian, Davydova, and Lin constructs
-  bounded-density, geometrically local three-dimensional CSS stabilizer
-  Hamiltonians encoding one qubit, gives an explicit renormalization decoder,
-  and proves a low-temperature lifetime
-  $T_{\mathrm{mem}}\ge\exp(\Theta(n^\eta))$ for some $\eta>0$ under local
-  Gibbs-stationary Lindbladian dynamics.  Theorem~1.1 and Eq.~(49) use the mixed thermal
-  encoding $\rho_L\otimes\rho_{\beta,\mathrm{syndrome}}$, however, rather than
-  the isometric ground-space encoding $\mathcal V_L$ imposed in this problem.
-  It therefore establishes self-correction in the paper's thermal-encoding
-  model but does not directly prove
-  Eq.~\eqref{eq:p9-self-correction-condition} as formulated here
-  \sourcecite{ref:p9-balasubramanian-davydova-lin}{BDL26}.
+  \item Balasubramanian, Davydova, and Lin construct a family of geometrically
+  local three-dimensional CSS stabilizer Hamiltonians with bounded qubit
+  density. Each encodes one qubit and admits an explicit renormalization
+  decoder. At sufficiently low fixed temperature, they prove a lifetime
+  $T_{\mathrm{mem}}\ge\exp(\Omega(n^\eta))$ for some $\eta>0$ under local
+  Lindblad dynamics that preserve the Gibbs state. Their encoding pairs
+  the logical state with a thermal mixture of syndromes,
+  $\rho_L\otimes\rho_{\beta,\mathrm{syndrome}}$
+  (Theorem~1.1 and Eq.~(49) of
+  \sourcecite{ref:p9-balasubramanian-davydova-lin}{BDL26}).
+
+  \item For a variant of this construction, Hayden gives a decoder that runs
+  in polynomial time.
+  For the unperturbed Hamiltonian, Theorem~5.8 treats local Davies dynamics
+  with bounded rates at a fixed low positive temperature. The equilibrium
+  autocorrelations of the decoded logical $X$ and $Z$ observables stay
+  close to one for stretched exponential times. At zero temperature, weak,
+  rapidly decaying static perturbations preserve a uniform spectral gap
+  and allow superpolynomial storage times for dressed logical observables
+  under unitary evolution (Theorem~7.5) \sourcecite{ref:p9-hayden}{Hay26a}.
+  The companion formalization covers weak finite-range perturbations
+  at low positive temperature. For thermal dynamics with
+  Kubo--Martin--Schwinger symmetry, the bound on the change in the decoded
+  observables uses a norm weighted by the Gibbs state
+  \sourcecite{ref:p9-hayden-lean}{Hay26b}.
+
+  \item In three dimensions, Yuan's codes store $\widetilde{\Theta}(L)$ logical
+  qubits with $\log T_{\mathrm{mem}}=\widetilde{\Theta}(L)$ at sufficiently
+  low fixed temperature. The tilde hides powers of $\log L$.
+  Theorem~11 uses the entanglement fidelity of the full logical register
+  and assumes that the initial syndrome follows the Gibbs distribution.
+  Theorem~73 also covers initialization in the ground space, but gives
+  only an upper bound on the lifetime \sourcecite{ref:p9-yuan}{Yua26}.
 \end{itemize}
 
 \subsection*{References}
@@ -143,17 +164,37 @@ quantum memory in three spatial dimensions as an outstanding open problem
   ``A Passive Self-Correcting Quantum Memory in Three Dimensions,'' arXiv
   preprint (2026).
   \href{https://arxiv.org/abs/2605.10943}{arXiv:2605.10943}.
+
+  \item[\textup{[Hay26a]}]\label{ref:p9-hayden}
+  P. Hayden, ``Robust Passive Quantum Memory in Three Dimensions, Part I:
+  Thermal and Zero-Temperature Perturbative Stability,'' arXiv preprint (2026).
+  \href{https://arxiv.org/abs/2611.21749v1}{arXiv:2611.21749v1}.
+
+  \item[\textup{[Hay26b]}]\label{ref:p9-hayden-lean}
+  P. Hayden, ``Passive Quantum Memory in Three Dimensions,'' Lean~4
+  formalization (2026).
+  \href{https://github.com/pmhayden/passive-quantum-memory/blob/main/Challenge.lean#L230-L329}{Part II theorem statements in Challenge.lean}.
+
+  \item[\textup{[Yua26]}]\label{ref:p9-yuan}
+  A. C. Yuan, ``Almost optimal self-correcting quantum memories in $D\ge 3$
+  dimensions,'' arXiv preprint (2026).
+  \href{https://arxiv.org/abs/2612.02133v1}{arXiv:2612.02133v1}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The 2026 construction resolves the long-standing question under a thermal
-syndrome encoding and provides substantially stronger progress than earlier
-finite-size candidates.  Under the deliberately stricter formulation in this
-section, the remaining issue is to establish the same thermodynamic lifetime
-starting from the isometric ground-space encoding $\mathcal V_L$ in
-Eq.~\eqref{eq:p9-memory-time}, or to prove that the two initialization models
-are equivalent for this construction.
+In these codes, encoding in the ground space fixes the initial syndrome
+to zero. At fixed positive temperature, the Gibbs probability of
+that syndrome can be exponentially small. Consequently, even a small
+average error at thermal equilibrium can leave the recovery error for
+the zero syndrome uncontrolled.
+
+The missing step is to prove a lifetime lower bound starting from the
+isometric encoding $\mathcal V_L$. An efficient decoder must satisfy the
+trace norm bound in Eq.~\eqref{eq:p9-memory-time} for every logical input
+and every readout time throughout the storage interval. Any lifetime
+that diverges with $L$ at each fixed $\beta>\beta_c$ suffices for
+Eq.~\eqref{eq:p9-self-correction-condition}.
 
 \subsection*{Field}
 
