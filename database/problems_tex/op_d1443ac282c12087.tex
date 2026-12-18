@@ -1,0 +1,70 @@
+% Problem record op_d1443ac282c12087. This TeX file is derived from
+% database/problems_json/op_d1443ac282c12087.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Schmidt rank three for perfect play with a uniform gap against maximally entangled states}
+\label{sec:op_d1443ac282c12087}
+
+\paragraph{Problem.}
+Does there exist a finite two-player nonlocal game $G$ that admits a perfect strategy
+using a pure state of Schmidt rank exactly three and satisfies
+$\omega_{\mathrm{ME}}(G)<1$?
+
+A referee samples a pair of questions from a fixed distribution on finite sets, sends one
+question to each player, and accepts or rejects their answers using a fixed predicate.
+Each player performs a local positive operator-valued measurement chosen according to the
+question received and returns an answer from a finite set. The players may share a state
+before the game and cannot communicate during play. A perfect strategy wins with
+probability one. The Schmidt rank of a pure state is the number of nonzero coefficients in
+its Schmidt decomposition.
+
+Define $\omega_{\mathrm{ME}}(G)$ as the supremum of the winning probability over all
+integers $d\geq 1$ and all such local measurements on the shared state
+$d^{-1/2}\sum_{i=1}^d\ket{i}\otimes\ket{i}$, where the kets denote standard basis vectors.
+A positive answer requires a single game with a gap $\delta>0$ from one that holds for all
+$d$. A negative answer would show that every game admitting such a rank-three perfect
+strategy has $\omega_{\mathrm{ME}}(G)=1$.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Mančinska \sourcecite{ref:c12087-source1}{Man26}, Section 1.2, Open question 3, asks for
+the least possible Schmidt rank and explicitly identifies the rank-three case in the next
+paragraph.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Mančinska reports a rank-four example from a flagged version of the CK-31 Kochen–Specker
+game in the discussion following Open question 3 \sourcecite{ref:c12087-source1}{Man26}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Man26]}]\label{ref:c12087-source1}
+  L. Mančinska,
+  “The right entanglement for perfect nonlocality and zero-error communication,” (2026).
+  \href{https://arxiv.org/abs/2610.06512v1}{arXiv:2610.06512v1}.
+  \href{https://doi.org/10.48550/arXiv.2610.06512}{doi:10.48550/arXiv.2610.06512}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+Excluding perfect play separately in every finite dimension would still allow the supremum
+to be one.
+
+\subsection*{Field}
+
+Quantum Foundations
+
+\subsection*{Topic}
+
+Bell nonlocality
+
+\subsection*{ID}
+
+\texttt{op\_d1443ac282c12087}

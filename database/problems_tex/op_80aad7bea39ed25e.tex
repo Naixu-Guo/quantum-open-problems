@@ -1,0 +1,72 @@
+% Problem record op_80aad7bea39ed25e. This TeX file is derived from
+% database/problems_json/op_80aad7bea39ed25e.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Efficient learning of a gapped two-dimensional parent Hamiltonian from ground-state copies}
+\label{sec:op_80aad7bea39ed25e}
+
+\paragraph{Problem.}
+Can a quantum algorithm learn a local parent Hamiltonian with an approximately correct
+unique ground state from copies of a gapped ground state in polynomial time? Consider $n$
+qubits on a known square lattice. An unknown Hamiltonian $H$ is a sum of Hermitian terms
+of operator norm at most one with fixed bounded interaction radius and a fixed bounded
+number of terms touching each site. Its unique lowest-energy state $\ket{\psi}$ is
+separated from the rest of the spectrum by at least a known
+$\Delta\geq1/\operatorname{poly}(n)$. Given only independent copies of $\ket{\psi}$, the
+geometry, these bounds and $0<\varepsilon<1/2$, the algorithm must succeed with
+probability at least $2/3$ in time polynomial in $n,1/\Delta,1/\varepsilon$.
+
+The output is a classical description of local terms obeying the same locality and norm
+bounds. Their sum must have a unique ground state $\ket{\phi}$ with
+$\frac{1}{2}\lVert\ket{\psi}\bra{\psi}-\ket{\phi}\bra{\phi}\rVert_1\leq\varepsilon$ and
+spectral gap at least $1/\operatorname{poly}(n,1/\Delta,1/\varepsilon)$ for a uniform
+polynomial. Here $\lVert\cdot\rVert_1$ denotes the trace norm.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Tang's first question in \sourcecite{ref:9ed25e-source1}{Tan25} asks for efficient
+learning of a local Hamiltonian with a nearby ground state. The lattice, uniqueness,
+normalization and quantitative gap requirements are specified here. We use the
+lowest-energy sign convention.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The unique-ground-state learning results of \sourcecite{ref:9ed25e-source2}{YW23} concern
+sample bounds via local marginals and the cost of reconstruction.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Tan25]}]\label{ref:9ed25e-source1}
+  E. Tang, “Some open problems,” Section 1, 22 April 2025.
+  \href{https://ewintang.com/blog/2025/04/22/open/}{Author's problem list}.
+
+  \item[\textup{[YW23]}]\label{ref:9ed25e-source2}
+  N. Yu and T. Wei,
+  “Learning marginals suffices!” (2023).
+  \href{https://arxiv.org/abs/2303.08938v2}{arXiv:2303.08938v2}.
+  \href{https://doi.org/10.48550/arXiv.2303.08938}{doi:10.48550/arXiv.2303.08938}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The output may be any qualifying Hamiltonian. Efficient access to local marginals leaves
+the task of producing a classical description with a guaranteed gap.
+
+\subsection*{Field}
+
+Quantum Learning and Tomography
+
+\subsection*{Topic}
+
+Hamiltonian learning
+
+\subsection*{ID}
+
+\texttt{op\_80aad7bea39ed25e}

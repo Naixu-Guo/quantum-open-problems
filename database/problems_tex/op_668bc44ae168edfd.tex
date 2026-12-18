@@ -1,0 +1,59 @@
+% Problem record op_668bc44ae168edfd. This TeX file is derived from
+% database/problems_json/op_668bc44ae168edfd.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Exact quantum query complexity on an odd number of Hamming layers}
+\label{sec:op_668bc44ae168edfd}
+
+\paragraph{Problem.}
+Which nonconstant binary labelings of $2T+1$ distinct Hamming weights of $n$ bits admit an
+exact quantum algorithm using at most $T$ bit queries? Fix integers $T\geq1$ and
+$n\geq2T$, weights $0\leq w_0<\cdots<w_{2T}\leq n$, and labels $b_i\in\{0,1\}$. The input
+$\mathbf{x}\in\{0,1\}^n$ has promised weight $w_i$ for some $i$. A query maps
+$\ket{j,a}\mapsto\ket{j,a\oplus x_j}$ for $1\leq j\leq n$ and a bit $a$, leaving other
+registers unchanged. Input-independent operations and workspace are unrestricted. The
+output must equal $b_i$ with probability one on every promised input.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This is the classification problem at the end of Section 5 of
+\sourcecite{ref:68edfd-source1}{YHL+26}, extending Theorem 1.3.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The lower bound is $T$ queries. Theorem 1.3 of \sourcecite{ref:68edfd-source1}{YHL+26}
+characterizes the case of one accepting layer, which also gives the case of one rejecting
+layer by output complementation.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[YHL+26]}]\label{ref:68edfd-source1}
+  Z. Ye, Y. Huang, L. Li, and S. Zheng,
+  “A tight lower bound on exact quantum query complexity for symmetric Boolean functions,” (2026).
+  \href{https://arxiv.org/abs/2612.12924v1}{arXiv:2612.12924v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.12924}{doi:10.48550/arXiv.2612.12924}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+A structural condition on the weights and labels should decide attainment in both
+directions. The remaining cases can have several layers of each label.
+
+\subsection*{Field}
+
+Quantum Algorithms
+
+\subsection*{Topic}
+
+Computational complexity and computability
+
+\subsection*{ID}
+
+\texttt{op\_668bc44ae168edfd}

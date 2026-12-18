@@ -1,0 +1,67 @@
+% Problem record op_bbe522319a1a57c5. This TeX file is derived from
+% database/problems_json/op_bbe522319a1a57c5.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{A fixed quantum channel whose capacity is never attained at finite blocklength}
+\label{sec:op_bbe522319a1a57c5}
+
+\paragraph{Problem.}
+Does there exist a single finite-dimensional memoryless quantum channel $\mathcal{N}$ for
+which $a_n<Q(\mathcal{N})$ for every finite $n\geq1$? Let $\mathcal{N}$ be completely
+positive and trace preserving and let $\mathcal{E}$ be the complementary output of a fixed
+isometric dilation. Define $a_n:=n^{-1}\max_\rho[S(\mathcal{N}^{\otimes
+n}(\rho))-S(\mathcal{E}^{\otimes n}(\rho))]$ over all states of the $n$ inputs jointly.
+Here $S(\sigma):=-\operatorname{Tr}\sigma\log_2\sigma$ is entropy in bits, and the
+unassisted quantum capacity in qubits per use is $Q(\mathcal{N}):=\sup_{m\geq1}a_m$.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Section 1 and the conclusion of \sourcecite{ref:1a57c5-source1}{IGA+26} identify the
+fixed-channel unassisted case. The distinction from a uniform algorithm is discussed in
+the introduction of \sourcecite{ref:1a57c5-source2}{Xia26}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The blocklength dependence discussed in \sourcecite{ref:1a57c5-source1}{IGA+26} allows the
+channel to vary. Corollary 10 of \sourcecite{ref:1a57c5-source2}{Xia26} reports
+uncomputability of quantum capacity for general channel input.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[IGA+26]}]\label{ref:1a57c5-source1}
+  S. Iyer, S. Ghosal, R. G. Ahmed, A. Meiburg, and G. Smith,
+  “Symmetric-Side Channels, Fisher Informations and Dimensionality,” (2026).
+  \href{https://arxiv.org/abs/2612.21041v1}{arXiv:2612.21041v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.21041}{doi:10.48550/arXiv.2612.21041}.
+
+  \item[\textup{[Xia26]}]\label{ref:1a57c5-source2}
+  M. Xiao,
+  “The uncomputability of quantum capacity,” (2026).
+  \href{https://arxiv.org/abs/2612.19998v1}{arXiv:2612.19998v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.19998}{doi:10.48550/arXiv.2612.19998}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The \href{https://qiqc-op.com/problem/op_3ea0de34a1fe6e0b/}{universal truncation problem}
+concerns a common bound across channels. Here a negative answer allows a different finite
+attaining length for each channel with no requirement of a uniform algorithm.
+
+\subsection*{Field}
+
+Quantum Information Theory
+
+\subsection*{Topic}
+
+Quantum capacity; Additivity and regularization
+
+\subsection*{ID}
+
+\texttt{op\_bbe522319a1a57c5}

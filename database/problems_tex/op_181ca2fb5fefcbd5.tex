@@ -1,0 +1,61 @@
+% Problem record op_181ca2fb5fefcbd5. This TeX file is derived from
+% database/problems_json/op_181ca2fb5fefcbd5.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Classical versus quantum replies in two-message public-coin proofs}
+\label{sec:op_181ca2fb5fefcbd5}
+
+\paragraph{Problem.}
+Are the promise classes $\mathsf{QAM}$ and $\mathsf{QCAM}$ equal? In both classes a
+polynomial-time uniform quantum verifier first sends a uniformly random classical string
+of polynomial length to an unrestricted prover, who replies with a polynomial-length
+message depending on the input and the string. In $\mathsf{QAM}$ the reply can be an
+arbitrary quantum state. In $\mathsf{QCAM}$ it is a classical bit string. There is no
+initial shared entanglement. On yes instances some prover must achieve acceptance
+probability at least $2/3$, averaged over the challenge and the verification. On no
+instances all provers have acceptance probability at most $1/3$.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This is question (b) of Section 1.4 in \sourcecite{ref:efcbd5-source1}{Liu26}, following
+Corollary 1.2.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Section 1.4 of \sourcecite{ref:efcbd5-source1}{Liu26} discusses the characterizations
+$\mathsf{QAM}=\mathsf{BP}\cdot\mathsf{QMA}$ and
+$\mathsf{QCAM}=\mathsf{BP}\cdot\mathsf{QCMA}$.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Liu26]}]\label{ref:efcbd5-source1}
+  Y. Liu,
+  “Two messages suffice for quantum interactive proof systems,” (2026).
+  \href{https://arxiv.org/abs/2611.31236v2}{arXiv:2611.31236v2}.
+  \href{https://doi.org/10.48550/arXiv.2611.31236}{doi:10.48550/arXiv.2611.31236}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+A simulation must preserve the classical public challenge and the two-message structure.
+The \href{https://qiqc-op.com/problem/op_bee5499963f5e390/}{general minimum-message
+problem} permits a different first message.
+
+\subsection*{Field}
+
+Quantum Complexity
+
+\subsection*{Topic}
+
+Computational complexity and computability
+
+\subsection*{ID}
+
+\texttt{op\_181ca2fb5fefcbd5}

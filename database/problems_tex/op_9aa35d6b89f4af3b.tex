@@ -1,0 +1,57 @@
+% Problem record op_9aa35d6b89f4af3b. This TeX file is derived from
+% database/problems_json/op_9aa35d6b89f4af3b.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{A seven-bit entropy bound for five mutually unbiased bases in dimension four}
+\label{sec:op_9aa35d6b89f4af3b}
+
+\paragraph{Problem.}
+For any complete set of five mutually unbiased orthonormal bases of $\mathbb{C}^4$ and
+every unit vector $\ket{\psi}$, is $\sum_B H_B(\psi)\geq7$ bits? For distinct bases $B,B'$
+the unbiasedness condition is $|\langle b|b'\rangle|^2=1/4$ for every pair of their basis
+vectors. Put $p_b:=|\langle b|\psi\rangle|^2$ and $H_B(\psi):=-\sum_{b\in B}p_b\log_2p_b$,
+with $0\log_2 0=0$. The sum is over the five bases.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This selects the complete-basis, dimension-four case of Conjecture 5.3 in
+\sourcecite{ref:f4af3b-source1}{Sca26}, with Sections 2.1 and 8 identifying the open
+analytic bound.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The collision-entropy argument discussed in \sourcecite{ref:f4af3b-source1}{Sca26} gives
+$5\log_2(5/2)$ bits. The candidate states reported there attain seven bits.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Sca26]}]\label{ref:f4af3b-source1}
+  S. Scacchetti,
+  “Entropic uncertainty for three, four and five bases of the Brierley-Weigert-Bengtsson family in dimension four,” (2026).
+  \href{https://arxiv.org/abs/2612.00039v1}{arXiv:2612.00039v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.00039}{doi:10.48550/arXiv.2612.00039}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+A universal bound for pure states would extend by concavity to mixed inputs. A certified
+value strictly below seven would refute the proposed bound.
+
+\subsection*{Field}
+
+Quantum Information Theory
+
+\subsection*{Topic}
+
+Mutually unbiased bases; Matrix and entropy inequalities
+
+\subsection*{ID}
+
+\texttt{op\_9aa35d6b89f4af3b}

@@ -1,0 +1,63 @@
+% Problem record op_dd494536608c2e2e. This TeX file is derived from
+% database/problems_json/op_dd494536608c2e2e.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Perfect nonlocal games with vanishing maximally entangled value}
+\label{sec:op_dd494536608c2e2e}
+
+\paragraph{Problem.}
+Is there a sequence of finite two-player nonlocal games $G_j$ with perfect
+finite-dimensional quantum strategies for which $\omega_{\mathrm{ME}}(G_j)\to0$? In a game
+a referee samples a pair of questions from a fixed distribution, sends each player one
+question, and applies a binary predicate to the questions and answers. All alphabets are
+finite. Players share a state and, without communicating, perform local positive
+operator-valued measurements indexed by their questions. A perfect strategy wins with
+probability one. Define $\omega_{\mathrm{ME}}(G)$ as the supremal winning probability when
+the shared state must be $d^{-1/2}\sum_{i=1}^d\ket{i}\otimes\ket{i}$ for some finite
+positive integer $d$. Both $d$ and the measurements may depend on the game.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This is Open question 1 of Section 1.2 in Mančinska
+\sourcecite{ref:8c2e2e-source1}{Man26}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The flagged game in \sourcecite{ref:8c2e2e-source1}{Man26} admits perfect play and has
+maximally entangled value strictly below one. The discussion of parallel repetition in
+Section 1.2 gives an inverse-polynomial lower bound for repetitions of a fixed game with a
+fixed finite-rank perfect strategy.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Man26]}]\label{ref:8c2e2e-source1}
+  L. Mančinska,
+  “The right entanglement for perfect nonlocality and zero-error communication,” (2026).
+  \href{https://arxiv.org/abs/2610.06512v1}{arXiv:2610.06512v1}.
+  \href{https://doi.org/10.48550/arXiv.2610.06512}{doi:10.48550/arXiv.2610.06512}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The target is a bound tending to zero uniformly in the competing dimension. A universal
+positive lower bound for all perfectly winnable games would rule this out. The rank-three
+question in the same paper concerns a single strict gap.
+
+\subsection*{Field}
+
+Quantum Foundations
+
+\subsection*{Topic}
+
+Bell nonlocality
+
+\subsection*{ID}
+
+\texttt{op\_dd494536608c2e2e}

@@ -1,0 +1,60 @@
+% Problem record op_c6dcfffec763e06a. This TeX file is derived from
+% database/problems_json/op_c6dcfffec763e06a.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Second-order growth of the worst-case controlled-NOT depth of Clifford unitaries}
+\label{sec:op_c6dcfffec763e06a}
+
+\paragraph{Problem.}
+What is the limit, if it exists, of $(D(n)-4n/b)b^2/(n\log_2 b)$ as $n\to\infty$, where
+$b:=\log_2 n$ and $D(n)$ is the worst-case minimum controlled-NOT depth for $n$-qubit
+Clifford unitaries? A Clifford unitary normalizes the Pauli group. Maximize over all such
+unitaries up to global phase, minimizing for each over exact circuits of controlled-NOT
+gates with arbitrary connectivity and free one-qubit Clifford gates. Each counted layer
+consists of controlled-NOT gates on disjoint pairs. No ancillas or intermediate
+measurements are allowed. The expression is used for $n\geq3$. A proof of nonconvergence
+also resolves the question.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+The main depth bound and the discussion after equation (4.12) of
+\sourcecite{ref:63e06a-source1}{Tam26} motivate this normalization of the second-order
+term for optimal circuits.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The depth estimates in Section 2.2 and the construction in
+\sourcecite{ref:63e06a-source1}{Tam26} give $D(n)=4n/b+O(n\log_2 b/b^2)$.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Tam26]}]\label{ref:63e06a-source1}
+  S. Tamiya,
+  “The worst-case depth of Clifford circuits is asymptotically $4n/\log_2 n$,” (2026).
+  \href{https://arxiv.org/abs/2612.11583v1}{arXiv:2612.11583v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.11583}{doi:10.48550/arXiv.2612.11583}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The second-order term of a particular synthesis algorithm need not be optimal. A zero
+limit would settle this normalization while leaving smaller scales open.
+
+\subsection*{Field}
+
+Quantum Complexity
+
+\subsection*{Topic}
+
+Quantum circuit complexity
+
+\subsection*{ID}
+
+\texttt{op\_c6dcfffec763e06a}

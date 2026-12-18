@@ -1,0 +1,60 @@
+% Problem record op_aafa58810c769547. This TeX file is derived from
+% database/problems_json/op_aafa58810c769547.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{A length-nine ternary inner map of distance five preserving the trace trilinear form}
+\label{sec:op_aafa58810c769547}
+
+\paragraph{Problem.}
+Does there exist an $\mathbb{F}_3$-linear map $\varphi:K\to\mathbb{F}_3^9$ with
+$\sum_{j=1}^9\varphi_j(a)\varphi_j(b)\varphi_j(c)=\operatorname{Tr}_{K/\mathbb{F}_3}(abc)$
+for all $a,b,c\in K$ and $\operatorname{wt}(\varphi(a))\geq5$ for every nonzero $a\in K$?
+Here $K:=\mathbb{F}_3[\theta]/(\theta^4+\theta^3+\theta^2+1)$, the trace is $u\mapsto
+u+u^3+u^9+u^{27}$, and Hamming weight counts nonzero coordinates.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This fixes length nine and the trace normalization from equations (6)–(8) of
+\sourcecite{ref:769547-source1}{Pra26} in the distance-improvement direction suggested
+there. See also Corollary 5.3 and Proposition 5.4.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The matrix in equation (8) of \sourcecite{ref:769547-source1}{Pra26} meets the trilinear
+identity with minimum nonzero weight four.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Pra26]}]\label{ref:769547-source1}
+  S. Prakash,
+  “Asymptotically good qutrit codes with a transversal single-qutrit non-Clifford gate,” (2026).
+  \href{https://arxiv.org/abs/2612.00419v1}{arXiv:2612.00419v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.00419}{doi:10.48550/arXiv.2612.00419}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+A positive certificate is a four-by-nine matrix over the ternary field. Trilinearity and
+symmetry reduce the identity check to the twenty unordered basis triples with repetition.
+The weight check has eighty nonzero inputs. The
+\href{https://qiqc-op.com/problem/op_953280faa99bec1d/}{qutrit distillation problem}
+optimizes a noise threshold in a different code construction.
+
+\subsection*{Field}
+
+Quantum Error Correction
+
+\subsection*{Topic}
+
+Quantum coding theory
+
+\subsection*{ID}
+
+\texttt{op\_aafa58810c769547}

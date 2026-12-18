@@ -1,0 +1,59 @@
+% Problem record op_68ff4f84a9817f46. This TeX file is derived from
+% database/problems_json/op_68ff4f84a9817f46.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Minimum number of position measurements for stable pure-state reconstruction}
+\label{sec:op_68ff4f84a9817f46}
+
+\paragraph{Problem.}
+What is the least positive integer $m$ for which fixed unitaries $U_1=I,U_2,\ldots,U_m$ on
+$L^2(\mathbb{R})$ and a finite constant $C>0$ satisfy
+$\min_{|z|=1}\lVert\psi-z\phi\rVert_2\leq C\max_{1\leq j\leq m}\lVert
+|U_j\psi|-|U_j\phi|\rVert_2$ for all $\psi,\phi\in L^2(\mathbb{R})$? The norm is the
+Lebesgue square-integral norm, $z$ is a complex phase, and the absolute values inside the
+norm are pointwise. On a normalized vector the data are the square roots of the position
+probability densities after applying the chosen unitaries.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+See Definition 2, equation (1) and the question following Theorem 2 in
+\sourcecite{ref:817f46-source1}{LOP+26}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Theorem 1 of \sourcecite{ref:817f46-source1}{LOP+26} gives uniqueness with two
+measurements, while Proposition 6 excludes uniform stability for two. Theorem 2 achieves
+stability with five.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[LOP+26]}]\label{ref:817f46-source1}
+  L. Liehr, D. Omer, B. Pineau, and M. A. Taylor,
+  “Informational completeness for pure quantum states: minimality and stability,” (2026).
+  \href{https://arxiv.org/abs/2612.01251v1}{arXiv:2612.01251v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.01251}{doi:10.48550/arXiv.2612.01251}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The minimum is therefore among three, four and five. The same constant must work on the
+full infinite-dimensional space.
+
+\subsection*{Field}
+
+Quantum Learning and Tomography
+
+\subsection*{Topic}
+
+Quantum tomography
+
+\subsection*{ID}
+
+\texttt{op\_68ff4f84a9817f46}

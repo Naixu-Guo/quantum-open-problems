@@ -1,0 +1,59 @@
+% Problem record op_41cade3f9750a7a2. This TeX file is derived from
+% database/problems_json/op_41cade3f9750a7a2.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Quantum advice for total functions in constant-depth quantum circuits}
+\label{sec:op_41cade3f9750a7a2}
+
+\paragraph{Problem.}
+Is there a family of total functions $f_n:\{0,1\}^n\to\{0,1\}$ computable with
+polynomial-size quantum advice in nonuniform $\mathsf{QAC}^0$ with bounded error but
+outside bounded-error nonuniform $\mathsf{QAC}^0$ without advice? In both models a
+polynomial-size circuit of constant depth acts on a computational basis input and
+polynomially many ancillas initialized to $\ket{0}$, with disjoint gates in each layer.
+The gates are arbitrary one-qubit unitaries and Toffoli gates with any number of controls.
+A designated output qubit measured in the computational basis must give $f_n$ with
+probability at least $2/3$ for every input. The advised circuit additionally receives a
+state on polynomially many qubits that depends only on $n$.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+See Section 7.6 and Open Problem 8.9 of \sourcecite{ref:50a7a2-source1}{GMV26}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The parity lower bound in \sourcecite{ref:50a7a2-source1}{GMV26} persists with quantum
+advice, ruling out parity as a separating family.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[GMV26]}]\label{ref:50a7a2-source1}
+  D. Grier, J. Morris, and F. Vasconcelos,
+  “How OpenAI Proved Parity $\notin$ QAC$^0$ and the State of Quantum Circuit Complexity,” (2026).
+  \href{https://arxiv.org/abs/2612.13040v1}{arXiv:2612.13040v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.13040}{doi:10.48550/arXiv.2612.13040}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The requirement of correctness on all strings excludes a separation that holds only on a
+promise.
+
+\subsection*{Field}
+
+Quantum Complexity
+
+\subsection*{Topic}
+
+Quantum circuit complexity
+
+\subsection*{ID}
+
+\texttt{op\_41cade3f9750a7a2}

@@ -1,0 +1,61 @@
+% Problem record op_f39037ea277bb8be. This TeX file is derived from
+% database/problems_json/op_f39037ea277bb8be.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{A weight-independent query bound for exact minimum-weight triangle search}
+\label{sec:op_f39037ea277bb8be}
+
+\paragraph{Problem.}
+Can a quantum algorithm find a minimum-weight triangle in a weighted graph on $n$ vertices
+with $O(n^{5/4})$ queries uniformly in the weight range? The graph is simple and
+undirected. Each edge has an integer weight from $1$ to $M$, where $M\geq2$, and a missing
+edge has a separate infinity symbol. A query on a vertex pair XORs the complete binary
+encoding of its weight or missing-edge symbol into an answer register, coherently on
+superpositions. On every input the algorithm must, with probability at least $2/3$, return
+three mutually adjacent vertices minimizing the sum of the three edge weights together
+with that sum, or correctly report that no triangle exists. Only oracle calls are charged.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+The dependence on $M$ is raised in Sections 1.1 and 8 of
+\sourcecite{ref:7bb8be-source1}{Goy26} following Corollary 2.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The threshold search of \sourcecite{ref:7bb8be-source1}{Goy26} uses $O(n^{5/4})$ queries
+independently of $M$. Binary search yields an optimization bound of $O(n^{5/4}\log M)$.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Goy26]}]\label{ref:7bb8be-source1}
+  N. Goyal,
+  “Quantum Query Complexity of Weighted Triangle Problems,” (2026).
+  \href{https://arxiv.org/abs/2612.25266v1}{arXiv:2612.25266v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.25266}{doi:10.48550/arXiv.2612.25266}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The issue is uniformity of the query constant as the weight alphabet grows. Bit costs of
+processing a returned weight are outside this model. The
+\href{https://qiqc-op.com/problem/op_0c17d9fef967858d/}{unweighted problem} accepts any
+triangle.
+
+\subsection*{Field}
+
+Quantum Algorithms
+
+\subsection*{Topic}
+
+Computational complexity and computability
+
+\subsection*{ID}
+
+\texttt{op\_f39037ea277bb8be}

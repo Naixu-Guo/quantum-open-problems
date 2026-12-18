@@ -1,0 +1,69 @@
+% Problem record op_dae6653e54ed2dea. This TeX file is derived from
+% database/problems_json/op_dae6653e54ed2dea.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{A decoder with two error guarantees for four-dimensional hyperbolic color codes}
+\label{sec:op_dae6653e54ed2dea}
+
+\paragraph{Problem.}
+Does the following family admit a single polynomial-time Pauli decoder with a polynomial
+adversarial radius and stretched-exponential reliability below a positive
+independent-noise threshold? Use the quadratic form $f(\mathbf{x})=-\sqrt2
+x_0^2+\sum_{j=1}^4 x_j^2$. Let $\Gamma_N$ consist of determinant-one matrices over
+$\mathbb{Z}[\sqrt2]$ preserving $f$ and the hyperbolic sheet, congruent to the identity
+modulo $N$. Fix any sufficiently deep torsion-free level $N_0$ and a finite triangulation
+of $\Gamma_{N_0}\backslash\mathbb{H}^4$. For multiples $N$ of $N_0$, lift its barycentric
+subdivision to $\Gamma_N\backslash\mathbb{H}^4$. Place one qubit on each four-simplex and,
+for each edge, take both an $X$ check and a $Z$ check supported on the incident
+four-simplices.
+
+Given the incidence data and exact syndrome, the decoder returns a Pauli correction. It
+succeeds when the residual Pauli is a product of checks up to phase. For $n$ qubits
+require constants $A,\alpha,\beta,p_0>0$ such that it corrects every Pauli error of weight
+at most $An^\alpha$ and, for each fixed $0<p<p_0$, fails with probability at most
+$\exp(-c(p)n^\beta)$ for some $c(p)>0$ at all sufficiently large sizes when each site
+independently suffers $X,Y,Z$ with probability $p/3$ each and otherwise no error.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This specializes the decoding direction in the conclusion of
+\sourcecite{ref:ed2dea-source1}{HY26} to dimension four and type two, equations (34)–(37).
+The two simultaneous performance requirements and the noise convention are specified here.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Theorem 1 of \sourcecite{ref:ed2dea-source1}{HY26} establishes constant rate and
+polynomial distance for these codes.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[HY26]}]\label{ref:ed2dea-source1}
+  S. Hasegawa and H. Yamasaki,
+  “Hyperbolic color codes with constant rate and polynomial distance,” (2026).
+  \href{https://arxiv.org/abs/2609.16125v2}{arXiv:2609.16125v2}.
+  \href{https://doi.org/10.48550/arXiv.2609.16125}{doi:10.48550/arXiv.2609.16125}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+Minimum-weight decoding supplies an information-theoretic radius. The question demands the
+two guarantees from the same efficient algorithm.
+
+\subsection*{Field}
+
+Quantum Error Correction
+
+\subsection*{Topic}
+
+Decoding algorithms; Quantum LDPC codes
+
+\subsection*{ID}
+
+\texttt{op\_dae6653e54ed2dea}

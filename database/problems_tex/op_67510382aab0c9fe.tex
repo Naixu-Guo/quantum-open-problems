@@ -1,0 +1,69 @@
+% Problem record op_67510382aab0c9fe. This TeX file is derived from
+% database/problems_json/op_67510382aab0c9fe.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Space-efficient constant-depth synthesis of one-qubit gates with fanout}
+\label{sec:op_67510382aab0c9fe}
+
+\paragraph{Problem.}
+Can every one-qubit unitary channel be approximated to diamond norm error at most
+$\varepsilon$ using constant depth and $\operatorname{polylog}(1/\varepsilon)$ ancillary
+qubits over Hadamard, $T$, controlled-NOT and unbounded fanout gates? Here
+$0<\varepsilon<1/2$, $T:=\operatorname{diag}(1,e^{i\pi/4})$, and fanout maps
+$\ket{b,\mathbf{x}}$ to $\ket{b,\mathbf{x}\oplus b\mathbf{1}}$ for a bit $b$ and a bit
+string of arbitrary length. Gates in a layer act on disjoint sets. Ancillas start in
+$\ket{0}$, there are no intermediate measurements or supplied resource states, and all but
+the output qubit may be discarded at the end. Compare the channels on arbitrary joint
+inputs with a reference qubit using the unhalved trace norm. The depth and space bounds
+must hold uniformly over target gates and precisions.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This takes the first part of Open Problem 8.6 in \sourcecite{ref:b0c9fe-source1}{GMV26}
+and specifies the channel error after discarding ancillas.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The small-space construction in \sourcecite{ref:b0c9fe-source2}{Vas26} exploits a
+different gate set with unbounded controls. The discussion of Open Problem 8.6 in
+\sourcecite{ref:b0c9fe-source1}{GMV26} explains the depth and space issue for the fanout
+basis.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[GMV26]}]\label{ref:b0c9fe-source1}
+  D. Grier, J. Morris, and F. Vasconcelos,
+  “How OpenAI Proved Parity $\notin$ QAC$^0$ and the State of Quantum Circuit Complexity,” (2026).
+  \href{https://arxiv.org/abs/2612.13040v1}{arXiv:2612.13040v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.13040}{doi:10.48550/arXiv.2612.13040}.
+
+  \item[\textup{[Vas26]}]\label{ref:b0c9fe-source2}
+  F. Vasconcelos,
+  “Depth-Optimal Quantum Compilation,” (2026).
+  \href{https://arxiv.org/abs/2609.34659v1}{arXiv:2609.34659v1}.
+  \href{https://doi.org/10.48550/arXiv.2609.34659}{doi:10.48550/arXiv.2609.34659}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+A simulation using large controlled gates must account for their cost over the stipulated
+basis.
+
+\subsection*{Field}
+
+Quantum Algorithms
+
+\subsection*{Topic}
+
+Quantum circuit complexity
+
+\subsection*{ID}
+
+\texttt{op\_67510382aab0c9fe}

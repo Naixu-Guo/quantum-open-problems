@@ -1,0 +1,67 @@
+% Problem record op_e81699415f48a265. This TeX file is derived from
+% database/problems_json/op_e81699415f48a265.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Optimal communication tail for exact classical simulation of a quantum message}
+\label{sec:op_e81699415f48a265}
+
+\paragraph{Problem.}
+What is the supremal tail exponent $\beta_d^*$ for exact one-way classical simulation of a
+$d$-dimensional pure quantum message for each fixed integer $d\geq4$? Alice knows a unit
+vector $\ket{\psi}\in\mathbb{C}^d$ and Bob a finite measurement $(E_a)_a$ with
+$E_a\succeq0$ and $\sum_a E_a=I_d$. They share randomness $\lambda$ independent of both
+inputs and may use private coins. Alice sends one symbol from an alphabet of size
+$\ell_\lambda$ fixed by the shared randomness. Bob must output $a$ with probability
+exactly $\langle\psi|E_a|\psi\rangle$ for every input pair, after averaging over all
+randomness. Take the supremum of $\beta\geq0$ for which some such protocol and finite $C$
+satisfy $\Pr_\lambda[\log_2\ell_\lambda>k]\leq C2^{-\beta k}$ for every integer $k\geq0$.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This is the concluding exponent question in \sourcecite{ref:48a265-source1}{CSB26} under
+its Definition 1.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Theorems 1 and 2 of \sourcecite{ref:48a265-source1}{CSB26} give
+$1/(2d-2)\leq\beta_d^*\leq1$. The worst-case obstruction for exact simulation is also
+studied in \sourcecite{ref:48a265-source2}{DSV26}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[CSB26]}]\label{ref:48a265-source1}
+  R. Castellano, P. Sekatski, and N. Brunner,
+  “The cost of classically simulating quantum communication is as high as it could be,” (2026).
+  \href{https://arxiv.org/abs/2610.19060v2}{arXiv:2610.19060v2}.
+  \href{https://doi.org/10.48550/arXiv.2610.19060}{doi:10.48550/arXiv.2610.19060}.
+
+  \item[\textup{[DSV26]}]\label{ref:48a265-source2}
+  C. de Gois, T. S. R. Santos, and C. Vieira,
+  “Quantum communication and Bell nonlocality require infinite classical communication to simulate,” (2026).
+  \href{https://arxiv.org/abs/2609.04182v1}{arXiv:2609.04182v1}.
+  \href{https://doi.org/10.48550/arXiv.2609.04182}{doi:10.48550/arXiv.2609.04182}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The random variable is the bit cost of the available alphabet. An input-dependent codeword
+length would define a different tail.
+
+\subsection*{Field}
+
+Quantum Information Theory
+
+\subsection*{Topic}
+
+Quantum communication complexity; Channel simulation
+
+\subsection*{ID}
+
+\texttt{op\_e81699415f48a265}
