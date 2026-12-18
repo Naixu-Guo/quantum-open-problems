@@ -1,0 +1,61 @@
+% Problem record op_80beda3bd5ee68c1. This TeX file is derived from
+% database/problems_json/op_80beda3bd5ee68c1.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Projective simulation of the four-dimensional flagged Hesse measurement}
+\label{sec:op_80beda3bd5ee68c1}
+
+\paragraph{Problem.}
+Does the flagged Hesse measurement minimize the threshold visibility $v_*(E)$ among all
+finite positive operator-valued measurements $E$ on $\mathbb{C}^4$? Here $E_a\succeq0$ and
+$\sum_a E_a=I_4$. Define $v_*(E)$ as the maximum $v\in[0,1]$ for which the effects
+$vE_a+(1-v)\operatorname{Tr}(E_a)I_4/4$ can be realized by randomly selecting a projective
+measurement on the same space and stochastically relabeling its outcome. For
+$\omega:=e^{2\pi i/3}$ form the nine unit vectors in the first three coordinates given by
+$(0,1,-\omega^j)/\sqrt2$ and their cyclic shifts, for $j=0,1,2$. The candidate has one
+third of the projector onto each such vector as an effect, together with the projector
+onto the fourth basis vector.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+The candidate and extremality question appear in \sourcecite{ref:ee68c1-source1}{CBK+25},
+equation (11), the discussion, and the supplement on flagged measurements.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The authors of \sourcecite{ref:ee68c1-source1}{CBK+25} give a simulation for the flagged
+measurement and report a threshold of approximately $0.782$.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[CBK+25]}]\label{ref:ee68c1-source1}
+  G. Cobucci, R. Brinster, S. Khandelwal, H. Kampermann, D. Bruß, N. Wyderka, and A. Tavakoli,
+  “Maximally non-projective measurements are not always symmetric informationally complete,” (2025).
+  \href{https://arxiv.org/abs/2508.03652v2}{arXiv:2508.03652v2}.
+  \href{https://doi.org/10.1103/slt1-gfv6}{doi:10.1103/slt1-gfv6}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+A positive answer needs a universal comparison with the exact threshold of this
+ten-outcome measurement. A certified strict separation by any finite measurement suffices
+to refute it.
+
+\subsection*{Field}
+
+Quantum Foundations
+
+\subsection*{Topic}
+
+Symmetric informationally complete measurements
+
+\subsection*{ID}
+
+\texttt{op\_80beda3bd5ee68c1}

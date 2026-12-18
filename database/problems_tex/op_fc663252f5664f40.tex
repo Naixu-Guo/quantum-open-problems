@@ -145,6 +145,13 @@ teleportation covariance of Holevo--Werner channels
   conditions (Theorems~7.2 and~7.3).  General nonnormal rank-two witnesses
   remain open, so three-copy undistillability of $\rho_d$ is not established
   \sourcecite{ref:fc66-wu-zou}{WZ26}.
+
+  \item Faisal \sourcecite{ref:fc66-faisal}{Fai26}, Theorems 1 and 5, reports an interval of
+undistillable Werner states with negative partial transpose in each dimension $d\geq3$. In
+the notation of this record let $t_*(d)$ be the largest $t$ for which $\rho_{d,-t}$ is
+undistillable. Theorem 5 gives a nonincreasing sequence $t_*(d)$ with limit $c\leq1/2$ and
+$c\leq t_*(d)\leq(1+dc)/(d+c)$. The all-dimension endpoint claim in
+Eq.~\eqref{eq:fc66-question} is equivalent to $c=1/2$.
 \end{itemize}
 
 \subsection*{References}
@@ -204,19 +211,23 @@ teleportation covariance of Holevo--Werner channels
   ``Sharp Pl\"ucker Geometry for Three-Copy Werner Distillation,''
   arXiv preprint (2026).
   \href{https://arxiv.org/abs/2608.02647}{arXiv:2608.02647}.
+
+  \item[\textup{[Fai26]}]\label{ref:fc66-faisal}
+  I. Faisal,
+  “Bound Entanglement with Negative Partial Transpose Exists in Every Local
+  Dimension at Least Three,” Preprint (2026). arXiv:2611.34921v2.
+  \href{https://arxiv.org/abs/2611.34921v2}{arXiv:2611.34921v2}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-Literature checked through 15 September 2026.  No proof or disproof of
-Eq.~\eqref{eq:fc66-criterion} for any $k\geq3$ and $d\geq3$ was located; the
-remaining gap is undistillability of $\rho_{d,-1/2}$ at three or more copies.
-The two-copy results and the three-copy sector results are preprints.  A proof
-of Eq.~\eqref{eq:fc66-question} for one fixed $d\geq3$ would already exhibit
-NPT bound entanglement, answering the existence question of the
-\href{https://qiqc-op.com/problem/op_74c4ffb5b042baf2/}{NPT bound entanglement problem}
-affirmatively; the present record asks for more, namely undistillability of
-this specific endpoint state in every dimension.  Restricting Schmidt-rank-two
+The threshold formulation in \sourcecite{ref:fc66-faisal}{Fai26} separates this endpoint
+problem from the \href{https://qiqc-op.com/problem/op_74c4ffb5b042baf2/}{existence of NPT
+bound entanglement}. A nonempty undistillable interval with $t>1/d$ can end strictly below
+$1/2$. The question requires the specific state $\rho_{d,-1/2}$ to satisfy
+Eq.~\eqref{eq:fc66-criterion} for every copy number in every dimension $d\geq3$.
+
+Restricting Schmidt-rank-two
 test vectors to $\mathbb C^{d'}\otimes\mathbb C^{d'}$ in each copy shows that
 $k$-copy distillability of $\rho_{d',-1/2}$ implies that of $\rho_{d,-1/2}$
 for every $d\geq d'$; hence Eq.~\eqref{eq:fc66-question} holds for every

@@ -1,0 +1,65 @@
+% Problem record op_6746d928d415ed7c. This TeX file is derived from
+% database/problems_json/op_6746d928d415ed7c.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{A local step lower bound for spatial search with uniformly scattered marked sites}
+\label{sec:op_6746d928d415ed7c}
+
+\paragraph{Problem.}
+Must every one-walker quantum search algorithm with constant average success use
+$\Omega(\sqrt{L\ln L})$ local steps on an $L$ by $L$ square torus with $L$ uniformly
+sampled distinct marked vertices as $L$ tends to infinity through perfect squares? The
+torus has nearest-neighbor edges and $N=L^2$ vertices. Each vertex has an internal space
+of arbitrary finite dimension. The walker starts in a state independent of the marked set
+on the direct sum of these spaces. A counted step is a marked-set-independent unitary with
+zero blocks between distinct nonadjacent vertices. Free queries may apply prescribed local
+unitaries at marked vertices and act identically at unmarked ones, without moving the
+walker. Operations may vary with time and position. A final arbitrary measurement outputs
+one vertex. For each fixed $s>0$ the bound should hold for algorithms hitting the marked
+set with probability at least $s$, averaged over the set and measurement randomness. The
+logarithm is natural.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This specifies the random-set regime in the discussion of several marks in
+\sourcecite{ref:15ed7c-source1}{Li26}, using its model, equation (9) and Supplementary
+Proposition S6.6.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The window construction in Proposition S6.6 of \sourcecite{ref:15ed7c-source1}{Li26} gives
+order $\sqrt{L\ln L}$ steps for constant average success under the stated divisibility
+condition. The matching periodic-grid obstruction concerns structured marks.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Li26]}]\label{ref:15ed7c-source1}
+  W. Li,
+  “Electrostatic Limits on Quantum Spatial Search,” (2026).
+  \href{https://arxiv.org/abs/2610.23560v1}{arXiv:2610.23560v1}.
+  \href{https://doi.org/10.48550/arXiv.2610.23560}{doi:10.48550/arXiv.2610.23560}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The input distribution is part of the claim. A clustered worst-case set or a single
+periodic configuration does not give the distributional lower bound.
+
+\subsection*{Field}
+
+Quantum Algorithms
+
+\subsection*{Topic}
+
+Computational complexity and computability
+
+\subsection*{ID}
+
+\texttt{op\_6746d928d415ed7c}

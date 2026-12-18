@@ -1,0 +1,66 @@
+% Problem record op_a462968b67843a9f. This TeX file is derived from
+% database/problems_json/op_a462968b67843a9f.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Critical-rate fidelity for parallel replication of conjugate qubit gates}
+\label{sec:op_a462968b67843a9f}
+
+\paragraph{Problem.}
+What is the limiting optimal Haar-average global channel fidelity for simulating
+$\ell=\lfloor ck^2\rfloor$ copies of the complex conjugate of a qubit unitary from $k$
+parallel uses, for each fixed $c>0$, if this limit exists? Draw $U$ from normalized Haar
+measure on $\mathrm{SU}(2)$ and let $\bar U$ denote entrywise conjugation in the
+computational basis. A deterministic encoder maps $\ell$ input qubits to $k$ qubits and an
+arbitrary finite memory. Apply $U^{\otimes k}$ with the memory bypassed, then a
+deterministic decoder to $\ell$ output qubits. The encoder and decoder are completely
+positive trace-preserving maps independent of $U$.
+
+For a channel $\mathcal{N}$ of input dimension $D:=2^\ell$, use
+$J(\mathcal{N}):=(\operatorname{id}\otimes\mathcal{N})(\ket{\Phi}\bra{\Phi})$ with
+$\ket{\Phi}:=D^{-1/2}\sum_{i=1}^D\ket{i}\otimes\ket{i}$. Maximize the Haar average of
+$\operatorname{Tr}[J(\mathcal{N}_U)J(\mathcal{V}_U)]$, where $\mathcal{N}_U$ is the
+implemented channel and $\mathcal{V}_U$ is conjugation by $\bar U^{\otimes\ell}$. Take the
+limit of these suprema as $k\to\infty$.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+See the fidelity convention in equation (5) and the critical scaling question in Section
+VIII.A of \sourcecite{ref:843a9f-source1}{AQS26}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Proposition 15 of \sourcecite{ref:843a9f-source1}{AQS26} evaluates the limit for a
+particular protocol. Equation (117) gives a general upper bound.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[AQS26]}]\label{ref:843a9f-source1}
+  R. Adhikari, M. T. Quintino, and M. Studziński,
+  “Optimal quantum circuits for multi-copy unitary complex conjugation,” (2026).
+  \href{https://arxiv.org/abs/2612.18264v2}{arXiv:2612.18264v2}.
+  \href{https://doi.org/10.48550/arXiv.2612.18264}{doi:10.48550/arXiv.2612.18264}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The bounds leave a gap at quadratic output size. A proof of nonconvergence would also
+resolve the question. The figure of merit tests the entire output jointly.
+
+\subsection*{Field}
+
+Quantum Information Theory
+
+\subsection*{Topic}
+
+Channel simulation; Superchannels and quantum combs
+
+\subsection*{ID}
+
+\texttt{op\_a462968b67843a9f}

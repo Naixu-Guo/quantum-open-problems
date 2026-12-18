@@ -1,0 +1,68 @@
+% Problem record op_90ec86a3ebc9fe32. This TeX file is derived from
+% database/problems_json/op_90ec86a3ebc9fe32.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Ordered Schmidt coefficients and minimum stabilizer entropy on a local unitary orbit}
+\label{sec:op_90ec86a3ebc9fe32}
+
+\paragraph{Problem.}
+Is the order-two stabilizer entropy on every bipartite pure qubit state's local unitary
+orbit minimized by arranging its Schmidt coefficients in decreasing computational order?
+Let $A,B$ have $a,b\geq1$ qubits, $N:=a+b$, and let $\mu_0\geq\cdots\geq\mu_{r-1}>0$ be
+the Schmidt amplitudes of a unit vector $\ket{\psi}$, so $\sum_j\mu_j^2=1$. Define
+$\ket{s}:=\sum_{j=0}^{r-1}\mu_j\ket{j}_A\otimes\ket{j}_B$ with the ordinary binary
+representation padded on the left to the respective register lengths. For a unit vector
+$\ket{v}$ put $M_2(v):=-\log_2(2^{-N}\sum_{P\in\{I,X,Y,Z\}^{\otimes N}}\langle
+v|P|v\rangle^4)$ in bits. The proposed minimum is $M_2(s)$ over all vectors $(U_A\otimes
+U_B)\ket{\psi}$ with arbitrary unitary operators on the two registers.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This is Conjecture 1 of \sourcecite{ref:c9fe32-source1}{Sie26a} with the conventions of
+equations (4)–(6).
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Theorems 1 and 2 of \sourcecite{ref:c9fe32-source1}{Sie26a} establish the claim for
+Schmidt rank at most six and for particular families of spectra. The discussion in
+\sourcecite{ref:c9fe32-source2}{Sie26b} distinguishes the optimization of other measures
+of magic.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Sie26a]}]\label{ref:c9fe32-source1}
+  P. Sierant,
+  “Spectral geometry of nonlocal stabilizer entropy,” (2026).
+  \href{https://arxiv.org/abs/2609.13106v2}{arXiv:2609.13106v2}.
+  \href{https://doi.org/10.48550/arXiv.2609.13106}{doi:10.48550/arXiv.2609.13106}.
+
+  \item[\textup{[Sie26b]}]\label{ref:c9fe32-source2}
+  P. Sierant,
+  “Exact quantification of nonlocal magic,” (2026).
+  \href{https://arxiv.org/abs/2608.28563v2}{arXiv:2608.28563v2}.
+  \href{https://doi.org/10.48550/arXiv.2608.28563}{doi:10.48550/arXiv.2608.28563}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The global optimization includes arbitrary changes of Schmidt bases. A permutation
+argument alone leaves continuous changes of basis to be controlled.
+
+\subsection*{Field}
+
+Quantum Resource Theory
+
+\subsection*{Topic}
+
+Quantum magic; Local unitary equivalence
+
+\subsection*{ID}
+
+\texttt{op\_90ec86a3ebc9fe32}

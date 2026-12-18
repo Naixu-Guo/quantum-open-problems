@@ -1,0 +1,61 @@
+% Problem record op_0f90c6267a227d10. This TeX file is derived from
+% database/problems_json/op_0f90c6267a227d10.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Full rank of the average mixing matrix on primitive distance-regular graphs}
+\label{sec:op_0f90c6267a227d10}
+
+\paragraph{Problem.}
+Is the average mixing matrix of every finite primitive distance-regular graph on at least
+three vertices nonsingular? Take a connected simple undirected graph of diameter $D$.
+Distance regularity means that, for vertices $x,y$ at distance $i$, the number of
+neighbors of $y$ at distance $j$ from $x$ depends only on $i,j$. Primitivity requires that
+the graph joining vertices at distance exactly $j$ be connected for every $1\leq j\leq D$.
+Write the adjacency matrix as $A=\sum_r\theta_r E_r$, with distinct eigenvalues $\theta_r$
+and orthogonal spectral projectors $E_r$. The average mixing matrix is $M:=\sum_r E_r\circ
+E_r$, where $\circ$ denotes entrywise multiplication.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This is Open Problem 4.1 in the average mixing discussion of
+\sourcecite{ref:227d10-source1}{CG24}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item As explained in \sourcecite{ref:227d10-source1}{CG24}, $M$ is positive semidefinite and is
+the long-time average of the entrywise transition probabilities of the continuous-time
+walk $e^{-itA}$.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[CG24]}]\label{ref:227d10-source1}
+  G. Coutinho and K. Guo,
+  “Selected Open Problems in Continuous-Time Quantum Walks,” (2024).
+  \href{https://arxiv.org/abs/2404.02236v1}{arXiv:2404.02236v1}.
+  \href{https://doi.org/10.48550/arXiv.2404.02236}{doi:10.48550/arXiv.2404.02236}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+A zero eigenvalue would prevent recovery of all initial classical distributions from their
+averaged outputs. A counterexample must satisfy all distance-graph connectivity
+conditions.
+
+\subsection*{Field}
+
+Quantum Algorithms
+
+\subsection*{Topic}
+
+Quantum linear algebra
+
+\subsection*{ID}
+
+\texttt{op\_0f90c6267a227d10}

@@ -1,0 +1,63 @@
+% Problem record op_55d9022b5ed5f704. This TeX file is derived from
+% database/problems_json/op_55d9022b5ed5f704.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Deterministic linear-size verification of all graph states above half spectral gap}
+\label{sec:op_55d9022b5ed5f704}
+
+\paragraph{Problem.}
+Can a deterministic polynomial-time algorithm construct a perfectly complete local Pauli
+verification protocol of spectral gap at least $1/2+\delta$ using at most $Cn$ settings
+for every simple graph on $n\geq1$ vertices, for absolute constants $C,\delta>0$? The
+target $\ket{G}$ is obtained by applying a controlled-Z gate on every edge to
+$(\ket{+})^{\otimes n}$ with $\ket{+}:=(\ket{0}+\ket{1})/\sqrt2$. A setting chooses one
+Pauli observable $X,Y$ or $Z$ at each site before any outcomes are seen and a rule for
+accepting the joint outcome. The algorithm outputs the settings, their sampling
+probabilities $p_j$, and the rules. Writing $P_j$ for their acceptance operators, require
+$P_j\ket{G}=\ket{G}$ for all settings used and $\sum_jp_j\langle
+v|P_j|v\rangle\leq1/2-\delta$ for every unit vector $\ket{v}$ orthogonal to $\ket{G}$.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+The second construction question in the discussion of
+\sourcecite{ref:d5f704-source1}{LWL+26} motivates this deterministic version with a fixed
+improvement above one half.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Proposition 3 of \sourcecite{ref:d5f704-source1}{LWL+26} gives deterministic constructions
+approaching gap $1/2$ from below. The sampling argument around equation (6) gives
+existence of short lists at higher gaps.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[LWL+26]}]\label{ref:d5f704-source1}
+  C. Li, Y. Wu, Z. Li, and H. Zhu,
+  “Optimal Verification of Graph States with Minimal Measurement Settings,” (2026).
+  \href{https://arxiv.org/abs/2612.17315v1}{arXiv:2612.17315v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.17315}{doi:10.48550/arXiv.2612.17315}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+Sampling a constructed list during verification is allowed. The list itself must be
+constructed deterministically for every graph, including exceptional graphs.
+
+\subsection*{Field}
+
+Quantum Learning and Tomography
+
+\subsection*{Topic}
+
+Verification of quantum computation
+
+\subsection*{ID}
+
+\texttt{op\_55d9022b5ed5f704}

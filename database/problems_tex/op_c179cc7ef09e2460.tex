@@ -1,0 +1,69 @@
+% Problem record op_c179cc7ef09e2460. This TeX file is derived from
+% database/problems_json/op_c179cc7ef09e2460.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{A universal tree-optimal angle choice for depth-three MaxCut on cubic graphs}
+\label{sec:op_c179cc7ef09e2460}
+
+\paragraph{Problem.}
+Is there a single tree-optimal set of six angles for the three-layer quantum approximate
+optimization algorithm that attains approximation ratio at least $f_*$ on every finite
+nonempty simple cubic graph? For $G=(V,E)$ let $C:=\sum_{\{i,j\}\in E}(I-Z_iZ_j)/2$ and
+$B:=\sum_{i\in V}X_i$, using Pauli operators. Start every qubit in
+$(\ket{0}+\ket{1})/\sqrt2$ and apply $e^{-i\gamma_j C}$ followed by $e^{-i\beta_j B}$ for
+$j=1,2,3$, with real angles. Define $f_*$ as the maximum expected cut indicator $(I-Z_i
+Z_j)/2$ of a fixed edge in the infinite three-regular tree, evaluated on its depth-three
+causal neighborhood. Tree-optimal angles attain this maximum. The finite-graph ratio is
+$\langle C\rangle/\operatorname{MaxCut}(G)$, with the denominator the largest classical
+cut size.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This selects the cubic, depth-three guarantee in Definition 4 and Conjecture 2 of
+\sourcecite{ref:9e2460-source1}{Bin26}, in the setting of the fixed-angle proposal in
+\sourcecite{ref:9e2460-source2}{WL21}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The cubic results at depths one and two and the depth-three analysis are discussed in
+\sourcecite{ref:9e2460-source2}{WL21}. The counterexample in Section V of
+\sourcecite{ref:9e2460-source1}{Bin26} concerns degree nine at depth two.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Bin26]}]\label{ref:9e2460-source1}
+  L. Binkowski,
+  “Refuting the QAOA fixed-angle conjecture,” (2026).
+  \href{https://arxiv.org/abs/2609.27703v2}{arXiv:2609.27703v2}.
+  \href{https://doi.org/10.48550/arXiv.2609.27703}{doi:10.48550/arXiv.2609.27703}.
+
+  \item[\textup{[WL21]}]\label{ref:9e2460-source2}
+  J. Wurtz and D. Lykov,
+  “The fixed angle conjecture for QAOA on regular MaxCut graphs,” (2021).
+  \href{https://arxiv.org/abs/2107.00677v2}{arXiv:2107.00677v2}.
+  \href{https://doi.org/10.48550/arXiv.2107.00677}{doi:10.48550/arXiv.2107.00677}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+A negative answer must rule out every tree optimizer. Different optimizers may have
+different obstructing graphs.
+
+\subsection*{Field}
+
+Quantum Algorithms
+
+\subsection*{Topic}
+
+Quantum Max-Cut
+
+\subsection*{ID}
+
+\texttt{op\_c179cc7ef09e2460}

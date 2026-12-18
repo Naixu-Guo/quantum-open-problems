@@ -1,0 +1,71 @@
+% Problem record op_d658ab14d577ac1c. This TeX file is derived from
+% database/problems_json/op_d658ab14d577ac1c.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Polynomial-time Clifford synthesis with three global controlled-Z layers}
+\label{sec:op_d658ab14d577ac1c}
+
+\paragraph{Problem.}
+Is there a deterministic classical algorithm running in worst-case time polynomial in $n$
+that returns a realization of a given $n$-qubit Clifford unitary with at most three global
+controlled-Z layers whenever one exists, and otherwise reports impossibility?
+
+A Clifford unitary maps Pauli operators to Pauli operators by conjugation. The input
+specifies its action on the $2n$ single-qubit Pauli generators $X_i,Z_i$ as signed Pauli
+strings. Equality of unitaries is taken up to global phase. A global layer is the product
+of the controlled-Z gates on the edges of any simple graph on the $n$ qubits. Each
+controlled-Z has matrix $\operatorname{diag}(1,1,1,-1)$ in the computational basis. All
+these gates commute, and edges within a layer may share vertices.
+
+An implementation may use arbitrary tensor products of one-qubit Clifford gates before the
+first global layer, between global layers, and after the last one. Ancillas are forbidden.
+The algorithm must output the graphs and the local gates on every feasible input and must
+be correct on every input.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Nemirovsky et al. \sourcecite{ref:77ac1c-source1}{NPK+26}, equation (1), Sections III and
+VI and Appendix C.7, leave polynomial-time solvability with unrestricted outer layers
+open. The formulation here specifies a deterministic algorithm and signed Pauli input.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Nemirovsky and coauthors give a polynomial-time procedure for the reduced three-gate
+decomposition with the outer local layers fixed in their normal form. Their complete
+searches over the boundary choices have exponential worst-case upper bounds
+\sourcecite{ref:77ac1c-source1}{NPK+26}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[NPK+26]}]\label{ref:77ac1c-source1}
+  J. Nemirovsky, L. Peleg, A. B. Kish, and Y. Shapira,
+  “Efficient optimal Clifford synthesis with global interactions,” (2026).
+  \href{https://arxiv.org/abs/2612.06108v1}{arXiv:2612.06108v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.06108}{doi:10.48550/arXiv.2612.06108}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+A product of local Hadamards changes the interaction basis, and local phase gates absorb
+the diagonal terms in the paper’s symmetric binary matrices. The graph formulation counts
+the same global interactions. Empirical runtimes on sampled inputs leave the worst-case
+question open.
+
+\subsection*{Field}
+
+Quantum Algorithms
+
+\subsection*{Topic}
+
+Quantum circuit complexity
+
+\subsection*{ID}
+
+\texttt{op\_d658ab14d577ac1c}

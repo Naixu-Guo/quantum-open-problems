@@ -1,0 +1,62 @@
+% Problem record op_86b0be5c7c08ce3f. This TeX file is derived from
+% database/problems_json/op_86b0be5c7c08ce3f.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Single-exponential scalar query complexity of diagonal Clifford hierarchy testing}
+\label{sec:op_86b0be5c7c08ce3f}
+
+\paragraph{Problem.}
+Can a randomized algorithm identify the least finite Clifford hierarchy level $K$ of an
+unknown diagonal $n$-qubit unitary $U$ with error at most $\varepsilon$ using
+$2^{O(K)}\operatorname{poly}(n,\log(2/\varepsilon))$ scalar queries, without a prior bound
+on $K$? Here $0<\varepsilon<1/2$. Level one consists of Pauli operators up to global
+phase, and level $j+1$ consists of unitaries conjugating every Pauli into level $j$.
+Combine levels one and two into a single output class. Each query chooses a known
+stabilizer state $\ket{\psi}$, the image under a level-two unitary of $\ket{0}^{\otimes
+n}$, and returns only the exact number $\sum_{P\in\{I,X,Y,Z\}^{\otimes
+n}}|\langle\psi|U^\dagger P U|\psi\rangle|^4$, where $I,X,Y,Z$ are the one-qubit Pauli
+basis. Queries may be adaptive.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+The query-dependence question is posed in \sourcecite{ref:08ce3f-source1}{LK26}, Section
+1.5, with the observable in equation (2) and the model in Section 2.5.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The algorithm in \sourcecite{ref:08ce3f-source1}{LK26} uses a number of queries linear in
+$n$ at fixed level and error, with a doubly exponential dependence on the level.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[LK26]}]\label{ref:08ce3f-source1}
+  H. Lu and E. Kuo,
+  “Identifying Diagonal Clifford-Hierarchy Levels from Stabilizer Rényi Entropy,” (2026).
+  \href{https://arxiv.org/abs/2612.10212v1}{arXiv:2612.10212v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.10212}{doi:10.48550/arXiv.2612.10212}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The cost counts exact scalar responses. Access to all individual Pauli expectations would
+give a stronger oracle. Classical computation and the physical cost of estimating a
+response are outside the model.
+
+\subsection*{Field}
+
+Quantum Algorithms
+
+\subsection*{Topic}
+
+Clifford hierarchy; Computational complexity and computability
+
+\subsection*{ID}
+
+\texttt{op\_86b0be5c7c08ce3f}

@@ -1,0 +1,59 @@
+% Problem record op_4006ead2007c7f36. This TeX file is derived from
+% database/problems_json/op_4006ead2007c7f36.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Simultaneous success in one-way communication for many hidden matchings}
+\label{sec:op_4006ead2007c7f36}
+
+\paragraph{Problem.}
+Can one quantum message of $O(\sqrt N)$ qubits solve $\lfloor\sqrt N\rfloor$ hidden
+matchings simultaneously with probability at least $2/3$ on every input? For even $N$,
+Alice receives $\mathbf{x}\in\{0,1\}^N$ and Bob receives $\lfloor\sqrt N\rfloor$ perfect
+matchings on the vertex set $\{1,\ldots,N\}$. They may share arbitrary input-independent
+entanglement before Alice sends her message. For each matching Bob chooses one edge
+$\{i,j\}$ in it and reports the edge and $x_i\oplus x_j$. Success means that every
+reported edge and parity is valid in the same run.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This is the simultaneous-success question in the concluding discussion of
+\sourcecite{ref:7c7f36-source1}{Bau26}, following Theorem 2 and Section 8.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item For joint success the bounds in \sourcecite{ref:7c7f36-source1}{Bau26} are $\Omega(\sqrt
+N)$ and $O(\sqrt{N\log\log N})$ qubits.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Bau26]}]\label{ref:7c7f36-source1}
+  M. Baumann,
+  “The Limits of Quantum Information Reuse: Tight Direct Sums for Hidden Matching,” (2026).
+  \href{https://arxiv.org/abs/2612.17560v1}{arXiv:2612.17560v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.17560}{doi:10.48550/arXiv.2612.17560}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+An average guarantee across the matchings leaves the probability of any error
+uncontrolled. The issue is whether the extra iterated logarithm can be removed while
+maintaining joint success.
+
+\subsection*{Field}
+
+Quantum Complexity
+
+\subsection*{Topic}
+
+Quantum communication complexity
+
+\subsection*{ID}
+
+\texttt{op\_4006ead2007c7f36}

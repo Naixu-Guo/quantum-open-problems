@@ -1,0 +1,70 @@
+% Problem record op_3d9a918dfa1eb31c. This TeX file is derived from
+% database/problems_json/op_3d9a918dfa1eb31c.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Distillability of every single-qubit state outside the stabilizer octahedron}
+\label{sec:op_3d9a918dfa1eb31c}
+
+\paragraph{Problem.}
+For every single-qubit density operator $\rho=(I+xX+yY+zZ)/2$ with $|x|+|y|+|z|>1$, is
+there a fixed pure nonstabilizer qubit state $\ket{\psi}$ that can be distilled to
+arbitrarily high fidelity? Here $X,Y,Z$ are Pauli matrices and a pure nonstabilizer qubit
+is an eigenstate of none of them. For every $\varepsilon>0$ a protocol may consume any
+finite number of independent copies of $\rho$, use stabilizer ancillas, Clifford
+unitaries, Pauli measurements, feedforward, discarding and postselection of positive
+probability. Clifford unitaries normalize the Pauli group, and stabilizer ancillas are
+Clifford images of all-zero states. The conditional output $\sigma$ must satisfy
+$\langle\psi|\sigma|\psi\rangle\geq1-\varepsilon$. The target may depend on $\rho$ but is
+fixed as $\varepsilon$ varies.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+The single-qubit branch is left open in the discussion following Corollary 3 of
+\sourcecite{ref:1eb31c-source1}{KEK26}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The examples in \sourcecite{ref:1eb31c-source1}{KEK26} give bound magic on at least three
+qubits. The Wigner-negative counterexamples of \sourcecite{ref:1eb31c-source2}{DZ26}
+concern odd local dimensions.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[KEK26]}]\label{ref:1eb31c-source1}
+  J. Kitzinger, J. Eisert, and R. Kunjwal,
+  “Bound magic in multi-qubit systems,” (2026).
+  \href{https://arxiv.org/abs/2611.34872v1}{arXiv:2611.34872v1}.
+  \href{https://doi.org/10.48550/arXiv.2611.34872}{doi:10.48550/arXiv.2611.34872}.
+
+  \item[\textup{[DZ26]}]\label{ref:1eb31c-source2}
+  N. de Silva and M. Zurel,
+  “Contextuality is not sufficient for magic state distillation,” (2026).
+  \href{https://arxiv.org/abs/2612.01428v1}{arXiv:2612.01428v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.01428}{doi:10.48550/arXiv.2612.01428}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+No positive asymptotic yield is required. A counterexample must exclude arbitrarily
+accurate distillation for each fixed pure nonstabilizer target. The related
+\href{https://qiqc-op.com/problem/op_ae968c5086f34fea/}{yield problem} fixes a noisy input
+family and optimizes an asymptotic rate.
+
+\subsection*{Field}
+
+Quantum Resource Theory
+
+\subsection*{Topic}
+
+Quantum magic
+
+\subsection*{ID}
+
+\texttt{op\_3d9a918dfa1eb31c}

@@ -1,0 +1,61 @@
+% Problem record op_c5f6d91cd419b382. This TeX file is derived from
+% database/problems_json/op_c5f6d91cd419b382.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Leading constant in the round complexity of quantum weak coin flipping}
+\label{sec:op_c5f6d91cd419b382}
+
+\paragraph{Problem.}
+What is the limit, if it exists, of $\sqrt{\varepsilon}\ln R(\varepsilon)$ as
+$\varepsilon\to0^+$? Here $R(\varepsilon)$ is the minimum number of one-way messages in a
+finite-dimensional stand-alone quantum weak coin-flipping protocol of bias at most
+$\varepsilon$, for $0<\varepsilon<1/2$. The parties start without shared resources and
+alternate messages on a fixed schedule. Honest players agree on a uniformly random bit.
+Alice prefers zero and Bob prefers one. Against any strategy of either cheating party, the
+probability that the honest party outputs the cheater's preferred bit must be at most
+$1/2+\varepsilon$. Private memory and message dimensions have no prescribed upper bound.
+The logarithm is natural.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+The final question in the discussion of \sourcecite{ref:19b382-source1}{QG26} asks for the
+asymptotic coefficient. Supplementary Section S2.1 gives the protocol model.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Theorem 1 of \sourcecite{ref:19b382-source1}{QG26} reports
+$R(\varepsilon)=\exp(\Theta(1/\sqrt{\varepsilon}))$.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[QG26]}]\label{ref:19b382-source1}
+  X. Qiu and J. Gu,
+  “Optimal Round Complexity of Quantum Weak Coin Flipping with Logarithmic Space,” (2026).
+  \href{https://arxiv.org/abs/2612.13231v1}{arXiv:2612.13231v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.13231}{doi:10.48550/arXiv.2612.13231}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+This bounds the normalized quantity above and away from zero. Matching leading constants
+or a strict separation of its limit inferior and limit superior would settle the limit
+problem.
+
+\subsection*{Field}
+
+Cryptography
+
+\subsection*{Topic}
+
+Computational complexity and computability
+
+\subsection*{ID}
+
+\texttt{op\_c5f6d91cd419b382}

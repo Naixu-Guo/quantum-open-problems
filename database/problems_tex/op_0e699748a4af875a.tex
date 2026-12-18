@@ -1,0 +1,61 @@
+% Problem record op_0e699748a4af875a. This TeX file is derived from
+% database/problems_json/op_0e699748a4af875a.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Width exponent for exact constant-depth compression with fanout}
+\label{sec:op_0e699748a4af875a}
+
+\paragraph{Problem.}
+Is there a constant $\alpha<2$ such that every bounded-arity Clifford and $T$ circuit of
+depth $D$ on $n$ qubits has an exact, clean, constant-depth implementation of total width
+$\operatorname{poly}(n)2^{O(D^\alpha)}$ with unbounded fanout? Use the Hadamard, phase
+$\operatorname{diag}(1,i)$, $T:=\operatorname{diag}(1,e^{i\pi/4})$ and controlled-NOT
+gates. The compressed circuit may also use a gate taking $\ket{b,\mathbf{x}}$ to
+$\ket{b,\mathbf{x}\oplus b\mathbf{1}}$ for one bit $b$ and an arbitrary target bit string
+$\mathbf{x}$. Each layer has disjoint gates. All ancillary qubits must start and finish in
+$\ket{0}$, the implementation is unitary throughout, and its action must agree with the
+input circuit on every input. The depth bound and width constants are independent of
+$n,D$.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This is the first width question in Section 7 of \sourcecite{ref:af875a-source1}{FS26} for
+the ordinary-depth branch of Theorem 1.1.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Theorem 1.1 of \sourcecite{ref:af875a-source1}{FS26} achieves a uniform constant depth
+with width $\operatorname{poly}(n)2^{O(D^2)}$.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[FS26]}]\label{ref:af875a-source1}
+  M. Folkertsma and F. Speelman,
+  “Shallow quantum circuits are deeper than you think,” (2026).
+  \href{https://arxiv.org/abs/2612.02413v1}{arXiv:2612.02413v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.02413}{doi:10.48550/arXiv.2612.02413}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+Any fixed subquadratic power in the exponent would settle the proposed improvement. The
+particularly strong exponent one would allow polynomial width for logarithmic depth.
+
+\subsection*{Field}
+
+Quantum Complexity
+
+\subsection*{Topic}
+
+Quantum circuit complexity
+
+\subsection*{ID}
+
+\texttt{op\_0e699748a4af875a}

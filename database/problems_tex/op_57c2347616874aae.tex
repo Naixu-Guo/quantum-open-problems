@@ -1,0 +1,66 @@
+% Problem record op_57c2347616874aae. This TeX file is derived from
+% database/problems_json/op_57c2347616874aae.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Removing a logarithmic factor in single-copy multipartite product testing}
+\label{sec:op_57c2347616874aae}
+
+\paragraph{Problem.}
+Can $O(n\sqrt d/\varepsilon^2)$ independent copies suffice for testing whether an unknown
+pure state on $(\mathbb{C}^d)^{\otimes n}$ is fully product using adaptive single-copy
+measurements? For integers $n,d\geq2$ and $0<\varepsilon<1$, the input is promised to be
+either a pure product of all $n$ factors or at trace distance at least $\varepsilon$ from
+every such product. The trace distance of states is half the trace norm of their
+difference. Each step may perform any joint positive operator-valued measurement on the
+factors of one fresh copy, chosen using previous classical outcomes. No quantum
+information is passed between copies. Require each error probability to be at most $1/3$,
+with a uniform constant in the copy bound.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+See Open Question 4 and Theorems 1.3 and 5.2 of \sourcecite{ref:874aae-source1}{BCS+25}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The local nonadaptive upper bound of \sourcecite{ref:874aae-source1}{BCS+25} is
+$O(n\log(n)\sqrt d/\varepsilon^2)$ copies. The bipartite single-copy results in
+\sourcecite{ref:874aae-source2}{AB26} concern a fixed division of the system.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[BCS+25]}]\label{ref:874aae-source1}
+  J. Beckey, L. Coffman, A. Shlosberg, L. Schatzki, and F. Leditzky,
+  “Product testing with single-copy measurements,” (2025).
+  \href{https://arxiv.org/abs/2510.07820v2}{arXiv:2510.07820v2}.
+  \href{https://doi.org/10.48550/arXiv.2510.07820}{doi:10.48550/arXiv.2510.07820}.
+
+  \item[\textup{[AB26]}]\label{ref:874aae-source2}
+  O. Akresh and J. Beckey,
+  “Tight Bounds for Purity and Product Testing from Partial Transposition,” (2026).
+  \href{https://arxiv.org/abs/2608.27217v1}{arXiv:2608.27217v1}.
+  \href{https://doi.org/10.48550/arXiv.2608.27217}{doi:10.48550/arXiv.2608.27217}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The target is simultaneous product structure across all factors. The relevant improvement
+appears as the number of factors grows.
+
+\subsection*{Field}
+
+Quantum Learning and Tomography
+
+\subsection*{Topic}
+
+Quantum hypothesis testing
+
+\subsection*{ID}
+
+\texttt{op\_57c2347616874aae}

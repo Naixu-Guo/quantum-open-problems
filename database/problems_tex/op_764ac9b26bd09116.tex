@@ -1,0 +1,64 @@
+% Problem record op_764ac9b26bd09116. This TeX file is derived from
+% database/problems_json/op_764ac9b26bd09116.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Efficient optimal verification of typical graph states with few settings}
+\label{sec:op_764ac9b26bd09116}
+
+\paragraph{Problem.}
+Is there a polynomial-time algorithm that, with probability tending to one for a random
+graph on $n$ vertices, constructs a perfectly complete local Pauli verification protocol
+of spectral gap at least $2/3$ using $O(\sqrt n)$ settings? Each edge is included
+independently with probability $1/2$, and success probability also includes the
+algorithm's randomness. The target $\ket{G}$ is obtained from $\ket{+}^{\otimes n}$ by
+applying controlled-Z on each edge, with $\ket{+}:=(\ket{0}+\ket{1})/\sqrt2$. A setting
+fixes one of the Pauli observables $X,Y,Z$ per site before measurement. The output
+specifies settings, sampling probabilities $p_j$ and acceptance rules for the outcomes.
+For the corresponding acceptance operators $P_j$, require $P_j\ket{G}=\ket{G}$ for each
+used setting and $\langle v|\sum_j p_jP_j|v\rangle\leq1/3$ for every unit vector $\ket{v}$
+orthogonal to $\ket{G}$.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+The typical-graph discussion and first question in the conclusion of
+\sourcecite{ref:d09116-source1}{LWL+26} ask for an efficient construction at the optimal
+setting count.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item For typical graphs \sourcecite{ref:d09116-source1}{LWL+26} establishes order $\sqrt n$
+settings at the optimal gap and gives efficient constructions with a linear number of
+settings.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[LWL+26]}]\label{ref:d09116-source1}
+  C. Li, Y. Wu, Z. Li, and H. Zhu,
+  “Optimal Verification of Graph States with Minimal Measurement Settings,” (2026).
+  \href{https://arxiv.org/abs/2612.17315v1}{arXiv:2612.17315v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.17315}{doi:10.48550/arXiv.2612.17315}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The requested construction must attain the full gap. A constant gap deficit can change the
+setting complexity.
+
+\subsection*{Field}
+
+Quantum Learning and Tomography
+
+\subsection*{Topic}
+
+Verification of quantum computation
+
+\subsection*{ID}
+
+\texttt{op\_764ac9b26bd09116}

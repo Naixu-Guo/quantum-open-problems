@@ -1,0 +1,61 @@
+% Problem record op_aca1653f60151575. This TeX file is derived from
+% database/problems_json/op_aca1653f60151575.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Two-use Holevo superadditivity in input and output dimensions at most sixteen}
+\label{sec:op_aca1653f60151575}
+
+\paragraph{Problem.}
+Does there exist a quantum channel $\mathcal{N}$ of input and output dimensions each at
+most $16$ such that $\chi(\mathcal{N}^{\otimes2})>2\chi(\mathcal{N})$? A channel is a
+completely positive trace-preserving linear map. Define $\chi(\mathcal{N})$ as the maximum
+of $S(\sum_i p_i\mathcal{N}(\rho_i))-\sum_i p_i S(\mathcal{N}(\rho_i))$ over finite
+probability distributions $p_i$ and input density operators $\rho_i$, using
+$S(\rho):=-\operatorname{Tr}\rho\log_2\rho$ in bits. The two-use ensemble may contain
+entangled inputs across the uses. Sender and receiver have no prior entanglement.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+The final discussion in \sourcecite{ref:151575-source1}{CLW26} asks about reducing the
+size of a construction. The present version fixes a cap on both dimensions and allows
+arbitrary channels under that cap.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Theorem 1 and equation (40) of \sourcecite{ref:151575-source1}{CLW26} give a two-use
+separation for input dimension $32$ and output dimension $30$.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[CLW26]}]\label{ref:151575-source1}
+  H. Cheng, B. Lovitz, and P. Wu,
+  “Low dimensional constructions to superadditivity of classical communication over quantum channels,” (2026).
+  \href{https://arxiv.org/abs/2612.22733v1}{arXiv:2612.22733v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.22733}{doi:10.48550/arXiv.2612.22733}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+A certified example needs a two-use ensemble beating twice a global one-use upper bound. A
+pair of numerical lower bounds leaves the comparison open. The related
+\href{https://qiqc-op.com/problem/op_25e23d6e92ebce9d/}{explicit nonadditivity problem}
+permits larger dimensions and other forms of violation.
+
+\subsection*{Field}
+
+Quantum Information Theory
+
+\subsection*{Topic}
+
+Additivity and regularization; Classical capacity
+
+\subsection*{ID}
+
+\texttt{op\_aca1653f60151575}

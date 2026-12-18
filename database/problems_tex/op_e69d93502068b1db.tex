@@ -1,0 +1,61 @@
+% Problem record op_e69d93502068b1db. This TeX file is derived from
+% database/problems_json/op_e69d93502068b1db.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Exact constant-depth preparation of Dicke states at an intermediate weight}
+\label{sec:op_e69d93502068b1db}
+
+\paragraph{Problem.}
+Can polynomial-size $\mathsf{QAC}^0$ circuits exactly prepare the Dicke state of weight
+$k:=\lfloor 2^{\sqrt{\log_2 n}}\rfloor$ on $n$ output qubits for all sufficiently large
+$n$? The target is the unit vector
+$\binom{n}{k}^{-1/2}\sum_{\mathbf{x}\in\{0,1\}^n:\,|\mathbf{x}|=k}\ket{\mathbf{x}}$, where
+$|\mathbf{x}|$ is Hamming weight. All qubits, including polynomially many allowed
+ancillas, start in $\ket{0}$. Each of a constant number of layers consists of disjoint
+arbitrary one-qubit gates and Toffoli gates with any number of controls. The output
+marginal must be exactly the pure target after any other qubits are discarded.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Open Problem 8.2 of \sourcecite{ref:68b1db-source1}{GMV26}, following Section 7.3,
+suggests this weight scale as an example. This specialization fixes the rounding and
+output convention.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The results discussed in \sourcecite{ref:68b1db-source1}{GMV26} cover exact preparation
+for polylogarithmic weights and exclude polynomial-size constant-depth preparation when
+both $k$ and $n-k$ are at least $n^\alpha$ for a fixed $\alpha>0$.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[GMV26]}]\label{ref:68b1db-source1}
+  D. Grier, J. Morris, and F. Vasconcelos,
+  “How OpenAI Proved Parity $\notin$ QAC$^0$ and the State of Quantum Circuit Complexity,” (2026).
+  \href{https://arxiv.org/abs/2612.13040v1}{arXiv:2612.13040v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.13040}{doi:10.48550/arXiv.2612.13040}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+This explicit weight grows faster than any fixed power of the logarithm and more slowly
+than any positive power of $n$.
+
+\subsection*{Field}
+
+Quantum Complexity
+
+\subsection*{Topic}
+
+Quantum circuit complexity; Quantum state preparation
+
+\subsection*{ID}
+
+\texttt{op\_e69d93502068b1db}

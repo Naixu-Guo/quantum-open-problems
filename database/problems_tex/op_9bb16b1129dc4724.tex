@@ -1,0 +1,71 @@
+% Problem record op_9bb16b1129dc4724. This TeX file is derived from
+% database/problems_json/op_9bb16b1129dc4724.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Two-qutrit de Finetti error with a square-root cutoff on partial transposes}
+\label{sec:op_9bb16b1129dc4724}
+
+\paragraph{Problem.}
+What is the asymptotic order of the worst-case trace-norm distance $\Delta_n$ to
+separability for the two-qutrit marginals defined below?
+
+For each positive integer $n$, let $A_1,\ldots,A_n,B_1,\ldots,B_n$ be copies of
+$\mathbb{C}^3$. Let $\mathcal{E}_n$ consist of density operators $X$ on their tensor
+product that are invariant under independent permutations of the $A$ systems and of the
+$B$ systems and satisfy the following condition. For every subset $S$ of the $A$ systems
+with $|S|\leq\lfloor\sqrt n\rfloor$, require $X^{T_S}\succeq 0$, where $T_S$ denotes
+transposition in the standard basis on just the factors in $S$. No support condition on
+the symmetric subspaces is imposed.
+
+Write $X_{A_1B_1}$ for the marginal obtained by tracing out all other factors and let
+$\mathrm{Sep}$ be the convex hull of product density operators on $A_1\otimes B_1$. Define
+$\Delta_n:=\max_{X\in\mathcal{E}_n}\min_{\sigma\in\mathrm{Sep}}\lVert
+X_{A_1B_1}-\sigma\rVert_1$, where $\lVert M\rVert_1:=\operatorname{Tr}\sqrt{M^\dagger M}$.
+A resolution gives matching upper and lower bounds up to positive constants independent of
+$n$ as $n$ tends to infinity.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Zeiss and Berta \sourcecite{ref:dc4724-source1}{ZB26}, equation (1) and Section 5.1 after
+Proposition 2, single out exactly this example in the open sublinear regime.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item For this two-qutrit case Zeiss and Berta report $\Delta_n=\Omega(n^{-5/2})$ and
+$\Delta_n=O(n^{-2})$. The upper bound follows by retaining $2\lfloor\sqrt n\rfloor$ copies
+on the first side for sufficiently large $n$ and applying their equation (12)
+\sourcecite{ref:dc4724-source1}{ZB26}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[ZB26]}]\label{ref:dc4724-source1}
+  J. A. Zeiss and M. Berta,
+  “The Power of PPT in Quantum de Finetti Theorems,” (2026).
+  \href{https://arxiv.org/abs/2612.25029v1}{arXiv:2612.25029v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.25029}{doi:10.48550/arXiv.2612.25029}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The local dimensions stay fixed as $n$ grows. Proposition 2 allows dimensions that depend
+on a fixed transpose cutoff, so substituting a growing cutoff there does not settle the
+proposed case.
+
+\subsection*{Field}
+
+Quantum Information Theory
+
+\subsection*{Topic}
+
+Quantum separability
+
+\subsection*{ID}
+
+\texttt{op\_9bb16b1129dc4724}

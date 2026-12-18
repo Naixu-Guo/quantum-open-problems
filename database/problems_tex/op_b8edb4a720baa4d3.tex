@@ -1,0 +1,78 @@
+% Problem record op_b8edb4a720baa4d3. This TeX file is derived from
+% database/problems_json/op_b8edb4a720baa4d3.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Nearly linear simulation of lattice Lindblad dynamics without ancilla resets}
+\label{sec:op_b8edb4a720baa4d3}
+
+\paragraph{Problem.}
+Can every bounded-strength local Lindblad evolution on a fixed-dimensional lattice be
+simulated to diamond norm error $\varepsilon$ with
+$O(Nt\operatorname{polylog}(Nt/\varepsilon))$ one- and two-qubit gates and only
+$O(N\operatorname{polylog}(Nt/\varepsilon))$ initialized ancillas in total, with no
+intermediate reset? Take $N$ sites of fixed local dimension, $t\geq1$ and
+$0<\varepsilon<1/2$. The target is $e^{t\mathcal{L}}$ for an explicitly specified
+time-independent sum $\mathcal{L}=\sum_Z\mathcal{L}_Z$ of Lindblad generators, each
+supported on a region $Z$ of bounded diameter, with $\max_i\sum_{Z\ni
+i}\lVert\mathcal{L}_Z\rVert_\diamond=O(1)$. The diamond norm is the induced trace norm
+after adjoining an identity map on a reference of the input dimension. Encode each site in
+a constant number of qubits. All ancillas start in $\ket{0}$ and the entire simulation is
+unitary until the final discard of environment and work registers.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This is the question about avoiding fresh ancillas in the conclusion of
+\sourcecite{ref:baa4d3-source1}{TYM26}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Segmented simulations can discard environments after short intervals
+\sourcecite{ref:baa4d3-source3}{Kit26}. Theorem A of
+\sourcecite{ref:baa4d3-source2}{SWY+26} gives a peak space bound of
+$O(N\operatorname{polylog}(Nt/\varepsilon))$ with
+$O(Nt\operatorname{polylog}(Nt/\varepsilon))$ total auxiliary initializations.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[TYM26]}]\label{ref:baa4d3-source1}
+  R. Trivedi, X. Yu, and D. Malz,
+  “Near-optimal quantum simulation of lattice Lindbladian dynamics,” (2026).
+  \href{https://arxiv.org/abs/2609.36203v1}{arXiv:2609.36203v1}.
+  \href{https://doi.org/10.48550/arXiv.2609.36203}{doi:10.48550/arXiv.2609.36203}.
+
+  \item[\textup{[SWY+26]}]\label{ref:baa4d3-source2}
+  Z. Shen, Y. Wu, X. Yuan, and Y. Zhang,
+  “Shallow Quantum Circuits for Geometrically Local Lindblad Dynamics,” (2026).
+  \href{https://arxiv.org/abs/2610.05362v2}{arXiv:2610.05362v2}.
+  \href{https://doi.org/10.48550/arXiv.2610.05362}{doi:10.48550/arXiv.2610.05362}.
+
+  \item[\textup{[Kit26]}]\label{ref:baa4d3-source3}
+  J. Kitchen,
+  “Causal Query Compression for Lindblad Dynamics: Optimal Queries and Nearly Linear Local Simulation,” (2026).
+  \href{https://arxiv.org/abs/2609.31312v2}{arXiv:2609.31312v2}.
+  \href{https://doi.org/10.48550/arXiv.2609.31312}{doi:10.48550/arXiv.2609.31312}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The two requested bounds must hold in one circuit. A small environment inferred from the
+final channel rank gives no corresponding bound on the cost of implementing the dilation.
+
+\subsection*{Field}
+
+Quantum Algorithms
+
+\subsection*{Topic}
+
+Open quantum systems; Hamiltonian simulation
+
+\subsection*{ID}
+
+\texttt{op\_b8edb4a720baa4d3}

@@ -1,0 +1,61 @@
+% Problem record op_1eeead24046b7d58. This TeX file is derived from
+% database/problems_json/op_1eeead24046b7d58.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Finite-size optimality of the pairing state for four-fermion reductions}
+\label{sec:op_1eeead24046b7d58}
+
+\paragraph{Problem.}
+Does the uniform pairing state maximize the largest eigenvalue of the four-particle
+reduced density matrix of $N$ fermions in $M$ modes for every pair of even integers $4\leq
+N\leq M$? A state $\rho$ is any density operator on $\bigwedge^N\mathbb{C}^M$, embedded in
+the tensor power by normalized antisymmetrization. Its reduction is
+$\Gamma_4:=\binom{N}{4}\operatorname{Tr}_{5,\ldots,N}\rho$, with no trace taken when
+$N=4$. Pair an orthonormal mode basis in order as $(1,2),(3,4),\ldots,(M-1,M)$. The
+pairing vector is the normalized equal positive superposition of the $\binom{M/2}{N/2}$
+Slater determinants occupying exactly $N/2$ complete pairs, each determinant written in
+increasing mode order.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This is the four-particle specialization of the finite-size Yang problem in
+\sourcecite{ref:6b7d58-source1}{Reu26}, Section II.1, the discussion following Theorem 8
+and Appendix D.6.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Theorem 8 of \sourcecite{ref:6b7d58-source1}{Reu26} gives the leading asymptotics in a
+regime with filling bounded away from one.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Reu26]}]\label{ref:6b7d58-source1}
+  R. Reuvers,
+  “A quantitative de Finetti theorem for fermion pairs,” (2026).
+  \href{https://arxiv.org/abs/2612.22877v1}{arXiv:2612.22877v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.22877}{doi:10.48550/arXiv.2612.22877}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The target is the exact finite-size inequality against arbitrary fermionic states,
+including states with singly occupied pairs.
+
+\subsection*{Field}
+
+Quantum Many-Body Theory
+
+\subsection*{Topic}
+
+Matrix and entropy inequalities
+
+\subsection*{ID}
+
+\texttt{op\_1eeead24046b7d58}

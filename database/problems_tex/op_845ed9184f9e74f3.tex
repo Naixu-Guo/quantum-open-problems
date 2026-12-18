@@ -1,0 +1,64 @@
+% Problem record op_845ed9184f9e74f3. This TeX file is derived from
+% database/problems_json/op_845ed9184f9e74f3.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Minimum input count for fourth-order distillation of a magic state}
+\label{sec:op_845ed9184f9e74f3}
+
+\paragraph{Problem.}
+What is the least integer $t$ for which a fixed stabilizer protocol can distill one qubit
+from $t$ independently dephased magic states with conditional infidelity $O(x^4)$ as
+$x\to0^+$? Write $\ket{T}:=(\ket{0}+e^{i\pi/4}\ket{1})/\sqrt2$, $\tau:=\ket{T}\bra{T}$ and
+$Z:=\operatorname{diag}(1,-1)$. Each input is $(1-x)\tau+xZ\tau Z$ with the error
+unreported. The protocol is independent of $x$ and may use ideal stabilizer ancillas,
+Clifford unitaries, Pauli measurements, classical feedforward, discarding and
+postselection. Clifford unitaries normalize the Pauli group and pure stabilizer ancillas
+are Clifford images of zero states. Acceptance must have positive probability at $x=0$.
+For the decoded conditional output $\rho_x$ the infidelity is $1-\langle
+T|\rho_x|T\rangle$.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This fixes the fourth-order optimization suggested by the sections on general protocols
+and higher orders in \sourcecite{ref:9e74f3-source1}{GYY26}, with the adaptive scope of
+Supplementary Section XIV.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The bounds in \sourcecite{ref:9e74f3-source1}{GYY26} place the fourth-order minimum
+between $20$ and $35$ inclusive and determine the third-order minimum as $15$.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[GYY26]}]\label{ref:9e74f3-source1}
+  J. Gao, X. Yuan, and Y. Yao,
+  “Tight Bounds for Magic T-State Preparation,” (2026).
+  \href{https://arxiv.org/abs/2612.10263v1}{arXiv:2612.10263v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.10263}{doi:10.48550/arXiv.2612.10263}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+An optimality proof must cover adaptive protocols outside any particular code family. This
+finite input count is distinct from the
+\href{https://qiqc-op.com/problem/op_ae968c5086f34fea/}{asymptotic yield} for a stream of
+noisy states.
+
+\subsection*{Field}
+
+Quantum Resource Theory
+
+\subsection*{Topic}
+
+Quantum magic
+
+\subsection*{ID}
+
+\texttt{op\_845ed9184f9e74f3}

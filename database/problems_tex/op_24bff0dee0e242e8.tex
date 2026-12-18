@@ -1,0 +1,63 @@
+% Problem record op_24bff0dee0e242e8. This TeX file is derived from
+% database/problems_json/op_24bff0dee0e242e8.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Ancillary memory at optimal query complexity for unitary tomography}
+\label{sec:op_24bff0dee0e242e8}
+
+\paragraph{Problem.}
+What is the asymptotically least number of ancillary qubits needed for nonadaptive unitary
+tomography using $O(d^2/\varepsilon)$ forward queries at large dimension $d$ and small
+error $\varepsilon>0$? For every unknown $d$-dimensional unitary $U$, the classical output
+must describe a unitary $V$ such that the channels $\rho\mapsto U\rho U^\dagger$ and
+$\rho\mapsto V\rho V^\dagger$ differ in diamond norm by at most $\varepsilon$ with
+probability at least $2/3$. The norm is the supremum of the output trace norm difference
+with a reference of dimension $d$. Experiments are fixed in advance. Each starts afresh
+and may interleave queries with arbitrary known channels on the query register and a
+memory of dimension $k$. Any information retained between queries in an experiment counts
+toward $k$. Only the final classical outcomes of experiments may be combined. The memory
+cost is $\lceil\log_2 k\rceil$, excluding the query register.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+The memory question is stated around equation (13) in
+\sourcecite{ref:e242e8-source1}{ZWY+26}. Appendix B specifies the experiment model.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Corollary 19 and the compression construction in \sourcecite{ref:e242e8-source1}{ZWY+26}
+give respective lower and upper bounds of $\Omega(d)$ and $O(d^2\log(2+1/\varepsilon))$
+ancillary qubits in the indicated regime.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[ZWY+26]}]\label{ref:e242e8-source1}
+  C. Zheng, K. Wang, X. Yu, and Z. Zhang,
+  “Quantum Memory Advantage for Nonadaptive Unitary Tomography,” (2026).
+  \href{https://arxiv.org/abs/2612.11096v1}{arXiv:2612.11096v1}.
+  \href{https://doi.org/10.48550/arXiv.2612.11096}{doi:10.48550/arXiv.2612.11096}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+Matching bounds should determine how the logarithm of the memory dimension scales in both
+parameters.
+
+\subsection*{Field}
+
+Quantum Learning and Tomography
+
+\subsection*{Topic}
+
+Quantum tomography; Quantum estimation
+
+\subsection*{ID}
+
+\texttt{op\_24bff0dee0e242e8}

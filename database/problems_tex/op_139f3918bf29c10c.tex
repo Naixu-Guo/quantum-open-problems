@@ -1,0 +1,61 @@
+% Problem record op_139f3918bf29c10c. This TeX file is derived from
+% database/problems_json/op_139f3918bf29c10c.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{A sharp Husimi integral bound on Wigner negativity}
+\label{sec:op_139f3918bf29c10c}
+
+\paragraph{Problem.}
+Is the sharp inequality
+$\int_{\mathbb{R}^2}|W|\,\mathrm{d}x\,\mathrm{d}p\leq(\int_{\mathbb{R}^2}\sqrt{Q}\,\mathrm{d}x\,\mathrm{d}p)^2/(8\pi)$,
+with equality precisely for coherent states, valid for every single-mode state $\rho$ with
+finite integral of $\sqrt Q$? Use canonical quadratures satisfying $[\hat x,\hat p]=iI$,
+set $\alpha:=(x+ip)/\sqrt2$ and $Q(x,p):=\langle\alpha|\rho|\alpha\rangle/(2\pi)$, where
+$\ket{\alpha}$ is the normalized coherent state of amplitude $\alpha$. Use the Wigner
+function $W(x,p):=(2\pi)^{-1}\int_{\mathbb{R}}e^{ipy}\langle
+x-y/2|\rho|x+y/2\rangle\,\mathrm{d}y$, with position kets in delta normalization. Both
+functions integrate to one.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+This is Conjecture 1 of \sourcecite{ref:29c10c-source1}{Gag26}, Section II, equation (7),
+with phase-space measure fixed explicitly.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item The authors reduce the inequality to a pure-state bound and prove a general estimate with
+denominator $4\pi$ in Proposition 2 of \sourcecite{ref:29c10c-source1}{Gag26}. Coherent
+states fix the proposed sharp constant.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Gag26]}]\label{ref:29c10c-source1}
+  C. N. Gagatsos,
+  “Wigner negativity costs phase-space area: A conjectured refinement of the Lieb–Solovej inequality at Rényi order one half,” (2026).
+  \href{https://arxiv.org/abs/2611.30969v1}{arXiv:2611.30969v1}.
+  \href{https://doi.org/10.48550/arXiv.2611.30969}{doi:10.48550/arXiv.2611.30969}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+Either a strict violation or a noncoherent equality case would refute the stated sharp
+bound with its equality characterization.
+
+\subsection*{Field}
+
+Quantum Information Theory
+
+\subsection*{Topic}
+
+Wigner functions; Optical nonclassicality
+
+\subsection*{ID}
+
+\texttt{op\_139f3918bf29c10c}
