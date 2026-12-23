@@ -32,7 +32,7 @@
     ]
   },
   "title": "Minimal block length of permutation-invariant qubit codes",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Quantum Error Correction"
   ],
@@ -49,7 +49,8 @@
     "Bond and collaborators minimize a Knill--Laflamme cost function, accepting a\n  solution when the cost is below $10^{-18}$ and the gradient below $10^{-20}$,\n  with up to $1000$ random starts per length.  With unrestricted complex\n  coefficients the first solutions appear at $n=7,19,37$ for $t=1,2,3$; within\n  the Pollatsek--Ruskai family they appear at $n=7,19,37,61,91$ for\n  $t=1,\\dots,5$ (Section~3.1, Figs.~1 and~2).  They also note the quantum\n  Singleton bound $n\\geq 4t+1$.  Local numerical searches neither certify codes\n  nor exclude shorter ones, so this is evidence for\n  Eq.~\\eqref{eq:2fba-conjecture} rather than a proof\n  \\sourcecite{ref:2fba-bond-et-al}{BMO+26}.",
     "In a different regime, Aydin, Albert, and Barg construct\n  permutation-invariant codes whose local dimension $q$ equals the block length\n  $N$, with code dimension $K=o(2^N)$ and distance $d=o(N/\\log N)$\n  (Proposition~VII.7 and Theorem~VII.8).  The growing local dimension is\n  essential, so these codes do not bound the qubit quantity in\n  Eq.~\\eqref{eq:2fba-nmin} \\sourcecite{ref:2fba-aab-convex}{AAB26}.",
     "Kubischta and Teixeira identify subspaces of $\\operatorname{Sym}^n(\\mathbb C^2)$\n  with intrinsic codes in the spin-$n/2$ representation of $\\mathrm{SU}(2)$,\n  with intrinsic depth equal to qubit distance (Theorem~B1, Lemma~B1, and\n  Proposition~B2 of version~2).  Their resulting linear program has a unique\n  feasible enumerator for $n=7$, $K=2$, and distance three\n  (Propositions~B5--B6), and Appendix~B-D states that the same program is\n  infeasible at every shorter length, so no permutation-invariant $((n,2,3))$\n  code exists for $n<7$; the routine infeasibility checks are described in\n  Appendix~B-B but not written out.  With the seven-qubit codes this gives\n  $n_{\\min}^{\\mathrm{PI}}(1)=7$ without any reality or ansatz restriction.  The\n  result appears in the 26 August 2026 revision of a preprint\n  \\sourcecite{ref:2fba-kubischta-teixeira}{KT26}.",
-    "Teixeira identifies the intrinsic MacWilliams matrix of permutation-invariant\n  qudit codes with a Racah polynomial system (Theorem~1 and Corollary~1).  For\n  qubits, Eq.~(87) reads\n  \\begin{equation}\n    M_{ba}=\\frac{2b+1}{n+1}\\,\n    {}_4F_3\\!\\left(\\begin{matrix}-b,\\ b+1,\\ -a,\\ a+1\\\\ 1,\\ -n,\\ n+2\\end{matrix};1\\right),\n    \\qquad 0\\leq a,b\\leq n,\n    \\label{eq:2fba-macwilliams}\n  \\end{equation}\n  where the generalized hypergeometric series terminates and $a,b$ label the\n  spin sectors of the operator space.  Equation~\\eqref{eq:2fba-macwilliams} makes\n  the linear-programming bounds of the preceding item explicit for every $n$,\n  but the preprint does not evaluate them for $t\\geq2$\n  \\sourcecite{ref:2fba-teixeira}{Tei26}."
+    "Teixeira identifies the intrinsic MacWilliams matrix of permutation-invariant\n  qudit codes with a Racah polynomial system (Theorem~1 and Corollary~1).  For\n  qubits, Eq.~(87) reads\n  \\begin{equation}\n    M_{ba}=\\frac{2b+1}{n+1}\\,\n    {}_4F_3\\!\\left(\\begin{matrix}-b,\\ b+1,\\ -a,\\ a+1\\\\ 1,\\ -n,\\ n+2\\end{matrix};1\\right),\n    \\qquad 0\\leq a,b\\leq n,\n    \\label{eq:2fba-macwilliams}\n  \\end{equation}\n  where the generalized hypergeometric series terminates and $a,b$ label the\n  spin sectors of the operator space.  Equation~\\eqref{eq:2fba-macwilliams} makes\n  the linear-programming bounds of the preceding item explicit for every $n$,\n  but the preprint does not evaluate them for $t\\geq2$\n  \\sourcecite{ref:2fba-teixeira}{Tei26}.",
+    "Theorem 1 of Zhang \\sourcecite{ref:2fba-zha26}{Zha26} (\\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/202}{issue \\#202}) gives a two-dimensional code in the symmetric subspace of $59$ qubits with distance nine. A rational enclosure certifies the equations for correcting eight erasures."
   ],
   "references": [
     {
@@ -86,8 +87,13 @@
       "key": "Tei26",
       "label": "ref:2fba-teixeira",
       "tex": "I. Teixeira, ``Orthogonal polynomials and the MacWilliams transform for\n  permutation-invariant qudit codes,'' arXiv preprint (2026).\n  \\href{https://arxiv.org/abs/2605.15372}{arXiv:2605.15372}."
+    },
+    {
+      "key": "Zha26",
+      "label": "ref:2fba-zha26",
+      "tex": "Yuxuan Zhang, ``A 59-qubit permutation-invariant code correcting four arbitrary errors'' (Zenodo preprint v1.1, 2026-12-14). \\href{https://doi.org/10.5281/zenodo.25247298}{doi:10.5281/zenodo.25247298}."
     }
   ],
-  "comment": "The case $t=1$ is settled: the seven-qubit codes of Pollatsek and Ruskai attain\nEq.~\\eqref{eq:2fba-conjecture}, and the unrestricted exclusion of shorter codes\ncomes from the linear program of Kubischta and Teixeira, which is a preprint.\nFor $t=2$ the nineteen-qubit code of Aydin, Alekseyev, and Barg settles\nexistence at the conjectured length, so the remaining question is whether a\npermutation-invariant distance-five code exists on at most eighteen qubits.  For\n$t\\geq3$ neither an exact code of length $3t^2+3t+1$ nor an unrestricted lower\nbound of that order was located; the explicit constructions give only\nEq.~\\eqref{eq:2fba-aab-bound}, and the numerical searches are not proofs.  A\nproof of Eq.~\\eqref{eq:2fba-conjecture} needs both a matching unrestricted lower\nbound and existence at the conjectured length for every $t$, while a single $t$\nwith a different value refutes it.  The record\n\\href{https://qiqc-op.com/problem/op_a72722e455d85d55/}{Minimal permutation-invariant qubit code for two errors}\nisolates the case $t=2$; resolving it would not decide\nEq.~\\eqref{eq:2fba-conjecture} for other $t$.  Literature checked through\n15 September 2026.",
+  "comment": "The proposed identity fails at $t=4$. The code corrects four arbitrary errors with $59$ qubits, below the predicted $61$. The exact minimum for four errors is a separate question. The \\href{https://qiqc-op.com/problem/op_a72722e455d85d55/}{two-error minimum} is a distinct finite case.",
   "contributors": []
 }

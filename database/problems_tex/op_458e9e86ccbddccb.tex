@@ -24,7 +24,7 @@ The second line of Eq.~\eqref{eq:458e-conditions} is the condition $d\geq3$. Deg
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -49,6 +49,8 @@ where $W(\mathcal S)$ is the least maximum weight over generating sets of the st
   \item Historical GitHub report (2026-09-24): Yuxuan Zhang (GitHub: yuxuanzhang1995) reported a candidate exclusion of weight-four generators for the eleven-qubit stabilizer-code question. \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/110}{Issue \#110}.
 
   \item Historical GitHub report (2026-09-25): Ivann1242 reported Yifan Jing and Yue Tu's low-weight-code nonexistence result and follow-up code constructions. \href{https://github.com/Naixu-Guo/quantum-open-problems/pull/111}{Pull request \#111}.
+
+  \item Theorem 1 of Zhang \sourcecite{ref:458e-zha26}{Zha26} rules out a generating basis of weight at most four for an eleven-qubit stabilizer encoding three qubits with distance at least three, including degenerate and non-CSS codes.
 \end{itemize}
 
 \subsection*{References}
@@ -57,11 +59,14 @@ where $W(\mathcal S)$ is the least maximum weight over generating sets of the st
   \footnotesize
   \item[\textup{[WHH+26]}]\label{ref:458e-wei}
   F. Wei, Z. Han, A. Y. He, Z. Li, and Z.-W. Liu, ``Theory of low-weight quantum codes,'' arXiv preprint, version 2 (2026). \href{https://doi.org/10.48550/arXiv.2601.19848}{doi:10.48550/arXiv.2601.19848}; \href{https://arxiv.org/abs/2601.19848v2}{arXiv:2601.19848v2}.
+
+  \item[\textup{[Zha26]}]\label{ref:458e-zha26}
+  Yuxuan Zhang, ``The optimal check weight of an $[[11,3,3]]$ stabilizer code is five'' (Zenodo preprint v1.0, 2026-09-21). \href{https://doi.org/10.5281/zenodo.22968593}{doi:10.5281/zenodo.22968593}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-Weight five is achieved, so the question is exactly whether generators satisfying Eq.~\eqref{eq:458e-conditions} exist; either an explicit generating set or a proof that none exists would settle it. Equation~\eqref{eq:458e-conditions} involves only finitely many candidate vectors, so the question is decidable by exhaustive search. Neither the linear-programming bounds nor the constructions of Wei et al.\ decide it. A negative answer would leave the corresponding questions for $12\leq n\leq14$ open. This finite question arises from the same theory of weight-constrained codes as the \href{https://qiqc-op.com/problem/op_ad474bf3083462b6/}{square-root distance conjecture for weight-four stabilizer codes}. Literature checked through 15 September 2026.
+The existing weight-five construction attains the lower bound. Thus the minimum possible largest weight in an independent generating set is five. The \href{https://qiqc-op.com/problem/op_ad474bf3083462b6/}{asymptotic distance bound} concerns arbitrary block lengths.
 
 \subsection*{Field}
 

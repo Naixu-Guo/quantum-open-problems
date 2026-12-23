@@ -32,7 +32,7 @@
     "relatedProblemIds": []
   },
   "title": "Advantage of fully general superchannel-discrimination strategies",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Quantum Learning and Tomography"
   ],
@@ -46,14 +46,20 @@
   "progress": [
     "Fully parallel strategies are exactly characterized by the regularized\n  superchannel relative entropy.  Since they are contained in the fully\n  general class, Hirche's meta-converse yields\n  \\begin{equation}\n    D_{\\rm sc}^{\\infty}(\\Theta_1\\|\\Theta_2)\n    \\leq\\zeta_{\\mathrm{fg}}(\\Theta_1\\|\\Theta_2)\n    \\leq D_{\\rm sc}^{A*}(\\Theta_1\\|\\Theta_2),\n    \\label{eq:p67-general-bounds}\n  \\end{equation}\n  where $D_{\\rm sc}^{A*}$ is a fully amortized superchannel relative entropy\n  that accounts for the exposed preprocessing and postprocessing components\n  \\sourcecite{ref:p67-hirche}{Hir23}.",
     "A braided strategy gives a concrete fully general ordering that need\n  not be nested.  No pair is known for which such an ordering makes the first\n  inequality in Eq.~\\eqref{eq:p67-general-bounds} strict, and no protocol is\n  known to attain $D_{\\rm sc}^{A*}$ in general\n  \\sourcecite{ref:p67-hirche}{Hir23}.",
-    "For classical superchannels, the fully amortized relative entropy\n  collapses to the ordinary superchannel relative entropy.  Product strategies\n  are therefore optimal, ruling out Eq.~\\eqref{eq:p67-general-advantage} in\n  the classical special case \\sourcecite{ref:p67-hirche}{Hir23}."
+    "For classical superchannels, the fully amortized relative entropy\n  collapses to the ordinary superchannel relative entropy.  Product strategies\n  are therefore optimal, ruling out Eq.~\\eqref{eq:p67-general-advantage} in\n  the classical special case \\sourcecite{ref:p67-hirche}{Hir23}.",
+    "Theorem 1 of Zhang \\sourcecite{ref:p67-zha26}{Zha26} (\\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/152}{issue \\#152}) identifies the fully general and nested-adaptive Stein exponents with the same regularized superchannel relative entropy. The converse allows causal interleavings of the components of different uses with inaccessible internal memories."
   ],
   "references": [
     {
       "key": "Hir23",
       "label": "ref:p67-hirche",
       "tex": "C. Hirche, ``Quantum Network Discrimination,''\n  \\emph{Quantum} \\textbf{7}, 1064 (2023).\n  \\href{https://doi.org/10.22331/q-2023-07-25-1064}{doi:10.22331/q-2023-07-25-1064};\n  \\href{https://arxiv.org/abs/2103.02404}{arXiv:2103.02404}."
+    },
+    {
+      "key": "Zha26",
+      "label": "ref:p67-zha26",
+      "tex": "Yuxuan Zhang, ``Causal postselection and the Stein exponent for quantum superchannels'' (Zenodo preprint v1.0, 2026-11-13). \\href{https://doi.org/10.5281/zenodo.24191464}{doi:10.5281/zenodo.24191464}."
     }
   ],
-  "comment": "The open alternatives are operationally different: either construct a strict\nadvantage as in Eq.~\\eqref{eq:p67-general-advantage}, prove a protocol that\nattains the upper bound in Eq.~\\eqref{eq:p67-general-bounds}, or sharpen that\nconverse until it meets an achievable nested or parallel rate."
+  "comment": "Fully general strategies cannot improve this exponent. The \\href{https://qiqc-op.com/problem/op_a4600b38b94042a8/}{comparison of nested and parallel strategies} concerns the other step in the hierarchy."
 }

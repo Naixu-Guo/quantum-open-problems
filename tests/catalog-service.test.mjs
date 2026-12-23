@@ -29,6 +29,13 @@ async function fixture(t) {
   fs.mkdirSync(path.join(root, "database/problems_json"), { recursive: true });
   for (const name of ["actors.json", "metadata.json", "tags.json"]) fs.copyFileSync(path.join(repo, "database", name), path.join(root, "database", name));
   const record = JSON.parse(fs.readFileSync(path.join(repo, "database/problems_json/op_02bb8f8228649ac3.json"), "utf8"));
+  // The revision and retirement tests start with an unsolved, single-source record.
+  // Keep these preconditions independent of later reports in the live catalog.
+  record.status = "Unsolved";
+  record.references = record.references.filter((ref) => ref.key === "Hir23");
+  assert.equal(record.references.length, 1);
+  record.progress = ["Initial fixture progress."];
+  record.comment = "Initial fixture comment.";
   const recordPath = path.join(root, "database/problems_json", `${record.id}.json`);
   fs.writeFileSync(recordPath, JSON.stringify(record));
   await exportLedger({ root });

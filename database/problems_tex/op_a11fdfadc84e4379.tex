@@ -62,7 +62,7 @@ bounded below by a fixed polynomial in $1/d$ and the variance
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -132,6 +132,8 @@ quantum-query simulation problem
 \sourcecite{ref:a11f-bdst}{BDST26}.
 
   \item Escudero Guti\'errez, Saucedo, and Palazuelos proved new optimal inequalities for completely bounded polynomials and corresponding limitations of quantum query algorithms. Their September 2026 preprint explicitly retains the general Aaronson--Ambainis conjecture as Conjecture 1.2; the additional completely bounded structure does not cover every bounded low-degree polynomial. \sourcecite{ref:a11f-esp}{ESP26}
+
+  \item Turturean's Corollary~1.2 \sourcecite{ref:a11f-tur}{Tur26} proves the conjecture with $C=7$ in the normalization of Eq.~\eqref{eq:a11f-influence}. Blanc, Docter, Strassle, and Tan give an exposition \sourcecite{ref:a11f-bdst-exposition}{BDST26b}. Anthropic Note~000140 \sourcecite{ref:a11f-note140}{Note26a} reports an independent proof using the same main steps. Its Theorem~1.2 gives $\max_i\operatorname{Inf}_i[p]\geq\operatorname{Var}[p]^3/(2^{21}d^8)$, and Appendix~A describes a Lean formalization.
 \end{itemize}
 
 \subsection*{References}
@@ -174,15 +176,23 @@ on Foundations of Computer Science (FOCS 2026)} (2026).
 
   \item[\textup{[ESP26]}]\label{ref:a11f-esp}
   Francisco Escudero Guti\'errez, Miquel Saucedo, and Carlos Palazuelos, \emph{Optimal inequalities for completely bounded polynomials and the limitations of quantum query algorithms}, arXiv:2609.05201v1 (4 September 2026). \href{https://arxiv.org/abs/2609.05201}{arXiv:2609.05201}.
+
+  \item[\textup{[Tur26]}]\label{ref:a11f-tur}
+  David Turturean, \emph{A Proof of the Aaronson--Ambainis Conjecture},
+\href{https://arxiv.org/abs/2611.09773v1}{arXiv:2611.09773v1} (6 November 2026).
+
+  \item[\textup{[BDST26b]}]\label{ref:a11f-bdst-exposition}
+  Guy Blanc, Jordan Docter, Carmen Strassle, and Li-Yang Tan, \emph{Proof of the Aaronson--Ambainis Conjecture: An Exposition},
+\href{https://arxiv.org/abs/2611.11626v1}{arXiv:2611.11626v1} (8 November 2026).
+
+  \item[\textup{[Note26a]}]\label{ref:a11f-note140}
+  \emph{A Proof of the Aaronson--Ambainis Conjecture}, Anthropic Note~000140 (December 2026).
+\href{https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000140-aaronson-ambainis-proof/aaronson-ambainis-proof.pdf}{PDF}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The central unresolved question is whether the dimension-independent
-influence lower bound in the statement holds for every bounded low-degree
-polynomial, without additional multilinearity structure, random restriction,
-or bounded-adaptivity assumptions on the associated quantum query
-algorithms.
+The answer is affirmative. The influence bound holds uniformly in $N$ for every bounded multilinear polynomial in the question.
 
 \subsection*{Field}
 

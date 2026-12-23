@@ -35,7 +35,7 @@
     "relatedProblemIds": []
   },
   "title": "Resources for implementing Gibbs-preserving channels",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Quantum Resource Theory"
   ],
@@ -50,7 +50,8 @@
   "progress": [
     "Every thermal operation is Gibbs preserving and time-translation\n  covariant, whereas a general Gibbs-preserving channel need not be covariant\n  and may create energy coherence.  The operation classes are therefore\n  inequivalent \\sourcecite{ref:p37-faist-oppenheim}{FOR15}.",
     "Universal optimal work rates are known in the independent and\n  identically distributed limit, and one-shot implementations are known for\n  important time-covariant channels\n  \\sourcecite{ref:p37-faist-berta}{FBB21}.  These results do not determine\n  either cost requested above for every Gibbs-preserving channel.",
-    "Some Gibbs-preserving channels cannot be implemented exactly by a\n  thermal operation aided by any finite amount of coherence.  For pairwise\n  reversible channels, lower bounds on\n  Eq.~\\eqref{eq:p37-coherence-cost} scale as $1/\\varepsilon^2$ and are\n  essentially attained by suitable examples\n  \\sourcecite{ref:p37-tajima}{TT25}.  This disproves universal finite\n  coherence sufficiency but does not give a tight formula for arbitrary\n  channels."
+    "Some Gibbs-preserving channels cannot be implemented exactly by a\n  thermal operation aided by any finite amount of coherence.  For pairwise\n  reversible channels, lower bounds on\n  Eq.~\\eqref{eq:p37-coherence-cost} scale as $1/\\varepsilon^2$ and are\n  essentially attained by suitable examples\n  \\sourcecite{ref:p37-tajima}{TT25}.  This disproves universal finite\n  coherence sufficiency but does not give a tight formula for arbitrary\n  channels.",
+    "The preprint by Zhang \\sourcecite{ref:p37-zha26}{Zha26} (\\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/206}{issue \\#206}) gives separate variational characterizations of coherence and deterministic work. If the first inconsistent joint moment equation has order $k$, the coherence cost grows as $\\Theta(\\varepsilon^{-2/k})$ as $\\varepsilon\\to0$ (Section~3). If all orders are consistent, this cost stays bounded."
   ],
   "references": [
     {
@@ -67,7 +68,12 @@
       "key": "TT25",
       "label": "ref:p37-tajima",
       "tex": "H. Tajima and R. Takagi, ``Gibbs-Preserving Operations Requiring Infinite\n  Amount of Quantum Coherence,'' \\emph{Physical Review Letters} \\textbf{134},\n  170201 (2025).\n  \\href{https://doi.org/10.1103/PhysRevLett.134.170201}{doi:10.1103/PhysRevLett.134.170201};\n  \\href{https://arxiv.org/abs/2404.03479}{arXiv:2404.03479}."
+    },
+    {
+      "key": "Zha26",
+      "label": "ref:p37-zha26",
+      "tex": "Yuxuan Zhang, ``One-shot coherence and deterministic work costs for Gibbs-preserving channels'' (Zenodo preprint v1.1, 2026-12-14). \\href{https://doi.org/10.5281/zenodo.25247627}{doi:10.5281/zenodo.25247627}."
     }
   ],
-  "comment": "The conclusion of \\sourcecite{ref:p37-tajima}{TT25} explicitly leaves a\ncomplete tight characterization of coherence cost for all Gibbs-preserving\noperations and the corresponding work-cost problem.  Universal exact\nimplementation with finite coherence is already known to be false; the open\ntask is the channel-by-channel cost characterization."
+  "comment": "Exact finite-clock feasibility requires a separate positivity test. For deterministic work the allowed bath and the point at which the closure is taken matter. With a sharp battery these conventions can give different costs for the same channel."
 }

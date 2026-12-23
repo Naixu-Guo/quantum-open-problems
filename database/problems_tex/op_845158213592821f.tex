@@ -22,7 +22,7 @@ The nonzero Pauli terms are unknown, while $\beta>0$ is known and fixed independ
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -62,6 +62,8 @@ The displayed definitions, constraints, and target bounds are recorded in Eqs.~\
 The displayed definitions, constraints, and target bounds are recorded in Eqs.~\eqref{eq:8451-5}.
 
   \item Section 1.4 of the 29 June 2026 preprint explicitly leaves all-temperature structure learning open. Supplying all $O(n^k)$ candidate Pauli terms to \sourcecite{ref:8451-narayanan25}{Narayanan25} does not immediately solve the problem: their candidate interaction graph no longer has bounded degree. \sourcecite{ref:8451-narayanan25}{Narayanan25}\sourcecite{ref:8451-lewis26}{Lewis26}
+
+  \item Theorem 1.1 of the preprint curated by Liston \sourcecite{ref:8451-lis26}{Lis26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/148}{issue \#148}) gives a polynomial-resource algorithm for fixed positive rational inverse temperature using product single-qubit Pauli measurements on independent copies. The total absolute coefficient error is bounded by the requested tolerance, which also bounds every individual error.
 \end{itemize}
 
 \subsection*{References}
@@ -76,11 +78,14 @@ The displayed definitions, constraints, and target bounds are recorded in Eqs.~\
 
   \item[\textup{[Lewis26]}]\label{ref:8451-lewis26}
   L. Lewis, E. Tang, and J. Wright, "Learning the structure of open quantum systems," arXiv preprint (2026), version 1, 29 June 2026. \href{https://arxiv.org/abs/2606.30358}{arXiv:2606.30358}.
+
+  \item[\textup{[Lis26]}]\label{ref:8451-lis26}
+  Matthew Liston (research director and curator), ``Learning an unknown bounded-degree quantum Hamiltonian from one thermal state'' (Zenodo preprint v1.0, 2026-10-22). \href{https://doi.org/10.5281/zenodo.23579855}{doi:10.5281/zenodo.23579855}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The unresolved conjunction is unknown interaction support, arbitrary fixed positive temperature, and polynomial resources. Constants and polynomial exponents may depend on $k$, $g$, and $\beta$; this question does not demand efficient scaling as the temperature approaches zero with system size. Lewis, Tang, and Wright explicitly leave all-temperature Gibbs-state structure learning open in Section 1.4; no impossibility result is asserted here.
+For known fixed $\beta>0$, take a fixed rational $b$ with $\beta\leq b\leq 2\beta$. The same state is Gibbs at $b$ for $(\beta/b)H$. Rescaling the output costs at most a factor of two in accuracy and preserves the unknown support and interaction bounds.
 
 \subsection*{Field}
 

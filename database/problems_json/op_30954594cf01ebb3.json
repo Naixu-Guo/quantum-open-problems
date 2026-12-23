@@ -33,7 +33,7 @@
     "relatedProblemIds": []
   },
   "title": "Sparse Hamiltonian learning without short-time control",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Quantum Learning and Tomography",
     "Quantum Algorithms"
@@ -49,7 +49,8 @@
     "Without the fixed minimum-duration restriction, general sparse Hamiltonian learning can already achieve Heisenberg precision scaling. The ancilla-assisted protocol of Hu and coauthors has\n  \\begin{equation}\nt_{\\mathrm{tot}}\n  =O\\!\\left(\\frac{m^2\\log(m/\\delta)\\log^2(1/\\varepsilon)}{\\varepsilon}\\right),\n\\label{eq:3095-2}\n\\end{equation}\n  where $\\delta$ is the failure probability. Its access assumptions allow short-time control, so the absence of a known Pauli support alone is no longer the open issue. \\sourcecite{ref:3095-hu25}{Hu25}\n\nThe displayed definitions, constraints, and target bounds are recorded in Eqs.~\\eqref{eq:3095-2}.",
     "Shin, Lee, and Oh solve the minimum-duration problem for logarithmic sparsity. Their Theorem 1 gives\n  \\begin{equation}\nt_{\\mathrm{tot}}\n  =\\widetilde O\\!\\left(\n  \\min\\left\\{\\frac{4^mT^3}{\\varepsilon},\n  \\frac{4^mT}{\\varepsilon^2}\\right\\}\\right).\n\\label{eq:3095-3}\n\\end{equation}\n  For $m=O(\\log n)$, this is efficient at any fixed $T$. \\sourcecite{ref:3095-shin26}{Shin26}\n\nThe displayed definitions, constraints, and target bounds are recorded in Eqs.~\\eqref{eq:3095-3}.",
     "Their Theorem 2 gives the tradeoff\n  \\begin{equation}\nt_{\\mathrm{tot}}\n  =\\widetilde O\\!\\left(\n  \\min\\left\\{\\frac{m^{K+2}T}{\\varepsilon},\n  \\frac{m^KT}{\\varepsilon^2}\\right\\}\\right),\n  \\qquad T=\\Theta(m^{-1/K}),\\quad K\\in\\mathbb N.\n\\label{eq:3095-4}\n\\end{equation}\n  A fixed $K$ permits polynomial sparsity dependence but a shrinking minimum time. Taking $K=\\Theta(\\log m)$ makes $T=\\Theta(1)$, at the cost of $m^{O(\\log m)}$ dependence. \\sourcecite{ref:3095-shin26}{Shin26}\n\nThe displayed definitions, constraints, and target bounds are recorded in Eqs.~\\eqref{eq:3095-4}.",
-    "The paragraph following Theorem 2 explicitly asks for polynomial cost at polynomial sparsity and arbitrary constant $T$. The later June 2026 work on long-time learning instead establishes recovery up to overall scale for broad ensembles satisfying an approximate-conservation identifiability condition; it does not establish the worst-case, absolute-coefficient, Heisenberg guarantee requested here. \\sourcecite{ref:3095-shin26}{Shin26}\\sourcecite{ref:3095-pradenne26}{Pradenne26}"
+    "The paragraph following Theorem 2 explicitly asks for polynomial cost at polynomial sparsity and arbitrary constant $T$. The later June 2026 work on long-time learning instead establishes recovery up to overall scale for broad ensembles satisfying an approximate-conservation identifiability condition; it does not establish the worst-case, absolute-coefficient, Heisenberg guarantee requested here. \\sourcecite{ref:3095-shin26}{Shin26}\\sourcecite{ref:3095-pradenne26}{Pradenne26}",
+    "Theorem 1 of Zhang \\sourcecite{ref:3095-zha26}{Zha26} (\\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/153}{issue \\#153}) gives a learning algorithm for polynomially sparse Pauli Hamiltonians using forward queries of duration at least any fixed $T>0$. Its total evolution time scales inversely with the requested error up to logarithms and polynomial factors in system size and sparsity."
   ],
   "references": [
     {
@@ -66,8 +67,13 @@
       "key": "Pradenne26",
       "label": "ref:3095-pradenne26",
       "tex": "C. Cedillo Vayson de Pradenne, J. Cotler, and H.-Y. Huang, \"Learning Hamiltonians at Long Times,\" arXiv preprint (2026), version 1, 4 June 2026. \\href{https://arxiv.org/abs/2606.05690}{arXiv:2606.05690}."
+    },
+    {
+      "key": "Zha26",
+      "label": "ref:3095-zha26",
+      "tex": "Yuxuan Zhang, ``Heisenberg-scaling sparse Hamiltonian learning with a fixed minimum query duration'' (Zenodo preprint v1.0, 2026-10-01). \\href{https://doi.org/10.5281/zenodo.24191557}{doi:10.5281/zenodo.24191557}."
     }
   ],
-  "comment": "The open resource tradeoff concerns polynomial sparsity together with a nonshrinking minimum query duration, not merely whether long-time dynamics contain information. Real-valued programmable durations are allowed, so this is not a question about aliasing from a single fixed sampling interval or finite timing resolution. The available constant-duration generalization is quasipolynomial rather than polynomial in sparsity.",
+  "comment": "The algorithm has polynomial circuit and classical costs and requires no knowledge of the Pauli support. The polynomial degrees and constants may depend on the fixed minimum duration.",
   "contributors": []
 }

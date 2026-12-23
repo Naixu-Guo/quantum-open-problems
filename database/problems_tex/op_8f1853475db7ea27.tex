@@ -59,7 +59,7 @@ Equality of the infima is the target. A limiting sequence of Gaussian measuremen
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -73,6 +73,8 @@ This attainability classification is derived from the Gaussian-measurement restr
   \item For Gaussian shift models with parameter-independent covariance, Gaussian measurements attain the Holevo bound. Bradshaw, Lam, and Assad construct the measurement in Sec.~III.B and extend it to arbitrary finite mode and displacement-parameter counts in Appendix~C \sourcecite{ref:sr32-bradshaw}{BLA18}. A positive weight can be absorbed into an invertible linear reparameterization. The result does not cover general covariance parameters.
 
   \item Historical GitHub report (2026-09-24): Yuxuan Zhang (GitHub: yuxuanzhang1995) withdrew an earlier partial-result submission and asked that it not be treated as a current result; this link records the withdrawal only. \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/101}{Issue \#101}.
+
+  \item Theorem 1 of Zhang \sourcecite{ref:sr32-zha26}{Zha26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/112}{issue \#112}) reduces equality to a finite feasibility test involving local moments, their derivatives and the weight matrix. Its construction includes singular measurement precision matrices.
 \end{itemize}
 
 \subsection*{References}
@@ -84,11 +86,14 @@ This attainability classification is derived from the Gaussian-measurement restr
 
   \item[\textup{[BLA18]}]\label{ref:sr32-bradshaw}
   M. Bradshaw, P. K. Lam, and S. M. Assad, ``Ultimate Precision of Joint Quadrature Parameter Estimation with a Gaussian Probe,'' \emph{Physical Review A} \textbf{97}, 012106 (2018). \href{https://doi.org/10.1103/PhysRevA.97.012106}{doi:10.1103/PhysRevA.97.012106}; \href{https://arxiv.org/abs/1710.04817}{arXiv:1710.04817}.
+
+  \item[\textup{[Zha26]}]\label{ref:sr32-zha26}
+  Yuxuan Zhang, ``A finite certificate for Gaussian attainment of the Holevo bound'' (Zenodo manuscript collection v1.0, 2026-09-26. \href{https://zenodo.org/records/22969546/files/gaussian-holevo-criterion.pdf}{Manuscript}). \href{https://doi.org/10.5281/zenodo.22969546}{doi:10.5281/zenodo.22969546}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The unresolved question is a general criterion for equality with the restricted single-copy measurement cost. A finite optimization of the Holevo bound already exists. Quadratic optimizing observables can require non-Gaussian detection, and collective asymptotic attainability is a different property.
+When feasible, the certificate supplies a Gaussian measurement attaining the Holevo bound. The criterion applies to the faithful models in the question without a claim of efficient evaluation.
 
 \subsection*{Field}
 

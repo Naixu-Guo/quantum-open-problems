@@ -25,7 +25,7 @@ Determine whether the known $O(\sqrt{t\lambda\log(1/\epsilon)})$ upper bound has
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -39,6 +39,8 @@ Zlokapa and Somma explicitly leave the intermediate-regime precision gap open in
   \item Section~5.5 proves $\Omega(\sqrt{t\lambda})$ on explicit nontrivial intermediate-regime families, without matching the precision factor \sourcecite{ref:leprecision-zlokapa-somma}{ZS24}.
 
   \item Historical GitHub report (2026-09-22): Yuxuan Zhang (GitHub: yuxuanzhang1995) reported a candidate tight precision-dependent query bound for low-energy Hamiltonian simulation. \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/96}{Issue \#96}.
+
+  \item Theorem 1.1 of Zhang \sourcecite{ref:leprecision-zha26}{Zha26} gives matching upper and lower query bounds of order $\sqrt{TL/\log(2+L/s)}$, where $T=t\lambda$, $s=t\Delta$ and $L=\log(1/\epsilon)$, in the stated asymptotic regime.
 \end{itemize}
 
 \subsection*{References}
@@ -49,11 +51,14 @@ Zlokapa and Somma explicitly leave the intermediate-regime precision gap open in
   A. Zlokapa and R. D. Somma, ``Hamiltonian simulation for low-energy states with optimal time dependence,'' \emph{Quantum} \textbf{8}, 1449 (2024).
 \href{https://doi.org/10.22331/q-2024-08-27-1449}{doi:10.22331/q-2024-08-27-1449};
 \href{https://arxiv.org/abs/2404.03644}{arXiv:2404.03644}.
+
+  \item[\textup{[Zha26]}]\label{ref:leprecision-zha26}
+  Yuxuan Zhang, ``Optimal precision dependence of low-energy Hamiltonian simulation'' (Zenodo manuscript collection v1.0, 2026-09-26. \href{https://zenodo.org/records/22969546/files/low-energy-precision.pdf}{Manuscript}). \href{https://doi.org/10.5281/zenodo.22969546}{doi:10.5281/zenodo.22969546}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-This formulation fixes vector-norm error and excludes the identity-accurate regime $t\Delta\leq\epsilon$. Factor access is essential. The cited lower bound is not asserted uniformly throughout \eqref{eq:leprecision-regime}.
+Since $s=o(L)$, the logarithmic denominator improves on the earlier upper bound. This result uses factor access and controls vector error, including the ancillary workspace.
 
 \subsection*{Field}
 

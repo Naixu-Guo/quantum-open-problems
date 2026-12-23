@@ -18,7 +18,7 @@ k\leq|V_k|\leq Ck^2,\\
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -82,6 +82,8 @@ s\geq\frac{100\log n}{\sqrt n},
 \label{eq:gvu-progress-6}
 \end{equation}
   Beyond the regime in Eq.~\eqref{eq:gvu-progress-6}, Theorem 1.4 and its proof in Appendix A complete the sparse and dense regimes. The authors attribute this complementary argument to an internal OpenAI model, communicated by Mehtaab Sawhney. Neither probabilistic result supplies the deterministic quadratic-size family asked for here. The logarithm in the hypothesis follows the source, which does not specify its base. \sourcecite{ref:gvu-random-regimes}{CX26}
+
+  \item Theorem 1 of Zhang \sourcecite{ref:gvu-zha26}{Zha26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/166}{issue \#166}) gives a deterministic polynomial-time construction on $O(k^2)$ vertices. Every choice of $k$ retained labels supports every prescribed graph on those labels as a vertex-minor.
 \end{itemize}
 
 \subsection*{References}
@@ -99,11 +101,14 @@ s\geq\frac{100\log n}{\sqrt n},
 
   \item[\textup{[CX26]}]\label{ref:gvu-random-regimes}
   T.-W. Chao and Z. Xu, ``Vertex-Minor Universality of a Random Graph,'' arXiv preprint (2026), version 3, 5 May 2026. \href{https://doi.org/10.48550/arXiv.2603.13600}{doi:10.48550/arXiv.2603.13600}; \href{https://arxiv.org/abs/2603.13600}{arXiv:2603.13600}.
+
+  \item[\textup{[Zha26]}]\label{ref:gvu-zha26}
+  Yuxuan Zhang, ``Deterministic quadratic-size graphs for labelled vertex-minors'' (Zenodo preprint v1.0, 2026-11-27). \href{https://doi.org/10.5281/zenodo.24602987}{doi:10.5281/zenodo.24602987}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-No deterministic polynomial-time construction with $O(k^2)$ vertices was found in the public literature checked through 9 September 2026; the unresolved gap is between quadratic probabilistic existence and quartic efficient deterministic constructions. Exhaustive finite search can eventually find a quadratic-size graph, but that observation does not meet the polynomial-time requirement, and the resolved random-graph conjecture must not be relabelled as this open construction problem. The status audit used public primary sources and later-work searches; it is not an exhaustive citation-index audit. The related Pauli-pairability question asks only for perfect matchings on prescribed terminals, rather than all graphs, and does not require an efficient deterministic construction.
+The construction attains quadratic size without random choices and preserves the labels specified in advance. This settles the deterministic construction question.
 
 \subsection*{Field}
 

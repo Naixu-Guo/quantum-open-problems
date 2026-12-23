@@ -32,7 +32,7 @@
     ]
   },
   "title": "Hilbert--Schmidt inradius of the multiqubit stabilizer polytope",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Quantum Resource Theory"
   ],
@@ -47,7 +47,8 @@
     "September 3, revised September 8, 2026. Liu and Liu prove the stronger universal guarantee\n\n\\begin{equation}\n\\operatorname{Tr}(\\rho^2)\\leq\\frac1{d-a_*}\n\\quad\\Longrightarrow\\quad\\rho\\in\\mathrm{STAB}_n,\n\\qquad a_*\\simeq0.458327.\n\\label{eq:6d9a-6}\n\\end{equation}\n\nThe displayed definitions, constraints, and target bounds are recorded in Eqs.~\\eqref{eq:6d9a-6}.",
     "Thus the remaining dimension-independent gap is between $a_*\\simeq0.458327$ and $1/2$. Their revised discussion explicitly leaves the exact inradius open \\sourcecite{ref:6d9a-liuliu26}{LiuLiu26} (Theorem 1 and Discussion).",
     "Status: open, with very recent primary-source confirmation. Reporting only the older $1/(d-1/d)$ sufficient bound would miss substantial 2026 progress.",
-    "Historical GitHub report (2026-09-24): Yuxuan Zhang (GitHub: yuxuanzhang1995) withdrew an earlier partial-result submission and asked that it not be treated as a current result; this link records the withdrawal only. \\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/102}{Issue \\#102}."
+    "Historical GitHub report (2026-09-24): Yuxuan Zhang (GitHub: yuxuanzhang1995) withdrew an earlier partial-result submission and asked that it not be treated as a current result; this link records the withdrawal only. \\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/102}{Issue \\#102}.",
+    "Theorem 2 of Mahmud \\sourcecite{ref:6d9a-mah26}{Mah26} (\\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/176}{issue \\#176}) gives an independent proof of the sharp threshold. A trace-one Hermitian operator nonnegative on every pure stabilizer state has purity at most two, and equality is attained."
   ],
   "references": [
     {
@@ -64,8 +65,13 @@
       "key": "LiuLiu26",
       "label": "ref:6d9a-liuliu26",
       "tex": "Z. Liu and Z.-W. Liu, \\emph{On the geometry and typicality of quantum magic}, \\href{https://arxiv.org/html/2609.03944v2}{arXiv:2609.03944v2}, September 8, 2026; first submitted September 3. See Theorem 1 and Discussion."
+    },
+    {
+      "key": "Mah26",
+      "label": "ref:6d9a-mah26",
+      "tex": "Adib Mahmud, ``A counterexample to CNC spectral majorization and an independent proof of the multiqubit stabilizer purity threshold'' (Zenodo preprint, 2026-12-03). \\href{https://doi.org/10.5281/zenodo.24771408}{doi:10.5281/zenodo.24771408}."
     }
   ],
-  "comment": "This formulation asks where magic first becomes possible near the maximally mixed state, without selecting a decoder, a target state, or an asymptotic computational model.\n\nThe dual formulation suggests a concrete mathematical attack: constrain the squared Hilbert–Schmidt norm of every trace-one operator nonnegative on stabilizer vectors. Searching for a feasible $A$ with $\\operatorname{Tr}(A^2)>2$ would directly falsify the conjecture; numerical absence of such operators would not prove it. The negative eigenvalues allowed in $\\mathcal L_n$ are the source of difficulty, not a defect in the formulation.",
+  "comment": "For $d=2^n$, every state of purity at most $1/(d-1/2)$ is a stabilizer mixture. The Hilbert--Schmidt inradius about the maximally mixed state is $1/\\sqrt{d(2d-1)}$.",
   "contributors": []
 }

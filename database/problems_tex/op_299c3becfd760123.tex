@@ -24,7 +24,7 @@ some such protocol always extracts secret key at a nonzero asymptotic rate.
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -56,6 +56,8 @@ key against nonsignalling individual attacks
   there are distributions with zero key rate and positive formation cost.
   Those sources have no Bell inputs and hence do not settle the implication
   for Bell-nonlocal behaviors \sourcecite{ref:p30-pauwels}{PGR26}.
+
+  \item Yu-Xuan Zhang reported a counterexample in \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/193}{issue \#193} and the \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/192#issuecomment-7673314178}{earlier discussion} \sourcecite{ref:299c-z26}{Z26}. Theorems 1 and 2 of Zhang and Chen \sourcecite{ref:299c-zc26}{ZC26} give binary quantum correlations with CHSH value $2+2q/3$ for $0<q\leq10^{-6}$. A fixed individual nonsignalling attack gives zero secret key rate even with adaptive private settings and two way public communication.
 \end{itemize}
 
 \subsection*{References}
@@ -89,14 +91,17 @@ key against nonsignalling individual attacks
   arXiv:2607.25838 (2026).\newline
   \href{https://doi.org/10.48550/arXiv.2607.25838}{doi:10.48550/arXiv.2607.25838};
   \href{https://arxiv.org/abs/2607.25838}{arXiv:2607.25838}.
+
+  \item[\textup{[Z26]}]\label{ref:299c-z26}
+  Yu-Xuan Zhang, ``Bell nonlocality does not imply distillable secret key'' (Zenodo preprint, 2026-12-13). \href{https://doi.org/10.5281/zenodo.25155795}{doi:10.5281/zenodo.25155795}.
+
+  \item[\textup{[ZC26]}]\label{ref:299c-zc26}
+  Yu-Xuan Zhang and Jing-Ling Chen, ``Bell Nonlocality without Distillable Secret Key'' (Zenodo preprint v3, 2026-12-16). \href{https://doi.org/10.5281/zenodo.25298869}{doi:10.5281/zenodo.25298869}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The unresolved implication concerns unrestricted protocols at the behavior
-level under arbitrary individual nonsignalling extensions.  Impossibility
-for a standard protocol class and zero-key classical sources are strictly
-narrower statements.
+The answer is negative. In the preprint \sourcecite{ref:299c-zc26}{ZC26}, for every accepted public transcript, Eve's guessing probability is at least the square of the probability that Alice and Bob agree. As agreement tends to certainty, Eve can therefore predict the key with probability tending to one.
 
 \subsection*{Field}
 

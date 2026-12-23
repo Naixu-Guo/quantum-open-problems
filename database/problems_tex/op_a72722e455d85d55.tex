@@ -44,7 +44,7 @@ complex coefficients and both parities of $n$.
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -114,6 +114,8 @@ Figs.~1 and~2 \sourcecite{ref:a727-bond-et-al}{BMO+26}.
   \sourcecite{ref:a727-teixeira}{Tei26}.  Neither preprint states a
   distance-five bound, so these tools do not yet decide the lengths
   $n\leq18$.
+
+  \item Theorem 1 of Zhang \sourcecite{ref:a727-zha26}{Zha26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/151}{issue \#151}) excludes every two-dimensional code of distance at least five in the symmetric subspace of $n\leq18$ qubits. The exclusion covers complex amplitudes and both parities of the block length.
 \end{itemize}
 
 \subsection*{References}
@@ -141,33 +143,14 @@ Figs.~1 and~2 \sourcecite{ref:a727-bond-et-al}{BMO+26}.
   I. Teixeira, ``Orthogonal polynomials and the MacWilliams transform for
   permutation-invariant qudit codes,'' arXiv preprint (2026).
   \href{https://arxiv.org/abs/2605.15372}{arXiv:2605.15372}.
+
+  \item[\textup{[Zha26]}]\label{ref:a727-zha26}
+  Yuxuan Zhang, ``Nineteen qubits are necessary and sufficient for symmetric quantum codes correcting two errors'' (Zenodo preprint v1.0, 2026-11-10). \href{https://doi.org/10.5281/zenodo.24191305}{doi:10.5281/zenodo.24191305}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-Existence at $n=19$ is settled by the computer-assisted construction of Aydin,
-Alekseyev, and Barg in a peer-reviewed article, so equality in
-Eq.~\eqref{eq:a727-nmin} is equivalent to the nonexistence of a
-two-dimensional permutation-invariant qubit code of distance five on every
-$n\leq18$.  That exclusion must cover complex coefficients, even lengths, and
-codes outside the form of Eq.~\eqref{eq:a727-pr-form}; a no-go theorem under any
-of these extra restrictions is insufficient, and no unrestricted exclusion was
-located.  The problem lies outside stabilizer theory, by the following
-elementary deduction, which is not taken from the cited sources.  For $n\geq3$,
-no code of dimension at least two contained in
-$\operatorname{Sym}^n(\mathbb C^2)$ with distance at least two is
-local-unitarily equivalent to a stabilizer code.  The two-qubit marginals of
-such a normalized projector would be proportional to projectors of rank $1$,
-$2$, or $4$.  Symmetric support excludes rank $4$, and rank $1$ forces a
-one-dimensional code.  In the rank-two case symmetric support forces the
-marginal $(I+A\otimes A)/4$ for one traceless Hermitian unitary $A$ common to
-all pairs, which confines the code to the span of
-$\lvert a_+\rangle^{\otimes n}$ and $\lvert a_-\rangle^{\otimes n}$, where
-$A\lvert a_\pm\rangle=\pm\lvert a_\pm\rangle$, a space of distance one.  This
-record is the case $t=2$ of
-\href{https://qiqc-op.com/problem/op_2fba72464e1b4de4/}{Minimal block length of permutation-invariant qubit codes},
-whose all-$t$ identity remains open even if this case is settled.  Literature
-checked through 15 September 2026.
+Together with the known $19$-qubit construction, the lower bound fixes the minimum at $19$. This is the two-error case of the \href{https://qiqc-op.com/problem/op_2fba72464e1b4de4/}{permutation-invariant code length problem}.
 
 \subsection*{Field}
 
