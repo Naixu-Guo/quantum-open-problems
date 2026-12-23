@@ -34,7 +34,7 @@
     ]
   },
   "title": "Optimal universal eight-copy concentration to a CCZ state",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Quantum Resource Theory"
   ],
@@ -47,7 +47,8 @@
   "source": "The question is explicitly posed or retained as open in the cited primary literature \\sourcecite{ref:bc61-rizzo26}{Rizzo26}.  The statement is rewritten here to make its hypotheses and success criterion self-contained.",
   "progress": [
     "Rizzo and Leone establish\n\n\\begin{equation}\n\\frac23m_3(\\psi)\\leq p_8^*(\\psi)\\leq\\frac76m_3(\\psi)\n\\label{eq:bc61-3}\n\\end{equation}\n\nand explicitly leave eight-copy optimality open \\sourcecite{ref:bc61-rizzo26}{Rizzo26}. Equality with the lower bound is a candidate, not a published theorem or asserted consensus conjecture.\n\nThe displayed definitions, constraints, and target bounds are recorded in Eqs.~\\eqref{eq:bc61-3}.",
-    "Status: open in the August 2026 preprint; no subsequent resolution identified."
+    "Status: open in the August 2026 preprint; no subsequent resolution identified.",
+    "Theorem 1 of Zhang \\sourcecite{ref:bc61-zha26}{Zha26} (\\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/121}{issue \\#121}) gives one fixed eight-copy protocol with nine successful branches. Each branch produces the prescribed CCZ state exactly, with total success probability $m_3(\\psi)$."
   ],
   "references": [
     {
@@ -64,8 +65,13 @@
       "key": "Rizzo26",
       "label": "ref:bc61-rizzo26",
       "tex": "J. Rizzo and L. Leone, \\emph{Universal magic state concentration}, \\href{https://arxiv.org/html/2608.13376v1}{arXiv:2608.13376v1}, August 13, 2026. See Theorem 7, Proposition 3, and the intervening optimality discussion."
+    },
+    {
+      "key": "Zha26",
+      "label": "ref:bc61-zha26",
+      "tex": "Yuxuan Zhang, ``Eight-copy universal CCZ concentration beyond the two-thirds candidate optimum'' (Zenodo manuscript collection v1.2, 2026-09-29. \\href{https://zenodo.org/records/23032999/files/eight-copy-ccz-concentration.pdf}{Manuscript}). \\href{https://doi.org/10.5281/zenodo.23032999}{doi:10.5281/zenodo.23032999}."
     }
   ],
-  "comment": "This finite-copy question offers a bounded input space, but “universal” is essential: optimizing a circuit for one known input is a different task. Its short history warrants more caution about community prominence than longer-established magic-state problems.\n\nHere stabilizer protocols are built from stabilizer ancillas, Clifford unitaries, Pauli measurements, classical feedforward, and discarding; they are not arbitrary stabilizer-preserving channels \\sourcecite{ref:bc61-zurel26}{Zurel26}\\sourcecite{ref:bc61-fang26}{Fang26}.",
+  "comment": "For every nonstabilizer pure qubit, $m_3(\\psi)>(2/3)m_3(\\psi)$. This disproves the proposed identity without requiring a determination of the optimum for every input.",
   "contributors": []
 }

@@ -36,7 +36,7 @@ semi-Clifford.
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -107,6 +107,8 @@ $k\leq3$ are excluded.
   Eq.~\eqref{eq:cdd1-one} does not \sourcecite{ref:cdd1-dsl25}{dSL25}.
 
   \item Historical GitHub report (2026-09-20): Yuxuan Zhang (GitHub: yuxuanzhang1995) reported a candidate non-semi-Clifford construction for two prime-dimensional qudits at the fourth hierarchy level and above. \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/90}{Issue \#90}.
+
+  \item Theorem 1 of Zhang \sourcecite{ref:cdd1-zha26}{Zha26} constructs a fourth-level gate that is not semi-Clifford for every odd prime local dimension. The gate combines a cubic diagonal phase with a quadratic shear.
 \end{itemize}
 
 \subsection*{References}
@@ -145,30 +147,14 @@ $k\leq3$ are excluded.
   false,'' arXiv preprint, preliminary draft (2026).
   \href{https://doi.org/10.48550/arXiv.2609.11903}{doi:10.48550/arXiv.2609.11903};
   \href{https://arxiv.org/abs/2609.11903}{arXiv:2609.11903}.
+
+  \item[\textup{[Zha26]}]\label{ref:cdd1-zha26}
+  Yuxuan Zhang, ``A Fourth-Level Non-Semi-Clifford Gate on Two Qudits of Every Odd Prime Dimension'' (Zenodo manuscript collection v1.0, 2026-09-26. \href{https://zenodo.org/records/22969546/files/two-qudit-semi-clifford.pdf}{Manuscript}). \href{https://doi.org/10.5281/zenodo.22969546}{doi:10.5281/zenodo.22969546}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-What remains open is Eq.~\eqref{eq:cdd1-inclusion} at every level $k\geq4$
-for every odd prime $p$.  The established results cover two qubits at every
-level, Eq.~\eqref{eq:cdd1-qubits}; two odd-prime-dimensional qudits at level
-three, Eq.~\eqref{eq:cdd1-third}; and one qudit at every level,
-Eq.~\eqref{eq:cdd1-one}.  None covers two odd-prime-dimensional qudits at levels
-four and above.  A counterexample must be a gate in $\mathcal{C}_k(2,p)$ for
-the two-qudit Pauli group of Eq.~\eqref{eq:cdd1-hierarchy}; reproducing a
-multiqubit counterexample inside an encoded subspace does not qualify.  For
-qubits, the weaker generalized semi-Clifford property, which allows an
-additional computational-basis permutation between the Clifford factors, fails
-for a five-qubit gate in the fifth level, and the same authors announce
-forthcoming qudit counterexamples without specifying the number of qudits or
-the level \sourcecite{ref:cdd1-dsl26}{dSL26}; a two-qudit gate at some level
-$k\geq4$ that is not generalized semi-Clifford would in particular answer the
-question negatively.  Literature checked through 15 September 2026; no proof
-of Eq.~\eqref{eq:cdd1-inclusion} and no two-qudit counterexample was found.
-The zoo's record
-``\href{https://qiqc-op.com/problem/op_5a17b19b8adeb191/}{Smallest qubit number for a non-semi-Clifford third-level gate}''
-concerns the least number of qubits at which the third level stops being
-semi-Clifford.
+Level four suffices to disprove the proposed inclusion. The \href{https://qiqc-op.com/problem/op_5a17b19b8adeb191/}{third-level qubit problem} has different dimension and level constraints.
 
 \subsection*{Field}
 

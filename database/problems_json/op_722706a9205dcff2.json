@@ -38,7 +38,7 @@
     "relatedProblemIds": []
   },
   "title": "Loss of mixed unitarity after a positive time in a quantum dynamical semigroup",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Quantum Many-Body Theory",
     "Quantum Information Theory"
@@ -51,14 +51,20 @@
   "source": "Bhat and Devendra explicitly ask whether the first positive mixed-unitary\ntime can precede the eventual threshold; see the unnumbered remark after\nTheorem~5.4, p.~21 of version~3 \\sourcecite{ref:72270-bhat}{BD26}.",
   "progress": [
     "Every such semigroup is mixed unitary at all sufficiently large times\n(Theorem~4.12). Unless it is mixed unitary at every time, Theorem~5.4 gives\na first positive mixed-unitary time $t_0$ and the least eventual threshold\n$t_1\\geq t_0$. The authors leave $t_0<t_1$ open\n\\sourcecite{ref:72270-bhat}{BD26}.",
-    "Historical GitHub report (2026-09-16): Yuxuan Zhang (GitHub: yuxuanzhang1995) reported a candidate qutrit semigroup exhibiting loss of mixed unitarity between two positive times. \\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/75}{Issue \\#75}."
+    "Historical GitHub report (2026-09-16): Yuxuan Zhang (GitHub: yuxuanzhang1995) reported a candidate qutrit semigroup exhibiting loss of mixed unitarity between two positive times. \\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/75}{Issue \\#75}.",
+    "Theorem 1 of Zhang \\sourcecite{ref:72270-zha26}{Zha26} gives a single unital qutrit Lindblad generator whose channel is mixed unitary at $2\\pi/\\sqrt{3601}$ and fails to be mixed unitary at $3\\pi/\\sqrt{3601}$."
   ],
   "references": [
     {
       "key": "BD26",
       "label": "ref:72270-bhat",
       "tex": "B. V. Rajarama Bhat and R. Devendra, ``On regions of mixed unitarity\nfor semigroups of unital quantum channels,'' arXiv preprint (2025),\nversion~3 revised 9 September 2026.\n\\href{https://doi.org/10.48550/arXiv.2512.23598}{doi:10.48550/arXiv.2512.23598};\n\\href{https://arxiv.org/abs/2512.23598v3}{arXiv:2512.23598v3}."
+    },
+    {
+      "key": "Zha26",
+      "label": "ref:72270-zha26",
+      "tex": "Yuxuan Zhang, ``Loss of Mixed Unitarity after a Positive Time in an Explicit Qutrit Semigroup'' (Zenodo manuscript collection v1.0, 2026-09-26. \\href{https://zenodo.org/records/22969546/files/mixed-unitarity-semigroup.pdf}{Manuscript}). \\href{https://doi.org/10.5281/zenodo.22969546}{doi:10.5281/zenodo.22969546}."
     }
   ],
-  "comment": "The question is equivalent to $t_0<t_1$; eventual mixed unitarity alone\ndoes not settle it. Literature audit: 9 September 2026. The latest source\nversion remains a preprint explicitly leaving this gap open. No later\nresolution was located in indexed literature; unindexed work cannot be excluded."
+  "comment": "The two positive times belong to one semigroup. Mixed unitarity at one strictly positive time therefore need not persist at later times."
 }

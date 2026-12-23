@@ -24,7 +24,7 @@ Can a learner output $\widehat a_P$ with $\max_P|\widehat a_P-a_P|\leq\varepsilo
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -69,6 +69,8 @@ t_{\mathrm{tot}}
 The displayed definitions, constraints, and target bounds are recorded in Eqs.~\eqref{eq:3095-4}.
 
   \item The paragraph following Theorem 2 explicitly asks for polynomial cost at polynomial sparsity and arbitrary constant $T$. The later June 2026 work on long-time learning instead establishes recovery up to overall scale for broad ensembles satisfying an approximate-conservation identifiability condition; it does not establish the worst-case, absolute-coefficient, Heisenberg guarantee requested here. \sourcecite{ref:3095-shin26}{Shin26}\sourcecite{ref:3095-pradenne26}{Pradenne26}
+
+  \item Theorem 1 of Zhang \sourcecite{ref:3095-zha26}{Zha26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/153}{issue \#153}) gives a learning algorithm for polynomially sparse Pauli Hamiltonians using forward queries of duration at least any fixed $T>0$. Its total evolution time scales inversely with the requested error up to logarithms and polynomial factors in system size and sparsity.
 \end{itemize}
 
 \subsection*{References}
@@ -83,11 +85,14 @@ The displayed definitions, constraints, and target bounds are recorded in Eqs.~\
 
   \item[\textup{[Pradenne26]}]\label{ref:3095-pradenne26}
   C. Cedillo Vayson de Pradenne, J. Cotler, and H.-Y. Huang, "Learning Hamiltonians at Long Times," arXiv preprint (2026), version 1, 4 June 2026. \href{https://arxiv.org/abs/2606.05690}{arXiv:2606.05690}.
+
+  \item[\textup{[Zha26]}]\label{ref:3095-zha26}
+  Yuxuan Zhang, ``Heisenberg-scaling sparse Hamiltonian learning with a fixed minimum query duration'' (Zenodo preprint v1.0, 2026-10-01). \href{https://doi.org/10.5281/zenodo.24191557}{doi:10.5281/zenodo.24191557}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The open resource tradeoff concerns polynomial sparsity together with a nonshrinking minimum query duration, not merely whether long-time dynamics contain information. Real-valued programmable durations are allowed, so this is not a question about aliasing from a single fixed sampling interval or finite timing resolution. The available constant-duration generalization is quasipolynomial rather than polynomial in sparsity.
+The algorithm has polynomial circuit and classical costs and requires no knowledge of the Pauli support. The polynomial degrees and constants may depend on the fixed minimum duration.
 
 \subsection*{Field}
 

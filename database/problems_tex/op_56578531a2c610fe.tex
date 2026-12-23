@@ -56,7 +56,7 @@ zero error?
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -86,6 +86,8 @@ open \sourcecite{ref:p37-tajima}{TT25}.
   \sourcecite{ref:p37-tajima}{TT25}.  This disproves universal finite
   coherence sufficiency but does not give a tight formula for arbitrary
   channels.
+
+  \item The preprint by Zhang \sourcecite{ref:p37-zha26}{Zha26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/206}{issue \#206}) gives separate variational characterizations of coherence and deterministic work. If the first inconsistent joint moment equation has order $k$, the coherence cost grows as $\Theta(\varepsilon^{-2/k})$ as $\varepsilon\to0$ (Section~3). If all orders are consistent, this cost stays bounded.
 \end{itemize}
 
 \subsection*{References}
@@ -112,15 +114,14 @@ open \sourcecite{ref:p37-tajima}{TT25}.
   170201 (2025).
   \href{https://doi.org/10.1103/PhysRevLett.134.170201}{doi:10.1103/PhysRevLett.134.170201};
   \href{https://arxiv.org/abs/2404.03479}{arXiv:2404.03479}.
+
+  \item[\textup{[Zha26]}]\label{ref:p37-zha26}
+  Yuxuan Zhang, ``One-shot coherence and deterministic work costs for Gibbs-preserving channels'' (Zenodo preprint v1.1, 2026-12-14). \href{https://doi.org/10.5281/zenodo.25247627}{doi:10.5281/zenodo.25247627}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The conclusion of \sourcecite{ref:p37-tajima}{TT25} explicitly leaves a
-complete tight characterization of coherence cost for all Gibbs-preserving
-operations and the corresponding work-cost problem.  Universal exact
-implementation with finite coherence is already known to be false; the open
-task is the channel-by-channel cost characterization.
+Exact finite-clock feasibility requires a separate positivity test. For deterministic work the allowed bath and the point at which the closure is taken matter. With a sharp battery these conventions can give different costs for the same channel.
 
 \subsection*{Field}
 

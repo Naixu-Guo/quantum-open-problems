@@ -29,7 +29,7 @@ The fixed $H_*$ must work for every target $U$, energy $E$, and accuracy $\varep
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -49,6 +49,8 @@ Its hypotheses do not cover every preassigned higher-degree $H_*$.
 The Discussion expressly leaves the fixed-generator equivalence open \sourcecite{ref:fixed-poly-abc}{ABC25}.
 
   \item Historical GitHub report (2026-09-21): Yuxuan Zhang (GitHub: yuxuanzhang1995) reported a candidate universality theorem for a fixed non-Gaussian polynomial generator; a later comment documents a domain-argument revision. \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/93}{Issue \#93}. Follow-up: \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/93#issuecomment-5769851164}{yuxuanzhang1995, 2026-09-22}.
+
+  \item Theorem 1 of Zhang \sourcecite{ref:fixed-zha26}{Zha26} proves strong density for Gaussian unitaries together with the evolution of any fixed generator satisfying the stated polynomial and self-adjointness assumptions. The approximation is uniform on inputs of bounded mean energy, including a reference system.
 \end{itemize}
 
 \subsection*{References}
@@ -57,13 +59,14 @@ The Discussion expressly leaves the fixed-generator equivalence open \sourcecite
   \footnotesize
   \item[\textup{[ABC25]}]\label{ref:fixed-poly-abc}
   F. Arzani, R. I. Booth, and U. Chabaud, "Effective Descriptions of Bosonic Systems Can Be Considered Complete," \emph{Nature Communications} \textbf{16}, 9744 (2025). \href{https://doi.org/10.1038/s41467-025-64872-3}{doi:10.1038/s41467-025-64872-3}; \href{https://arxiv.org/abs/2501.13857}{arXiv:2501.13857}.
+
+  \item[\textup{[Zha26]}]\label{ref:fixed-zha26}
+  Yuxuan Zhang, ``Universality from Every Fixed Non-Gaussian Polynomial Generator'' (Zenodo manuscript collection v1.0, 2026-09-26. \href{https://zenodo.org/records/22969546/files/fixed-nongaussian-universality.pdf}{Manuscript}). \href{https://doi.org/10.5281/zenodo.22969546}{doi:10.5281/zenodo.22969546}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The gap is a proof of the approximation in Eq.~\eqref{eq:fixed-poly-target} for every essentially self-adjoint polynomial $H_*$ of degree greater than two, or a counterexample.
-Formal Lie-algebra generation alone does not justify products of unbounded evolutions or their convergence.
-Arbitrary polynomial universality is therefore a related solved problem with a different resource model.
+The same generator works for all target unitaries, energy bounds and accuracies. The approximation may use evolution times of either sign.
 
 \subsection*{Field}
 

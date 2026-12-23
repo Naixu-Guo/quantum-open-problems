@@ -22,7 +22,7 @@ where $S$ is the von Neumann entropy in bits. Is $R_{\mathrm{vis},q,\mathrm{cr}}
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -41,6 +41,8 @@ This is the free-randomness communication-rate part of Winter's Conjecture~23, p
 where $\theta_u$ are density operators, $P_{XU}(x,u)=p_xP(u\mid x)$, and one may take $|\mathcal U|\le |\mathcal X|^2(\dim B)^2+1$. Their joint-state trace-norm criterion, Eqs.~(3)--(4), equals Eq.~\eqref{eq:h15-error} by the trace norm of block-diagonal operators \sourcecite{ref:h15-nator}{NP24}. A classical message can be encoded in orthogonal quantum states, so Eq.~\eqref{eq:h15-classical} is an upper bound on the quantum rate. For commuting $W_x$, this value is $\chi(p,W)$, settling that subclass.
 
   \item Without shared randomness, Hayashi's main theorem, Eq.~(8), identifies the visible qubit rate with $E_P^\infty(\omega_{XB})$, where $\omega_{XB}=\sum_xp_x|x\rangle\langle x|\otimes W_x$, $E_P$ is the minimum entropy across a bipartition of a purification, and $E_P^\infty(\omega):=\lim_{n\to\infty}E_P(\omega^{\otimes n})/n$. Ignoring shared randomness therefore gives the upper bound $R_{\mathrm{vis},q,\mathrm{cr}}\le E_P^\infty(\omega_{XB})$. For pure signal states, Eq.~(10) gives $E_P^\infty(\omega_{XB})=S(\sum_xp_xW_x)=\chi(p,W)$, so that subclass is also settled \sourcecite{ref:h15-hayashi}{Hay06}.
+
+  \item Theorem 1 of Zhang \sourcecite{ref:h15-zha26}{Zha26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/207}{issue \#207}) gives a uniform ensemble of $510$ four-qubit states with Holevo information one bit. Its visible compression rate is at least $(2/3)\log_2(170/53)$ qubits per signal, even with unrestricted shared classical randomness.
 \end{itemize}
 
 \subsection*{References}
@@ -55,11 +57,14 @@ where $\theta_u$ are density operators, $P_{XU}(x,u)=p_xP(u\mid x)$, and one may
 
   \item[\textup{[Hay06]}]\label{ref:h15-hayashi}
   M. Hayashi, ``Optimal Visible Compression Rate for Mixed States Is Determined by Entanglement of Purification,'' \emph{Physical Review A} \textbf{73}, 060301(R) (2006). \href{https://doi.org/10.1103/PhysRevA.73.060301}{doi:10.1103/PhysRevA.73.060301}; \href{https://arxiv.org/abs/quant-ph/0511267}{arXiv:quant-ph/0511267}.
+
+  \item[\textup{[Zha26]}]\label{ref:h15-zha26}
+  Yuxuan Zhang, ``A fixed-source gap above the Holevo rate for visible quantum compression'' (Zenodo preprint v1.1, 2026-12-14). \href{https://doi.org/10.5281/zenodo.25247672}{doi:10.5281/zenodo.25247672}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The remaining issue is quantum achievability at the Holevo rate for general noncommuting mixed signals. The classical communication formula in Eq.~\eqref{eq:h15-classical} settles a different resource restriction and does not supply this quantum coding theorem. Likewise, entanglement-assisted reverse Shannon protocols use a resource excluded here. This question is distinct from additivity of entanglement of purification: that problem controls the unassisted visible rate, whereas the present task supplies shared randomness \sourcecite{ref:h15-hayashi}{Hay06}. The placement of the average in Eq.~\eqref{eq:h15-error} is essential: averaging the trace-norm errors of individual seeds would allow a good seed to be fixed separately at each blocklength, removing any benefit from shared randomness. Literature audited on 9 September 2026. The cited primary definitions and theorem passages were checked, and no full resolution was identified in the later sources examined.
+The lower bound exceeds one, disproving universal achievability at the Holevo rate. The ensemble stays fixed as the block length grows, and the decoder may act collectively.
 
 \subsection*{Field}
 

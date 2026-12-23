@@ -32,7 +32,7 @@
     "relatedProblemIds": []
   },
   "title": "Parallel versus nested-adaptive superchannel discrimination",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Quantum Learning and Tomography"
   ],
@@ -48,14 +48,20 @@
     "Every parallel strategy can be embedded into a nested one.  Hirche's\n  amortized-superchannel meta-converse therefore gives\n  \\begin{equation}\n    D_{\\rm sc}^{\\infty}(\\Theta_1\\|\\Theta_2)\n    \\leq\\zeta_{\\mathrm{nest}}(\\Theta_1\\|\\Theta_2)\n    \\leq D_{\\rm sc}^{A}(\\Theta_1\\|\\Theta_2),\n    \\label{eq:p66-known-hierarchy}\n  \\end{equation}\n  with $D_{\\rm sc}^{A}$ the amortized superchannel relative entropy\n  \\sourcecite{ref:p66-hirche}{Hir23}.",
     "The channel chain rule underlying\n  Eq.~\\eqref{eq:p66-known-hierarchy} implies\n  $D_{\\rm sc}^{A}=D_{\\rm sc}^{\\infty}$, and hence\n  Eq.~\\eqref{eq:p66-nested-parallel-equality}, conditional on the\n  diamond-smoothed channel AEP in Problem~\\ref{sec:problem-65}.  No\n  unconditional proof or counterexample is known\n  \\sourcecite{ref:p66-hirche}{Hir23}.",
     "For classical superchannels, all relevant relative-entropy\n  amortizations collapse and product strategies already achieve the optimum;\n  thus Eq.~\\eqref{eq:p66-nested-parallel-equality} holds in that special case\n  \\sourcecite{ref:p66-hirche}{Hir23}.",
-    "Historical GitHub report (2026-09-18): Naixu-Guo reported that a CPTP-smoothed AEP premise of a conditional superchannel argument fails, without claiming to settle the superchannel equality. \\href{https://github.com/Naixu-Guo/quantum-open-problems/pull/81}{Pull request \\#81}."
+    "Historical GitHub report (2026-09-18): Naixu-Guo reported that a CPTP-smoothed AEP premise of a conditional superchannel argument fails, without claiming to settle the superchannel equality. \\href{https://github.com/Naixu-Guo/quantum-open-problems/pull/81}{Pull request \\#81}.",
+    "Corollary 5 of Zhang \\sourcecite{ref:p66-zha26}{Zha26} (\\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/152}{issue \\#152}) gives the same Stein exponent for parallel and nested-adaptive discrimination of finite-dimensional superchannels. Parallel tests attain the regularized superchannel relative entropy."
   ],
   "references": [
     {
       "key": "Hir23",
       "label": "ref:p66-hirche",
       "tex": "C. Hirche, ``Quantum Network Discrimination,''\n  \\emph{Quantum} \\textbf{7}, 1064 (2023).\n  \\href{https://doi.org/10.22331/q-2023-07-25-1064}{doi:10.22331/q-2023-07-25-1064};\n  \\href{https://arxiv.org/abs/2103.02404}{arXiv:2103.02404}."
+    },
+    {
+      "key": "Zha26",
+      "label": "ref:p66-zha26",
+      "tex": "Yuxuan Zhang, ``Causal postselection and the Stein exponent for quantum superchannels'' (Zenodo preprint v1.0, 2026-11-13). \\href{https://doi.org/10.5281/zenodo.24191464}{doi:10.5281/zenodo.24191464}."
     }
   ],
-  "comment": "This problem compares two causal strategy classes.  It is distinct from\n\\href{https://qiqc-op.com/problem/op_02bb8f8228649ac3/}{the problem on fully general superchannel-discrimination strategies}, which allows arbitrary interleavings of the\nphysical components of different superchannel uses."
+  "comment": "Nested adaptivity gives no increase in the asymptotic exponent. The \\href{https://qiqc-op.com/problem/op_02bb8f8228649ac3/}{comparison with fully general strategies} addresses the larger causal class."
 }

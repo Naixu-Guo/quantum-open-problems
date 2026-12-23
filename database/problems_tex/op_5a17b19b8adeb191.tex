@@ -37,7 +37,7 @@ semi-Clifford.
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -145,6 +145,8 @@ explicit question as the determination of the least such number of qubits.
   gate is generalized semi-Clifford \sourcecite{ref:5a17-bs10}{BS10} and
   $V\notin\mathcal{C}_4(5)\supseteq\mathcal{C}_3(5)$,
   Eq.~\eqref{eq:5a17-fifth} has no bearing on $n_{\min}$.
+
+  \item Theorem 1 of Zhang \sourcecite{ref:5a17-zha26}{Zha26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/119}{issue \#119}) proves that every third-level gate on at most six qubits is semi-Clifford, covering the two remaining sizes of five and six qubits.
 \end{itemize}
 
 \subsection*{References}
@@ -184,26 +186,14 @@ explicit question as the determination of the least such number of qubits.
   false,'' arXiv preprint, preliminary draft (2026).
   \href{https://doi.org/10.48550/arXiv.2609.11903}{doi:10.48550/arXiv.2609.11903};
   \href{https://arxiv.org/abs/2609.11903}{arXiv:2609.11903}.
+
+  \item[\textup{[Zha26]}]\label{ref:5a17-zha26}
+  Yuxuan Zhang, ``Third-level Clifford-hierarchy gates on at most six qubits are semi-Clifford'' (Zenodo manuscript collection v1.2, 2026-09-29. \href{https://zenodo.org/records/23032999/files/semi-clifford-six-qubits.pdf}{Manuscript}). \href{https://doi.org/10.5281/zenodo.23032999}{doi:10.5281/zenodo.23032999}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The unresolved cases are $n=5$ and $n=6$: it is unknown whether
-$\mathcal{C}_3(5)$ or $\mathcal{C}_3(6)$ contains a gate that is not
-semi-Clifford.  A proof that all gates in both are semi-Clifford would give
-$n_{\min}=7$, while one counterexample on five or six qubits would fix
-$n_{\min}$ at the smallest such size.  The permutation-gate result in
-Eq.~\eqref{eq:5a17-perm} does not exclude products of third-level permutations
-with non-Clifford diagonal gates, and the fifth-level gate in
-Eq.~\eqref{eq:5a17-fifth} does not supply a third-level counterexample.  This
-is a finite-size question; the unrestricted conjecture that all third-level
-gates are semi-Clifford is already refuted by Eq.~\eqref{eq:5a17-seven}.  The
-four-qubit input in Eq.~\eqref{eq:5a17-four} is a computer-assisted result in a
-preprint.  Literature checked through 15 September 2026; no resolution of the
-five- or six-qubit case was found.  The zoo's record
-``\href{https://qiqc-op.com/problem/op_cdd1f718ccfbccf6/}{Semi-Clifford structure of two-qudit hierarchy gates above the third level}''
-asks the analogous semi-Clifford question for two qudits of odd prime
-dimension at levels four and above.
+The known seven-qubit counterexample therefore has the smallest possible size. The \href{https://qiqc-op.com/problem/op_cdd1f718ccfbccf6/}{two-qudit question} concerns odd prime local dimension and higher levels.
 
 \subsection*{Field}
 

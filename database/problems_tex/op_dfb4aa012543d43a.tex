@@ -22,7 +22,7 @@ where $\rho$ ranges over all $m$-qutrit states and $S$ denotes von Neumann entro
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -36,6 +36,8 @@ This is the symmetric member $s=1/2$ of the platypus channels in Section~3.1, Eq
   \item Smith and Wu prove additivity for some generalized platypus channels. In Section~V after Proposition~V.5 they discuss the original $t=0$ family, for which the spin-alignment argument remains conditional \sourcecite{ref:spq-smith-wu}{SW25}.
 
   \item Song and Chen's three-qubit example violates a stronger spin-alignment majorization conjecture. Their Section~II Remark checks that the example does not violate the original von Neumann entropy inequality. Guo et al. observe a coherent-information gain using the symmetric platypus with a different assisting channel \sourcecite{ref:spq-song-chen}{SC26} \sourcecite{ref:spq-guo}{Guo26}.
+
+  \item Theorem 1 of Tripodo \sourcecite{ref:spq-tri26}{Tri26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/220}{issue \#220}) proves that the maximum coherent information for $m$ joint uses is $m\log_2\varphi$ bits, where $\varphi=(1+\sqrt{5})/2$. A product input attains the bound for every $m\geq1$.
 \end{itemize}
 
 \subsection*{References}
@@ -53,11 +55,14 @@ This is the symmetric member $s=1/2$ of the platypus channels in Section~3.1, Eq
 
   \item[\textup{[Guo26]}]\label{ref:spq-guo}
   Y. Guo, B.-X. Wang, X.-M. Hu, Y.-F. Huang, C.-F. Li, G.-C. Guo, and B.-H. Liu, ``Experimental observation of entropic-singularity-induced nonadditive quantum communication in a qutrit platypus channel,'' preprint (2026). \href{https://arxiv.org/abs/2605.17418}{arXiv:2605.17418}.
+
+  \item[\textup{[Tri26]}]\label{ref:spq-tri26}
+  John Tripodo, ``The quantum capacity of the symmetric platypus channel'' (Hexagon preprint, 2026-12-12). \href{https://hexagonmath.org/2612.01542v1}{Hexagon 2612.01542v1}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The target concerns self-tensor powers of one fixed channel. The \href{https://qiqc-op.com/problem/op_a59d7cc1c843edb5/}{exactly solvable nondegradable channel problem} allows the channel to be chosen, while the \href{https://qiqc-op.com/problem/op_3ea0de34a1fe6e0b/}{finite truncation problem} quantifies over all channels. The catalog and literature were checked through November 26, 2026.
+The quantum capacity is $\log_2\varphi$ qubits per channel use. This result concerns one fixed channel. The \href{https://qiqc-op.com/problem/op_a59d7cc1c843edb5/}{exactly solvable nondegradable channel problem} allows the channel to be chosen, while the \href{https://qiqc-op.com/problem/op_3ea0de34a1fe6e0b/}{finite truncation problem} quantifies over all channels.
 
 \subsection*{Field}
 

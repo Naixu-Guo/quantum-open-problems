@@ -36,7 +36,7 @@ $t\geq1$ for which it fails.
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -132,6 +132,8 @@ and Ruskai \sourcecite{ref:2fba-pollatsek-ruskai}{PR04}.
   the linear-programming bounds of the preceding item explicit for every $n$,
   but the preprint does not evaluate them for $t\geq2$
   \sourcecite{ref:2fba-teixeira}{Tei26}.
+
+  \item Theorem 1 of Zhang \sourcecite{ref:2fba-zha26}{Zha26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/202}{issue \#202}) gives a two-dimensional code in the symmetric subspace of $59$ qubits with distance nine. A rational enclosure certifies the equations for correcting eight erasures.
 \end{itemize}
 
 \subsection*{References}
@@ -179,26 +181,14 @@ and Ruskai \sourcecite{ref:2fba-pollatsek-ruskai}{PR04}.
   I. Teixeira, ``Orthogonal polynomials and the MacWilliams transform for
   permutation-invariant qudit codes,'' arXiv preprint (2026).
   \href{https://arxiv.org/abs/2605.15372}{arXiv:2605.15372}.
+
+  \item[\textup{[Zha26]}]\label{ref:2fba-zha26}
+  Yuxuan Zhang, ``A 59-qubit permutation-invariant code correcting four arbitrary errors'' (Zenodo preprint v1.1, 2026-12-14). \href{https://doi.org/10.5281/zenodo.25247298}{doi:10.5281/zenodo.25247298}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-The case $t=1$ is settled: the seven-qubit codes of Pollatsek and Ruskai attain
-Eq.~\eqref{eq:2fba-conjecture}, and the unrestricted exclusion of shorter codes
-comes from the linear program of Kubischta and Teixeira, which is a preprint.
-For $t=2$ the nineteen-qubit code of Aydin, Alekseyev, and Barg settles
-existence at the conjectured length, so the remaining question is whether a
-permutation-invariant distance-five code exists on at most eighteen qubits.  For
-$t\geq3$ neither an exact code of length $3t^2+3t+1$ nor an unrestricted lower
-bound of that order was located; the explicit constructions give only
-Eq.~\eqref{eq:2fba-aab-bound}, and the numerical searches are not proofs.  A
-proof of Eq.~\eqref{eq:2fba-conjecture} needs both a matching unrestricted lower
-bound and existence at the conjectured length for every $t$, while a single $t$
-with a different value refutes it.  The record
-\href{https://qiqc-op.com/problem/op_a72722e455d85d55/}{Minimal permutation-invariant qubit code for two errors}
-isolates the case $t=2$; resolving it would not decide
-Eq.~\eqref{eq:2fba-conjecture} for other $t$.  Literature checked through
-15 September 2026.
+The proposed identity fails at $t=4$. The code corrects four arbitrary errors with $59$ qubits, below the predicted $61$. The exact minimum for four errors is a separate question. The \href{https://qiqc-op.com/problem/op_a72722e455d85d55/}{two-error minimum} is a distinct finite case.
 
 \subsection*{Field}
 

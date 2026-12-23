@@ -29,7 +29,7 @@ Does the limit in Eq.~\eqref{eq:2534-2} exist for every $c>0$, and if so, what i
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -81,6 +81,8 @@ The displayed definitions, constraints, and target bounds are recorded in Eqs.~\
   \item The 2026 correspondence relates the problem to unitary estimation with $N_d-1$ queries, but its order estimate $1-F_d^*(N)=\Theta(d^4N^{-2})$ does not determine $\varphi(c)$. In particular, a fixed-$d$ expansion cannot be substituted into this joint limit without uniform error control. \sourcecite{ref:2534-yoshida26}{Yoshida26}
 
   \item Historical GitHub report (2026-09-24): Yuxuan Zhang (GitHub: yuxuanzhang1995) reported a candidate formula for the joint high-dimensional port-based-teleportation crossover limit. \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/109}{Issue \#109}.
+
+  \item The main theorem of Zhang \sourcecite{ref:2534-zha26}{Zha26} establishes the optimized entanglement-fidelity limit for each fixed port ratio $c>0$. It equals $c$ for $0<c\leq1/4$ and is given by a one-parameter integral formula above that threshold.
 \end{itemize}
 
 \subsection*{References}
@@ -95,11 +97,14 @@ The displayed definitions, constraints, and target bounds are recorded in Eqs.~\
 
   \item[\textup{[Yoshida26]}]\label{ref:2534-yoshida26}
   S. Yoshida, Y. Koizumi, M. Studziński, M. T. Quintino, and M. Murao, "One-to-One Correspondence between Deterministic Port-Based Teleportation and Unitary Estimation," \emph{IEEE Transactions on Information Theory} 72, 2358–2377 (2026). \href{https://doi.org/10.1109/TIT.2026.3658543}{doi:10.1109/TIT.2026.3658543}; \href{https://arxiv.org/abs/2408.11902}{arXiv:2408.11902}.
+
+  \item[\textup{[Zha26]}]\label{ref:2534-zha26}
+  Yuxuan Zhang, ``The high-dimensional crossover of optimized port-based teleportation'' (Zenodo manuscript collection v1.0, 2026-09-26. \href{https://zenodo.org/records/22969546/files/pbt-crossover.pdf}{Manuscript}). \href{https://doi.org/10.5281/zenodo.22969546}{doi:10.5281/zenodo.22969546}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-A literature check through 15 September 2026 located no determination of this crossover function or general proof of the displayed limit. This is distinct from the fixed-dimensional asymptotic-coefficient problem: the input dimension grows together with the resource, so dimension-dependent remainders matter. The result would quantify high-dimensional port requirements rather than extrapolating a fixed-dimensional approximation.
+This determines the joint limit when the number of ports grows quadratically in the local dimension, with both the resource and the measurement optimized.
 
 \subsection*{Field}
 

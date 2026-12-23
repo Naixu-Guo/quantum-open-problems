@@ -36,7 +36,7 @@ Eq.~\eqref{eq:0c09-good}, and Eq.~\eqref{eq:0c09-soundness} simultaneously.
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -125,6 +125,10 @@ distance and soundness still polylogarithmically below optimal; their
 revision of 2 July 2026 refers to good quantum locally testable codes only as
 a prospective construction \sourcecite{ref:0c09-lll}{LLL26}, Theorem~1.1 and
 Section~6.
+
+  \item Chen, Huang, Liu, and Tang \sourcecite{ref:0c09-chlt}{CHLT26}, Theorem~1.2, construct qubit CSS codes with positive rate, linear distance, bounded row and column weights, and constant soundness for both check matrices. Their two inequalities use exactly the normalization in Eq.~\eqref{eq:0c09-soundness}.
+
+  \item Gay and Jeronimo \sourcecite{ref:0c09-gj}{GJ26}, Theorems~4.12--4.14 and Proposition~10.2, give a second unconditional construction. Their syndrome bound implies Eq.~\eqref{eq:0c09-soundness} because each check matrix has a number of rows proportional to the block length.
 \end{itemize}
 
 \subsection*{References}
@@ -159,26 +163,29 @@ Almost-Good Quantum LDPC and Quantum Locally Testable Codes,''
 arXiv:2604.01874 (2026).
 \href{https://doi.org/10.48550/arXiv.2604.01874}{doi:10.48550/arXiv.2604.01874};
 \href{https://arxiv.org/abs/2604.01874}{arXiv:2604.01874}.
+
+  \item[\textup{[CHLT26]}]\label{ref:0c09-chlt}
+  Yeyuan Chen, Miryam Mi-Ying Huang, Yinchen Liu, and Er-Cheng Tang, \emph{Cubical Sheaf Complexes with Constant Expansion with Applications to Asymptotically Good qLTCs},
+\href{https://arxiv.org/abs/2609.28028v1}{arXiv:2609.28028v1} (23 September 2026).
+
+  \item[\textup{[GJ26]}]\label{ref:0c09-gj}
+  William Gay and Fernando Granha Jeronimo, \emph{Asymptotically Good Quantum Locally Testable Codes},
+\href{https://arxiv.org/abs/2609.20780v2}{arXiv:2609.20780v2} (2 December 2026).
+
+  \item[\textup{[BLN26]}]\label{ref:0c09-bln}
+  Mitali Bafna, Anqi Li, and Quynh T. Nguyen, \emph{Good Quantum Locally Testable Codes from Product Expansion},
+\href{https://arxiv.org/abs/2609.26735v1}{arXiv:2609.26735v1} (22 September 2026).
+
+  \item[\textup{[Note26b]}]\label{ref:0c09-note203}
+  \emph{Tanner Codes of Constant Rate from Local Codes of Low Rate}, Anthropic Note~000203 (December 2026).
+\href{https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000203-tanner-codes-constant-rate/tanner-codes-constant-rate.pdf}{PDF}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-Literature checked through 15 September 2026: no construction or
-impossibility result was found for a family meeting the weight bound,
-Eq.~\eqref{eq:0c09-good}, and Eq.~\eqref{eq:0c09-soundness} at once.  The
-closest known results each give up part of the requirements: polylogarithmic
-losses in distance and soundness at constant check weight, constant soundness
-and linear parameters at polylogarithmic check weight, or constant soundness
-and rate at bounded locality with constant distance.  A complete answer is
-either such a family or a proof
-that uniformly bounded locality, linear rate, linear distance, and constant
-soundness are incompatible.
+Either construction establishes all the required properties simultaneously. Bafna, Li, and Nguyen \sourcecite{ref:0c09-bln}{BLN26}, Theorem~5.9, give a construction conditional on their product-expansion conjecture. Anthropic Note~000203 \sourcecite{ref:0c09-note203}{Note26b} cites these three papers in its discussion of classical Tanner codes.
 
-The cubical complexes of \sourcecite{ref:0c09-dlv}{DLV24} also underlie the
-transversal-gate results of \sourcecite{ref:0c09-lll}{LLL26}; the analogous
-question for a non-Clifford gate on good codes is
-\href{https://qiqc-op.com/problem/op_15c6d5adf1796d86/}{good quantum LDPC codes
-with a non-Clifford transversal CCZ gate}.
+The \href{https://qiqc-op.com/problem/op_15c6d5adf1796d86/}{question about transversal CCZ gates} asks for an additional computational property.
 
 \subsection*{Field}
 

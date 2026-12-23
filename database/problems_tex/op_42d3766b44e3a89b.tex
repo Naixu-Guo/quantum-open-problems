@@ -43,6 +43,8 @@ Bao, Cao, Walter, and Wang discuss this exact unrestricted four-party candidate 
   \item The 2025 Quantum Entropy Prover paper still identifies the search for additional unconstrained quantum entropy inequalities as open. Its Section V.A proves a related five-party inequality. Classically, an auxiliary-copy construction turns that precursor into a four-party non-Shannon inequality; the five-party quantum proof does not establish the required four-party quantum extension. \sourcecite{ref:42d3-huang25}{Huang25}
 
   \item A second important distinction is between failure to derive an inequality from strong subadditivity and an actual violating density operator. A linear-programming witness outside the basic entropy cone need not be realizable by a quantum state. Likewise, the known constrained quantum inequalities, which assume specified conditional mutual informations vanish, do not settle this unconstrained question. \sourcecite{ref:42d3-huang25}{Huang25}
+
+  \item Let $G$ be the right side of Eq.~\eqref{eq:42d3-2} minus its left side. Theorem~1.1 of Anthropic Note~000220 \sourcecite{ref:42d3-note220}{Note26c} proves $G+10^5\Delta\geq0$ for every state of $28$ systems. The four original systems and $24$ auxiliaries form four groups of sizes $6,6,8,8$. The penalty $\Delta$ sums $S(U\mid V)=S(UV)-S(V)$ over ordered pairs of distinct systems in the same group. The sum is nonnegative. This inequality goes beyond strong subadditivity and weak monotonicity.
 \end{itemize}
 
 \subsection*{References}
@@ -60,13 +62,15 @@ Bao, Cao, Walter, and Wang discuss this exact unrestricted four-party candidate 
 
   \item[\textup{[Huang25]}]\label{ref:42d3-huang25}
   S.-L. Huang, T. Rippchen, and M. Berta, \emph{Quantum Entropy Prover}, arXiv:2501.16025v1, January 27, 2025, Sections V.A and V.C. \href{https://arxiv.org/html/2501.16025v1}{Full text}.
+
+  \item[\textup{[Note26c]}]\label{ref:42d3-note220}
+  \emph{An Inequality for Quantum Entropy beyond Strong Subadditivity}, Anthropic Note~000220 (December 2026).
+\href{https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000220-quantum-entropy-new-inequality/quantum-entropy-new-inequality.pdf}{PDF}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-Retained as unresolved. Bao, Cao, Walter, and Wang provide an explicit source for the candidate, while the later entropy-cone work documents the broader gap in unconstrained quantum entropy inequalities.
-
-Useful research target: Either prove the displayed inequality for unrestricted density operators or exhibit a finite-dimensional state with a rigorously certified negative difference between its right- and left-hand sides. Numerical minimization alone would be a search tool, not a proof of validity.
+The unrestricted four-party question remains open. When $\Delta=0$ the bound gives the desired inequality. For an arbitrary four-party state, the theorem does not supply extensions with arbitrarily small penalty. A negative value of $G$ on a finite-dimensional quantum state would disprove the conjecture.
 
 \subsection*{Field}
 

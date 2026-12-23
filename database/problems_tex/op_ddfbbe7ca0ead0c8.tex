@@ -43,7 +43,7 @@ Eq.~\eqref{eq:ddfb-transversal}.
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
@@ -133,6 +133,8 @@ non-additivity belongs to the present formulation.
   classification does not settle the unrestricted six-qubit question; the same
   paper's catalogue on at most six qubits concerns distance two
   \sourcecite{ref:ddfb-hlz}{HLZ25}.
+
+  \item Theorem 1 of Zhang \sourcecite{ref:ddfb-zha26}{Zha26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/118}{issue \#118}) excludes a two-dimensional distance-three code on six qubits that implements the prescribed logical $T$ gate by a product of single-qubit unitaries.
 \end{itemize}
 
 \subsection*{References}
@@ -153,21 +155,14 @@ non-additivity belongs to the present formulation.
 
   \item[\textup{[HLZ25]}]\label{ref:ddfb-hlz}
   X. He, S. Lu, and B. Zeng, ``Co-Designing Quantum Codes with Transversal Diagonal Gates via Multi-Agent Systems,'' arXiv:2510.20728 (2025), version~3 (2026). \href{https://doi.org/10.48550/arXiv.2510.20728}{doi:10.48550/arXiv.2510.20728}; \href{https://arxiv.org/abs/2510.20728v3}{arXiv:2510.20728v3}.
+
+  \item[\textup{[Zha26]}]\label{ref:ddfb-zha26}
+  Yuxuan Zhang, ``No six-qubit distance-three code admits a transversal $T$ gate'' (Zenodo manuscript collection v1.1, 2026-09-28. \href{https://zenodo.org/records/23022433/files/six-qubit-transversal-t.pdf}{Manuscript}). \href{https://doi.org/10.5281/zenodo.23022433}{doi:10.5281/zenodo.23022433}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-Literature checked through 15 September 2026: no exact six-qubit code
-satisfying Eqs.~\eqref{eq:ddfb-kl} and \eqref{eq:ddfb-transversal} and no
-general exclusion was located.  This is a finite-size feasibility problem
-derived from the unfilled $\mathrm C_{16}$ entry of Table~2 in
-\sourcecite{ref:ddfb-zwhz}{ZWHZ25}, not a named nonexistence conjecture.  The
-seven-qubit constructions, the restricted seven-qubit classification, the
-distance-two catalogues, and the numerical six-qubit optimizations do not
-decide it.  A negative answer must cover arbitrary local factors $U_j$ and every
-$((6,2,3))_2$ code subspace, each of which is necessarily impure; a positive
-answer must also certify genuine non-additivity, for example through a
-noninteger value of Eq.~\eqref{eq:ddfb-signature}.
+The obstruction applies to arbitrary complex encodings and local factors, including nonadditive codes. It settles the existence question at six qubits.
 
 \subsection*{Field}
 

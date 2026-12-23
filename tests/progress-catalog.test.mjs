@@ -24,7 +24,7 @@ test("catalog progress accepts Zhou's primary Hexagon manuscript without a suppo
 
 test("scoped SIC entries pass the catalog exception without treating their PDF as archival", () => {
   const inventory = exceptionInventory();
-  const entries = catalogExceptionsFrom(inventory);
+  const entries = catalogExceptionsFrom({ ...inventory, records: inventory.records.slice(0, 1) });
   assert.equal(entries.length, 3);
   assert.deepEqual(checkCatalogExceptionCoverage(entries, catalogRecord), []);
   assert.throws(() => normalizeArchivalLink(inventory.records[0].sourceUrl), /eligible archival/);
@@ -37,6 +37,31 @@ test("scoped SIC entries pass the catalog exception without treating their PDF a
     assert.deepEqual(checkRecordProgress(current, null, [], entries), []);
     assert.equal(current.status, "Unsolved");
   }
+});
+
+test("the Zhang–Yeung note is limited to its pinned PDF and exact progress entry", () => {
+  const inventory = exceptionInventory();
+  const entries = catalogExceptionsFrom(inventory);
+  assert.equal(entries.length, 4);
+  assert.deepEqual(checkCatalogExceptionCoverage(entries, catalogRecord), []);
+  const id = "op_42d3766b44e3a89b";
+  const bound = entries.filter((entry) => entry.problemId === id);
+  assert.equal(bound.length, 1);
+  const current = catalogRecord(id);
+  current.progress = [current.progress.at(-1)];
+  assert.equal(current.status, "Unsolved");
+  const pdf = bound[0].sourceUrl;
+  assert.match(pdf, /\/blob\/a9d52cd52f439085d5bcb306a8c318cd258878e9\/notes\/000220-quantum-entropy-new-inequality\/quantum-entropy-new-inequality\.pdf$/u);
+  assert.throws(() => normalizeArchivalLink(pdf), /eligible archival/);
+  assert.equal(checkRecordProgress(current, null).length, 1);
+  assert.deepEqual(checkRecordProgress(current, null, [], bound), []);
+  const changed = { ...current, progress: [current.progress[0] + " A different claim."] };
+  assert.equal(checkRecordProgress(changed, null, [], entries).length, 1);
+  const moved = { ...current, references: current.references.map((ref) => ({
+    ...ref, tex: ref.tex.replace(pdf, pdf.replace(/\/blob\/[a-f0-9]{40}\//u, "/blob/main/")),
+  })) };
+  assert.equal(checkRecordProgress(moved, null, [], entries).length, 1);
+  assert.equal(checkRecordProgress({ ...current, id: "op_0123456789abcdef" }, null, [], entries).length, 1);
 });
 
 test("a manuscript exception cannot cover other problems, new claims, or a removed qualification", () => {

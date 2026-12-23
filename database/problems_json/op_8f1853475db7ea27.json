@@ -32,7 +32,7 @@
     "relatedProblemIds": []
   },
   "title": "Gaussian-measurement equality with the Holevo bound",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Quantum Learning and Tomography"
   ],
@@ -46,7 +46,8 @@
   "progress": [
     "The Holevo minimization for a faithful Gaussian model can be restricted exactly to centered linear and symmetrized quadratic quadrature observables. Chang, Genoni, and Albarelli prove the required invariant-subspace property in Derivations and give a finite semidefinite program in Eqs.~(36) and (72) \\sourcecite{ref:sr32-chang}{CGA26}. This computes $C_H$ from the local moments and derivatives. It does not show that a Gaussian measurement attains it.",
     "For Gaussian shift models with parameter-independent covariance, Gaussian measurements attain the Holevo bound. Bradshaw, Lam, and Assad construct the measurement in Sec.~III.B and extend it to arbitrary finite mode and displacement-parameter counts in Appendix~C \\sourcecite{ref:sr32-bradshaw}{BLA18}. A positive weight can be absorbed into an invertible linear reparameterization. The result does not cover general covariance parameters.",
-    "Historical GitHub report (2026-09-24): Yuxuan Zhang (GitHub: yuxuanzhang1995) withdrew an earlier partial-result submission and asked that it not be treated as a current result; this link records the withdrawal only. \\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/101}{Issue \\#101}."
+    "Historical GitHub report (2026-09-24): Yuxuan Zhang (GitHub: yuxuanzhang1995) withdrew an earlier partial-result submission and asked that it not be treated as a current result; this link records the withdrawal only. \\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/101}{Issue \\#101}.",
+    "Theorem 1 of Zhang \\sourcecite{ref:sr32-zha26}{Zha26} (\\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/112}{issue \\#112}) reduces equality to a finite feasibility test involving local moments, their derivatives and the weight matrix. Its construction includes singular measurement precision matrices."
   ],
   "references": [
     {
@@ -58,7 +59,12 @@
       "key": "BLA18",
       "label": "ref:sr32-bradshaw",
       "tex": "M. Bradshaw, P. K. Lam, and S. M. Assad, ``Ultimate Precision of Joint Quadrature Parameter Estimation with a Gaussian Probe,'' \\emph{Physical Review A} \\textbf{97}, 012106 (2018). \\href{https://doi.org/10.1103/PhysRevA.97.012106}{doi:10.1103/PhysRevA.97.012106}; \\href{https://arxiv.org/abs/1710.04817}{arXiv:1710.04817}."
+    },
+    {
+      "key": "Zha26",
+      "label": "ref:sr32-zha26",
+      "tex": "Yuxuan Zhang, ``A finite certificate for Gaussian attainment of the Holevo bound'' (Zenodo manuscript collection v1.0, 2026-09-26. \\href{https://zenodo.org/records/22969546/files/gaussian-holevo-criterion.pdf}{Manuscript}). \\href{https://doi.org/10.5281/zenodo.22969546}{doi:10.5281/zenodo.22969546}."
     }
   ],
-  "comment": "The unresolved question is a general criterion for equality with the restricted single-copy measurement cost. A finite optimization of the Holevo bound already exists. Quadratic optimizing observables can require non-Gaussian detection, and collective asymptotic attainability is a different property."
+  "comment": "When feasible, the certificate supplies a Gaussian measurement attaining the Holevo bound. The criterion applies to the faithful models in the question without a claim of efficient evaluation."
 }

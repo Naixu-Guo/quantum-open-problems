@@ -31,7 +31,7 @@
     "relatedProblemIds": []
   },
   "title": "Exact LOCC entanglement cost of the elegant joint measurement",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Quantum Resource Theory"
   ],
@@ -47,7 +47,8 @@
     "One shared Bell pair permits Alice to teleport her input qubit to Bob, who performs the joint measurement locally and communicates the outcome, giving\n  \\begin{equation}\nE_{\\mathrm{LOCC}}^{\\mathrm{exact}}(\\mathcal M_{\\mathrm{EJM}})\\leq1.\n\\label{eq:ejm-progress3-1}\n\\end{equation}\n  The protocol giving Eq.~\\eqref{eq:ejm-progress3-1} consumes the resource to implement a measurement; no maximally entangled output is required. \\sourcecite{ref:ejm-gisin}{Gis19}, \\sourcecite{ref:ejm-optimization}{AMO26}",
     "For the Schmidt-rank-two resource family in Eq.~\\eqref{eq:ejm-progress4-1}, the concurrence-based necessary condition is Eq.~\\eqref{eq:ejm-progress4-2}:\n\\begin{equation}\n|\\chi_\\theta\\rangle:=\\cos\\theta|00\\rangle+\\sin\\theta|11\\rangle,\n\\qquad0<\\theta\\leq\\frac\\pi4,\n\\label{eq:ejm-progress4-1}\n\\end{equation}\n\\begin{equation}\n\\theta\\geq\\frac\\pi{12},\\qquad\n\\sin^2\\theta\\geq\\frac{2-\\sqrt3}{4}\\approx0.0670.\n\\label{eq:ejm-progress4-2}\n\\end{equation}\nThe separable-operation numerical bounds in Section 5.3 and Figure 5(c) of Akibue et al. support the stronger necessity of $\\theta=\\pi/4$ for deterministic implementation \\sourcecite{ref:ejm-optimization}{AMO26}. Those numerical bounds do not address unrestricted resource rank. The computations are available in the authors' \\href{https://github.com/akibue/DPS-based-on-MFLE}{reproducibility repository}.",
     "A stronger analytical conclusion for Schmidt rank two follows from Corollary 1, p.~21 of Akibue et al., itself a consequence of Theorem 3(2) \\sourcecite{ref:ejm-optimization}{AMO26}. Coarse-graining an exact EJM implementation into outcome $j$ versus all other outcomes implements the optimal verification measurement $\\{P_j,I_{AB}-P_j\\}$. Since $|e_j\\rangle$ has Schmidt rank two, the corollary forces every pure resource of Schmidt rank two that implements this verification, even by separable operations, to be maximally entangled. Applied to EJM, this proves that a rank-two resource must have one ebit; it does not constrain all higher-rank resources to have entropy at least one.",
-    "Pauwels, Pozas-Kerstjens, Del Santo, and Gisin show that the EJM can be localized with three ebits (Theorem 2). Their localization model forbids communication during the local measurement stage, with the outcome reconstructed afterward from local outputs. This differs from the adaptive LOCC model here: the one-ebit teleportation protocol communicates before Bob measures and therefore does not contradict that result. The three-ebit construction does not establish a three-ebit lower bound \\sourcecite{ref:ejm-localization}{PPDG25}."
+    "Pauwels, Pozas-Kerstjens, Del Santo, and Gisin show that the EJM can be localized with three ebits (Theorem 2). Their localization model forbids communication during the local measurement stage, with the outcome reconstructed afterward from local outputs. This differs from the adaptive LOCC model here: the one-ebit teleportation protocol communicates before Bob measures and therefore does not contradict that result. The three-ebit construction does not establish a three-ebit lower bound \\sourcecite{ref:ejm-localization}{PPDG25}.",
+    "Theorem 1 of Zhang \\sourcecite{ref:ejm-zha26}{Zha26} (\\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/150}{issue \\#150}) proves a one-ebit lower bound on the entropy of every finite-rank pure resource implementing the elegant joint measurement exactly by deterministic LOCC."
   ],
   "references": [
     {
@@ -69,7 +70,12 @@
       "key": "PPDG25",
       "label": "ref:ejm-localization",
       "tex": "J. Pauwels, A. Pozas-Kerstjens, F. Del Santo, and N. Gisin, ``Classification of Joint Quantum Measurements Based on Entanglement Cost of Localization,'' \\emph{Physical Review X} \\textbf{15}, 021013 (2025). \\href{https://doi.org/10.1103/PhysRevX.15.021013}{doi:10.1103/PhysRevX.15.021013}; \\href{https://arxiv.org/abs/2408.00831v2}{arXiv:2408.00831v2}."
+    },
+    {
+      "key": "Zha26",
+      "label": "ref:ejm-zha26",
+      "tex": "Yuxuan Zhang, ``One ebit is necessary and sufficient for the elegant joint measurement'' (Zenodo preprint v1.0, 2026-11-09). \\href{https://doi.org/10.5281/zenodo.24191212}{doi:10.5281/zenodo.24191212}."
     }
   ],
-  "comment": "The literature checked through 9 September 2026 leaves open whether $E_{\\mathrm{LOCC}}^{\\mathrm{exact}}(\\mathcal M_{\\mathrm{EJM}})=1$ or a finite-dimensional pure resource with strictly less than one ebit implements the measurement exactly. The rank-two case has the analytical resolution described in Progress, but the arbitrary-rank optimization remains unresolved; Section 5.3, p.~35 of Akibue et al. explicitly leaves higher-rank resources open \\sourcecite{ref:ejm-optimization}{AMO26}. The cost is the entropy of the supplied pure resource, not an integer Bell-pair count, a net-consumption rate, or a cost under nonadaptive measurement localization. The status audit used public primary sources and later-work searches; it was not an exhaustive citation-index audit."
+  "comment": "Teleporting one qubit attains the bound. Increasing the Schmidt rank of the resource cannot lower the exact cost of the measurement with classical output."
 }
