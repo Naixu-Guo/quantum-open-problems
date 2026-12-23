@@ -32,7 +32,7 @@
     "relatedProblemIds": []
   },
   "title": "Optimal CGLMP measurements for a maximally entangled state",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Quantum Foundations"
   ],
@@ -44,7 +44,8 @@
   "progress": [
     "Collins, Gisin, Linden, Massar, and Popescu introduced the\n  high-dimensional Bell family and the Fourier--phase measurement\n  construction underlying Eq.~\\eqref{eq:p24-cglmp-bases}\n  \\sourcecite{ref:p24-cglmp}{CGLMP02}.",
     "Zohren and Gill explicitly identify optimality of\n  Eq.~\\eqref{eq:p24-cglmp-bases} for the fixed state in\n  Eq.~\\eqref{eq:p24-maximally-entangled-state} as a longstanding conjecture\n  and provide numerical support.  They do not prove it for arbitrary $d$\n  \\sourcecite{ref:p24-zohren-gill}{ZG08}.",
-    "For $d=3$, Lang, Vértesi, and Navascués obtained a semidefinite upper\n  bound on the optimum over maximally entangled states that differs from the\n  candidate value by about $10^{-10}$.  This numerical certification is not\n  an exact proof and does not address all dimensions\n  \\sourcecite{ref:p24-lang}{LVN14}."
+    "For $d=3$, Lang, Vértesi, and Navascués obtained a semidefinite upper\n  bound on the optimum over maximally entangled states that differs from the\n  candidate value by about $10^{-10}$.  This numerical certification is not\n  an exact proof and does not address all dimensions\n  \\sourcecite{ref:p24-lang}{LVN14}.",
+    "Turturean and Bao \\sourcecite{ref:ccd5-tb26}{TB26} and Mishra and Senthilkumar \\sourcecite{ref:ccd5-ms26}{MS26} give proofs for projective measurements. In \\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/197}{issue \\#197}, Yu-Xuan Zhang reports the stronger result for arbitrary measurements with $d$ outcomes. Theorem 1 of the public preprint \\sourcecite{ref:ccd5-z26}{Z26} shows that the Fourier phase bases minimize $B_d$ for every $d\\geq3$ on the prescribed state and that equality forces projective measurements."
   ],
   "references": [
     {
@@ -61,7 +62,22 @@
       "key": "LVN14",
       "label": "ref:p24-lang",
       "tex": "B. Lang, T. Vértesi, and M. Navascués,\n  ``Closed Sets of Correlations: Answers from the Zoo,''\n  \\emph{Journal of Physics A: Mathematical and Theoretical} \\textbf{47},\n  424029 (2014).\n  \\href{https://doi.org/10.1088/1751-8113/47/42/424029}{doi:10.1088/1751-8113/47/42/424029};\n  \\href{https://arxiv.org/abs/1402.2850}{arXiv:1402.2850}."
+    },
+    {
+      "key": "TB26",
+      "label": "ref:ccd5-tb26",
+      "tex": "D. Turturean and N. Bao, \\emph{The optimal CGLMP measurements on maximally entangled states}, Theorem 1 (2026). \\href{https://github.com/physical-superintelligence/oqp-batch-2026/blob/e5dd29ca987a15c883f3a19a97372acf155b617c/oqp27-cglmp-inequalities/paper/oqp27-cglmp-inequalities.pdf}{Manuscript}."
+    },
+    {
+      "key": "MS26",
+      "label": "ref:ccd5-ms26",
+      "tex": "A. Mishra and A. Senthilkumar, \\emph{Optimal CGLMP measurements in every dimension and the clauses of IQOQI Vienna Open Quantum Problem 27B}, Theorems 1 and 2 (2026). \\href{https://github.com/anshM123/IQOQI-OQP-27/blob/04670b376f085105bd7cf6e7d02dfa1c1e672155/papers/arxiv/main.pdf}{Manuscript}."
+    },
+    {
+      "key": "Z26",
+      "label": "ref:ccd5-z26",
+      "tex": "Yu-Xuan Zhang, ``Optimal CGLMP measurements among general POVMs'' (Zenodo preprint, 2026-12-14). \\href{https://doi.org/10.5281/zenodo.25184997}{doi:10.5281/zenodo.25184997}."
     }
   ],
-  "comment": "The unresolved statement is global measurement optimality for every finite\n$d$ with the state fixed by Eq.~\\eqref{eq:p24-maximally-entangled-state}.  It\ndoes not ask for the unrestricted CGLMP optimum over shared states, which is a\ndifferent problem."
+  "comment": "The answer is affirmative for the fixed maximally entangled state. The preprint \\sourcecite{ref:ccd5-z26}{Z26} maximizes $I_d=4-2B_d/(d-1)$. Its common change of basis acts on Alice's transposed effects and Bob's effects. On the physical systems this gives the symmetry $\\overline{W}\\otimes W$ for a unitary $W$. Optimizing over shared states is a separate problem."
 }
