@@ -1,0 +1,63 @@
+% Problem record op_f20fc2750849f6c6. This TeX file is derived from
+% database/problems_json/op_f20fc2750849f6c6.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Deterministic quantum LDPC codes near the Gilbert–Varshamov distance at rate one half}
+\label{sec:op_f20fc2750849f6c6}
+
+\paragraph{Problem.}
+Can a deterministic polynomial-time construction of qubit low-density parity-check (LDPC) codes approach the Gilbert–Varshamov distance arbitrarily closely at limiting rate $1/2$?
+
+For $0<x<1$, let $h_2(x):=-x\log_2 x-(1-x)\log_2(1-x)$ be the binary entropy in bits. The target relative distance $\delta_{\mathrm{GV}}$ is the unique number in $(0,1/2)$ satisfying
+\begin{equation}
+  h_2(\delta_{\mathrm{GV}})+\delta_{\mathrm{GV}}\log_2 3=1/2.
+  \label{eq:f20fc275-benchmark}
+\end{equation}
+
+For each fixed accuracy $\varepsilon>0$, seek a deterministic algorithm that takes a positive integer $N$ specifying the desired scale of the block length. It must run in time polynomial in the value of $N$ and output a list of stabilizer generators on $n$ qubits. For all sufficiently large $N$, the length must satisfy $cN\leq n\leq CN$ for positive constants $c,C$ depending only on $\varepsilon$.
+
+A stabilizer code on $n$ qubits is the nonzero joint $+1$ eigenspace of commuting Pauli checks. It encodes $k$ logical qubits if its dimension is $2^k$. The weight of a Pauli counts its nonidentity factors. The distance $d$ is the minimum weight of a Pauli that commutes with all checks and acts as a nonscalar operator on the code.
+
+The degree of a qubit counts all listed checks that act nontrivially on it. For the output list, every check weight and every qubit degree must be at most a constant $w$ depending only on $\varepsilon$. As $N\to\infty$, the rate must satisfy $k/n\to 1/2$. The relative distance must satisfy $d/n\geq\delta_{\mathrm{GV}}-\varepsilon$ for all sufficiently large $N$.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Mittal, Srivastava, Tulsiani and Wootters distinguish randomized constructions from explicit ones in Section 1 of \sourcecite{ref:f20fc275-mstw}{MSTW26}. This question fixes the rate at $1/2$ and asks for a deterministic algorithm that produces sparse checks at every sufficiently large length scale.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item For each fixed $\varepsilon>0$, the randomized construction of Mittal et al. gives qubit LDPC codes at rate $1/2$ with relative distance above $\delta_{\mathrm{GV}}-\varepsilon$ except with exponentially small probability. Its distance analysis uses independently sampled inner stabilizer codes (Theorem 1.2 and Section 5.2 of \sourcecite{ref:f20fc275-mstw}{MSTW26}).
+
+  \item Larsen and Vdovina give a deterministic algorithm that constructs sparse check matrices in $O(n\operatorname{polylog} n)$ bit operations. Their quantum Tanner codes have positive relative distance and can meet any prescribed lower bound on the rate below one. Their distance guarantee does not approach the Gilbert--Varshamov value at rate $1/2$ (Theorems B and 14.3 of \sourcecite{ref:f20fc275-lv}{LV26}).
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[MSTW26]}]\label{ref:f20fc275-mstw}
+  T. Mittal, S. Srivastava, M. Tulsiani, and M. Wootters, ``Random Quantum LDPC Codes Approaching the Gilbert--Varshamov Bound,'' arXiv preprint (2026). \href{https://arxiv.org/abs/2610.02648v1}{arXiv:2610.02648v1}.
+
+  \item[\textup{[LV26]}]\label{ref:f20fc275-lv}
+  N. S. Larsen and A. Vdovina, ``Quantum Tanner Codes from Cube Complexes and Quaternionic Lattices,'' arXiv preprint (2026). \href{https://arxiv.org/abs/2612.14056v1}{arXiv:2612.14056v1}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The \href{https://qiqc-op.com/problem/op_787284adc73c8f63/}{question about attaining the Gilbert--Varshamov bound with sparse checks} asks for one family with a fixed sparsity bound all the way to the endpoint. Here the sparsity bound may grow as $\varepsilon$ decreases. The challenge is to guarantee the distance deterministically in polynomial time for each fixed $\varepsilon$.
+
+\subsection*{Field}
+
+Quantum Error Correction
+
+\subsection*{Topic}
+
+Quantum coding theory; Quantum LDPC codes
+
+\subsection*{ID}
+
+\texttt{op\_f20fc2750849f6c6}

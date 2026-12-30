@@ -1,0 +1,62 @@
+{
+  "schema": "qiqcop-zoo/record/3",
+  "id": "op_2c39acf2b2aaedf2",
+  "ulid": "01MB2EZRN8DHK4CQ7G8JXCYXQJ",
+  "aliases": [
+    "op_2c39acf2b2aaedf2",
+    "01MB2EZRN8DHK4CQ7G8JXCYXQJ",
+    "op-2c39acf2b2aaedf2"
+  ],
+  "metadata": {
+    "type": "Problem",
+    "schemaVersion": "1.0",
+    "revision": 1,
+    "createdBy": "01M1Q787QRVXGPCXG6KEQTF7N1",
+    "createdAt": "2026-12-30T03:13:05.192Z",
+    "role": "primary",
+    "parentProblemId": null,
+    "parentClauseId": null,
+    "origin": "derived",
+    "posed": null,
+    "areaIds": [
+      "quantum-error-correction"
+    ],
+    "topicIds": [
+      "quantum-ldpc-codes",
+      "quantum-circuit-complexity"
+    ],
+    "keywords": [],
+    "difficulty": "unrated",
+    "verificationCost": "unrated",
+    "relatedProblemIds": []
+  },
+  "title": "Constant-depth switching between arbitrary good CSS LDPC codes",
+  "status": "Unsolved",
+  "fields": [
+    "Quantum Error Correction"
+  ],
+  "topics": [
+    "Quantum LDPC codes",
+    "Quantum circuit complexity"
+  ],
+  "statement": "The task is to transfer an arbitrary encoded state from one qubit Calderbank–Shor–Steane (CSS) code to another in constant quantum depth.\n\nFix constants $C\\geq 1$, $\\delta>0$ and a positive integer $w$. For unbounded integers $n$, take two CSS codes with lengths between $n$ and $Cn$ and the same number $k=\\Theta(n)$ of logical qubits. Each has distance at least $\\delta n$, where distance is the least weight of a Pauli preserving the code and acting as a nonscalar operator on it. The weight of a Pauli is the number of its nonidentity factors. Each code has pure $X$ and pure $Z$ stabilizer generators with at most $w$ qubits per generator and at most $w$ generators per qubit. These are low-density parity-check (LDPC) codes.\n\nFix the logical labels by Gaussian elimination in the given physical qubit order. For each type choose an independent set of checks and form a binary matrix with one row per chosen check and one column per physical qubit. An entry is one exactly when the check acts on that qubit. Choose the leftmost independent columns of the $X$ matrix as its pivots, then the leftmost independent columns of the $Z$ matrix outside those pivots as its pivots. The remaining columns label logical qubits in order.\n\nFor each such column, the logical $Z$ representative has support on that column and the unique subset of $X$ pivots that makes it commute with every $X$ check. Define the logical $X$ representative analogously using the $Z$ pivots. Choose positive signs for these logical Paulis.\n\nUse one input block and one output block, with $O(n)$ qubits in total. Ancillas start in a product of pure single-qubit states. A deterministic circuit may use one- and two-qubit Clifford gates on arbitrary pairs, single-qubit Pauli measurements and noiseless classical processing and feedforward. A Clifford gate maps Pauli operators to Pauli operators by conjugation. Count all quantum layers including preparation and measurement.\n\nAt each gate or idle location, independently apply a uniformly random nonidentity Pauli to the participating qubits after the operation with probability $p$. Independent faults of the same probability replace a prepared qubit by its orthogonal state or flip a reported measurement bit.\n\nIdeal output decoding consists of a perfect syndrome measurement, a Pauli correction chosen from that syndrome and the inverse of the target encoding.\n\nThe depth must be bounded independently of $n$. The noiseless transfer must preserve the ordered logical state, including entanglement with a reference. For every sufficiently small fixed $p>0$ and all sufficiently large $n$, the diamond norm of the difference from the identity logical channel after a classically tracked Pauli correction and ideal output decoding must be at most $\\exp(-c_p n)$ for some $c_p>0$. The depth, space constant, noise threshold and error exponent must be uniform over the code pair at fixed $C,\\delta,w$.\n\nCan this transfer be achieved for every permitted pair of codes with the stated uniform bounds?",
+  "source": "Xu and coauthors switch between arbitrary CSS LDPC codes by processing many blocks together \\sourcecite{ref:2c39acf2-xu}{XZB+25}, Theorem~2. This formulation asks for a transfer from one input block to one output block with a prescribed identification of their logical qubits.",
+  "progress": [
+    "When both codes encode $k$ qubits, the switch of \\sourcecite{ref:2c39acf2-xu}{XZB+25}, Theorem~2 and Section~VII.2, transposes a $k\\times k$ array of logical qubits. The method achieves constant overhead per logical qubit across the batch. With $k=\\Theta(n)$ it uses $\\Theta(n^2)$ physical qubits, and the data from any one input block are distributed across $k$ output blocks.",
+    "Gay and Granha Jeronimo give a logical Bell measurement in three layers that tolerates faults \\sourcecite{ref:2c39acf2-gj}{GJ26}, Theorem~7.1 and Corollary~7.8. They choose a subcode of a second code that encodes at least twice as many logical qubits as the first has physical qubits. The subcode is chosen to match the first code, and an encoded Bell pair then enables teleportation."
+  ],
+  "references": [
+    {
+      "key": "XZB+25",
+      "label": "ref:2c39acf2-xu",
+      "tex": "Q. Xu, H. Zhou, D. Bluvstein, M. Cain, M. Kalinowski, J. Preskill, M. D. Lukin, and N. Maskara, ``Batched high-rate logical operations for quantum LDPC codes,'' arXiv:2510.06159v1 (2025).\n\\href{https://arxiv.org/abs/2510.06159v1}{arXiv:2510.06159v1}."
+    },
+    {
+      "key": "GJ26",
+      "label": "ref:2c39acf2-gj",
+      "tex": "W. Gay and F. Granha Jeronimo, ``Fault-Tolerant Quantum Computation with a Constant Fraction of Adversarial Errors,'' arXiv:2612.29299v1 (2026).\n\\href{https://arxiv.org/abs/2612.29299v1}{arXiv:2612.29299v1}."
+    }
+  ],
+  "comment": "Both endpoint encodings are fixed here. A protocol that uses teleportation must also prepare its entangled resource from individual qubits within the same depth and space bounds. The exponential error guarantee must hold uniformly for every permitted pair of codes, even when the input is entangled with a reference.",
+  "contributors": []
+}
