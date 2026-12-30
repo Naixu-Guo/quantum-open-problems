@@ -1,21 +1,22 @@
 % Problem record op_c8cdad6043806a55. This TeX file is derived from
 % database/problems_json/op_c8cdad6043806a55.json by scripts/sync-tex.mjs; edit the JSON record
 % and rerun the script rather than editing this file.
-\section{Zero capacities and antidegradability for qubit channels}
+\section{Zero quantum capacity and antidegradability for qubit channels}
 \label{sec:op_c8cdad6043806a55}
 
 \paragraph{Problem.}
-For a qubit channel $\mathcal N:M_2(\mathbb C)\to M_2(\mathbb C)$, consider the two implications
-\begin{equation}
-\begin{aligned}
-Q(\mathcal N)=0&\quad\Longrightarrow\quad\mathcal N\text{ is antidegradable},\\
-P(\mathcal N)=0&\quad\Longrightarrow\quad\mathcal N\text{ is antidegradable}.
-\end{aligned}
-\label{eq:p37-implications}
-\end{equation}
-Here $Q(\mathcal N)$ is the unassisted quantum capacity and $P(\mathcal N)$ is the unassisted private classical capacity. A channel is antidegradable if its environment can simulate the receiver's output by a quantum channel.
+Let $\mathcal N:A\to B$ be a quantum channel with a qubit input $A$ and a qubit output $B$, and let $\mathcal N^c:A\to E$ be a complementary channel to the environment $E$. We call $\mathcal N$ antidegradable if the environment can simulate the receiver's output, meaning that $\mathcal N=\mathcal D\circ\mathcal N^c$ for some quantum channel $\mathcal D:E\to B$.
 
-Which of these implications hold for every qubit channel?
+The unassisted quantum capacity $Q(\mathcal N)$ is the supremum of asymptotic rates, in qubits per use, at which quantum information can be transmitted with vanishing error and without preshared entanglement or auxiliary communication.
+
+For $n$ independent uses of $\mathcal N$, let $B^n$ and $E^n$ denote the joint outputs to the receiver and the environment, respectively. By Proposition~7 of \sourcecite{ref:c8cd-dev05}{Dev05}, the capacity vanishes if and only if the coherent information satisfies
+\begin{equation}
+  S(B^n)-S(E^n)\leq 0
+  \label{eq:c8cd-coherent}
+\end{equation}
+for every integer $n\geq 1$ and every input state on $A^n$, including states entangled across uses. Here $S$ denotes the von Neumann entropy in bits.
+
+For qubit channels, does $Q(\mathcal N)=0$ imply that $\mathcal N$ is antidegradable?
 
 \subsection*{Status}
 
@@ -23,33 +24,51 @@ Unsolved
 
 \subsection*{Source}
 
-The quantum-capacity implication is Problem C16 in Open Quantum Problems \sourcecite{ref:p37-oqp26}{OQP26}. The private-capacity implication asks for the corresponding characterization of zero private capacity.
+Open Quantum Problems poses this question for qubit inputs and outputs in Problem~C16 \sourcecite{ref:c8cd-oqp26}{OQP26}.
 
 \subsection*{Progress}
 
 \begin{itemize}
-  \item The classification of qubit channels with two Kraus operators settles both implications in that class \sourcecite{ref:p37-wpg07}{WPG07}. A counterexample for a qubit input and a qubit output would require Choi rank three or four.
+  \item Wolf and Pérez-García show that the answer is yes for qubit channels with at most two Kraus operators \sourcecite{ref:c8cd-wpg07}{WPG07}, Section~III. Any counterexample must have Choi rank $3$ or $4$.
 
-  \item Zhu and Wang construct a qutrit channel that has $Q=P=0$ and is not antidegradable \sourcecite{ref:p37-zw26}{ZW26}. This leaves the qubit case open.
+  \item Ahmed et al. report a positive answer for generalized amplitude damping channels and for channels with independent Pauli $X$ and $Z$ errors \sourcecite{ref:c8cd-abl26}{ABL+26}, Section~VI and Supplementary Theorem~V.3.
+
+  \item For each integer $m\geq 1$, Bhalerao et al. give a qubit depolarizing channel with $Q>0$ that satisfies Eq.~\eqref{eq:c8cd-coherent} for every input and every $1\leq n\leq m$ \sourcecite{ref:c8cd-bll26}{BLL+26}, Theorem~3. Thus no fixed cutoff in $n$ suffices.
+
+  \item Zhu and Wang give a qutrit channel that violates antidegradability even though both its quantum and private capacities vanish \sourcecite{ref:c8cd-zw26}{ZW26}, Section~3. Hirche obtains the same separation with a qubit input and a qutrit output \sourcecite{ref:c8cd-hir26}{Hir26}, Example~5.4.
 \end{itemize}
 
 \subsection*{References}
 
 \begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
   \footnotesize
-  \item[\textup{[OQP26]}]\label{ref:p37-oqp26}
+  \item[\textup{[OQP26]}]\label{ref:c8cd-oqp26}
   Open Quantum Problems, ``Zero quantum capacity of qubit channels beyond antidegradability,'' Problem C16. \href{https://openquantumproblems.com/p/C16}{Catalog entry}.
 
-  \item[\textup{[WPG07]}]\label{ref:p37-wpg07}
-  M. M. Wolf and D. Pérez-García, ``Quantum capacities of channels with small environment,'' \emph{Physical Review A} \textbf{75}, 012303 (2007). \href{https://arxiv.org/abs/quant-ph/0607070}{arXiv:quant-ph/0607070}.
+  \item[\textup{[Dev05]}]\label{ref:c8cd-dev05}
+  I. Devetak, ``The private classical capacity and quantum capacity of a quantum channel,'' \emph{IEEE Transactions on Information Theory} \textbf{51}, 44--55 (2005). \href{https://doi.org/10.1109/TIT.2004.839515}{doi:10.1109/TIT.2004.839515} \href{https://arxiv.org/abs/quant-ph/0304127}{arXiv:quant-ph/0304127}.
 
-  \item[\textup{[ZW26]}]\label{ref:p37-zw26}
+  \item[\textup{[WPG07]}]\label{ref:c8cd-wpg07}
+  M. M. Wolf and D. Pérez-García, ``Quantum capacities of channels with small environment,'' \emph{Physical Review A} \textbf{75}, 012303 (2007). \href{https://doi.org/10.1103/PhysRevA.75.012303}{doi:10.1103/PhysRevA.75.012303} \href{https://arxiv.org/abs/quant-ph/0607070}{arXiv:quant-ph/0607070}.
+
+  \item[\textup{[ABL+26]}]\label{ref:c8cd-abl26}
+  R. G. Ahmed, S. Bhalerao, S. Lee, F. Leditzky, D. Leung, L. Schaeffer, and G. Smith, ``Quantum capacity of qubit channels in Gaussian-land,'' preprint (2026). \href{https://arxiv.org/abs/2612.35474}{arXiv:2612.35474}.
+
+  \item[\textup{[BLL+26]}]\label{ref:c8cd-bll26}
+  S. Bhalerao, L. Lami, F. Leditzky, D. Leung, F. A. Mele, G. Smith, and M. Tomamichel, ``Single-letter quantum capacity of low-noise channels,'' preprint (2026). \href{https://arxiv.org/abs/2612.22841}{arXiv:2612.22841}.
+
+  \item[\textup{[ZW26]}]\label{ref:c8cd-zw26}
   C. Zhu and X. Wang, ``Quantum incapacity from observable shadows,'' preprint (2026). \href{https://arxiv.org/abs/2607.24693}{arXiv:2607.24693}.
+
+  \item[\textup{[Hir26]}]\label{ref:c8cd-hir26}
+  C. Hirche, ``Quantum estimation, channel orders, and private capacity,'' preprint (2026). \href{https://arxiv.org/abs/2610.03706}{arXiv:2610.03706}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-Since $Q(\mathcal N)\leq P(\mathcal N)$, a positive answer to the quantum-capacity implication gives a positive answer to the private-capacity implication as well. A qubit channel with $Q=0$ and $P>0$ would refute only the quantum-capacity implication.
+Antidegradability forces $Q=0$ by the no-cloning theorem. It remains open whether Eq.~\eqref{eq:c8cd-coherent} at every block length guarantees a simulation channel $\mathcal D$.
+
+Since $Q(\mathcal N)\leq P(\mathcal N)$, where $P$ is the unassisted private classical capacity, a positive answer would settle the companion question about zero private capacity. A qubit channel with $Q=0<P$ would refute only the quantum capacity implication.
 
 \subsection*{Field}
 
@@ -57,7 +76,7 @@ Quantum Information Theory
 
 \subsection*{Topic}
 
-Channel degradability; Quantum capacity; Private capacity; Quantum channel structure
+Quantum capacity; Channel degradability; Quantum channel structure
 
 \subsection*{ID}
 
