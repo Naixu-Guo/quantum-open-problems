@@ -26,7 +26,7 @@ Solved
 
 \subsection*{Source}
 
-This precise formulation is editor wording based on the unresolved direction and limitations documented in the cited primary literature \sourcecite{ref:8451-narayanan25}{Narayanan25}\sourcecite{ref:8451-lewis26}{Lewis26}; it is not presented as a verbatim conjecture of those authors.
+The question combines the arbitrary-temperature setting of Narayanan \sourcecite{ref:8451-narayanan25}{Narayanan25} with the unknown interaction structure studied by Lewis, Tang, and Wright \sourcecite{ref:8451-lewis26}{Lewis26}.
 
 \subsection*{Progress}
 
@@ -50,18 +50,16 @@ N=\widetilde O\!\left(\frac{e^{\operatorname{poly}(\beta)}}{\beta^2\varepsilon^2
 
 The displayed definitions, constraints, and target bounds are recorded in Eqs.~\eqref{eq:8451-4}.
 
-  \item Unknown-structure learning is now solved at sufficiently high temperature. Lewis, Tang, and Wright's Theorem 5.18 proves, under the normalization above,
+  \item At sufficiently high temperature, Lewis, Tang, and Wright proved the following sample bound for learning unknown structure (Theorem~5.18)
   \begin{equation}
 \beta\leq\frac{1}{1000e^6(2kg+1)^8}
   \quad\Longrightarrow\quad
   N=O\!\left(\frac{\log(n/\delta)}{\beta^2\varepsilon^2}\right),
 \label{eq:8451-5}
 \end{equation}
-  with classical runtime $O(n^k\operatorname{poly}(g)\log(n/\delta)/(\beta^2\varepsilon^2))$. Thus neither high-temperature structure learning nor all-temperature known-structure learning should be listed as open. \sourcecite{ref:8451-lewis26}{Lewis26}
+  with classical runtime $O(n^k\operatorname{poly}(g)\log(n/\delta)/(\beta^2\varepsilon^2))$. \sourcecite{ref:8451-lewis26}{Lewis26}
 
-The displayed definitions, constraints, and target bounds are recorded in Eqs.~\eqref{eq:8451-5}.
-
-  \item Section 1.4 of the 29 June 2026 preprint explicitly leaves all-temperature structure learning open. Supplying all $O(n^k)$ candidate Pauli terms to \sourcecite{ref:8451-narayanan25}{Narayanan25} does not immediately solve the problem: their candidate interaction graph no longer has bounded degree. \sourcecite{ref:8451-narayanan25}{Narayanan25}\sourcecite{ref:8451-lewis26}{Lewis26}
+  \item Section~1.4 of the 29 June 2026 preprint \sourcecite{ref:8451-lewis26}{Lewis26} left structure learning at arbitrary temperature open. Using all $O(n^k)$ candidate Pauli terms in the earlier algorithm \sourcecite{ref:8451-narayanan25}{Narayanan25} can violate its bounded-degree assumption.
 
   \item Theorem 1.1 of the preprint curated by Liston \sourcecite{ref:8451-lis26}{Lis26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/148}{issue \#148}) gives a polynomial-resource algorithm for fixed positive rational inverse temperature using product single-qubit Pauli measurements on independent copies. The total absolute coefficient error is bounded by the requested tolerance, which also bounds every individual error.
 \end{itemize}

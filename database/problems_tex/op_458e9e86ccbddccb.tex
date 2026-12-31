@@ -28,12 +28,12 @@ Solved
 
 \subsection*{Source}
 
-Derived from Table~II of Wei, Han, He, Li, and Liu (Section~VII of arXiv version~2, 13 September 2026). The table leaves the optimal maximum generator weight of $[[11,3,3]]$ stabilizer codes between four and five, and Section~VIII names the unmatched table entries as targets for stronger lower bounds and improved constructions \sourcecite{ref:458e-wei}{WHH+26}. The statement asks whether the value four is attained.
+Derived from Table~II of Wei, Han, He, Li, and Liu (Section~VII of arXiv version~2, 13 September 2026). The table placed the optimal maximum generator weight of $[[11,3,3]]$ stabilizer codes between four and five, and Section~VIII names the unmatched table entries as targets for stronger lower bounds and improved constructions \sourcecite{ref:458e-wei}{WHH+26}. The statement asks whether the value four is attained.
 
 \subsection*{Progress}
 
 \begin{itemize}
-  \item Wei et al.\ bracket the optimal generator weight $W_{\mathrm{opt}}(11,3,3)$ between four and five (Table~II). Weight five is realized by their $[[9,3,3]]$ code with generators of weight five, extended by two qubits carrying single-qubit stabilizers; Appendix~J lists this $[[11,3,3]]$ code as not known to be optimal. Weight four is the general lower bound for $d\geq3$. Their analytic bound $W_{\mathrm{opt}}(n,k,d)\geq\max\{4,\lceil(11n+k+1)/(4(n-k))\rceil\}$ for $d\geq3$ gives only $\lceil125/32\rceil=4$ here (Theorem~4). Their weight-constrained linear program (Section~V, with Algorithm~1 in Appendix~L) supplies only necessary conditions for existence, and it also leaves four. The same table records that no $[[11,3,4]]$ or $[[11,3,5]]$ stabilizer code exists \sourcecite{ref:458e-wei}{WHH+26}; larger distances violate the quantum Singleton bound $n-k\geq2(d-1)$, so $d\geq3$ is equivalent to $d=3$.
+  \item Wei et al.\ bounded the optimal generator weight $W_{\mathrm{opt}}(11,3,3)$ between four and five (Table~II). Weight five is realized by their $[[9,3,3]]$ code with generators of weight five, extended by two qubits carrying single-qubit stabilizers; Appendix~J left optimality at length $11$ undecided. Weight four is the general lower bound for $d\geq3$. Their analytic bound $W_{\mathrm{opt}}(n,k,d)\geq\max\{4,\lceil(11n+k+1)/(4(n-k))\rceil\}$ for $d\geq3$ gives only $\lceil125/32\rceil=4$ here (Theorem~4). Their weight-constrained linear program (Section~V, with Algorithm~1 in Appendix~L) supplies only necessary conditions for existence, and it also leaves four. The same table records that no $[[11,3,4]]$ or $[[11,3,5]]$ stabilizer code exists \sourcecite{ref:458e-wei}{WHH+26}; larger distances violate the quantum Singleton bound $n-k\geq2(d-1)$, so $d\geq3$ is equivalent to $d=3$.
 
   \item The CSS case is excluded. Every CSS $[[n,k,d]]$ code with $k\geq1$ and $d\geq3$ satisfies
 \begin{equation}
@@ -44,7 +44,7 @@ Derived from Table~II of Wei, Han, He, Li, and Liu (Section~VII of arXiv version
 \end{equation}
 where $W(\mathcal S)$ is the least maximum weight over generating sets of the stabilizer group $\mathcal S$ (Theorem~4, proved as Theorem~25 in Appendix~F). By Lemma~24, the bound in Eq.~\eqref{eq:458e-css-bound} applies to all generating sets of a CSS stabilizer group, including mixed ones \sourcecite{ref:458e-wei}{WHH+26}. Since single-qubit Clifford unitaries preserve weight, commutation, and distance, a positive answer requires a stabilizer group that is not equivalent to a CSS group under such unitaries.
 
-  \item Nearby lengths delimit the case $n=11$. For $(k,d)=(3,3)$, Wei et al.\ obtain $W_{\mathrm{opt}}(10,3,3)=5$ (Table~II) and $W_{\mathrm{opt}}(n,3,3)=4$ for all $n\geq15$ (Eq.~(4)); three copies of the $[[5,1,3]]$ code give weight four at $n=15$. Since $W_{\mathrm{opt}}(n,k,d)$ is nonincreasing in $n$ (Theorem~2), the least length admitting an $[[n,3,3]]$ stabilizer code with generators of weight at most four lies between $11$ and $15$. Table~II also leaves $W_{\mathrm{opt}}(12,3,3)$ between four and five \sourcecite{ref:458e-wei}{WHH+26}.
+  \item Nearby lengths delimit the case $n=11$. For $(k,d)=(3,3)$, Wei et al.\ obtain $W_{\mathrm{opt}}(10,3,3)=5$ (Table~II) and $W_{\mathrm{opt}}(n,3,3)=4$ for all $n\geq15$ (Eq.~(4)); three copies of the $[[5,1,3]]$ code give weight four at $n=15$. Since $W_{\mathrm{opt}}(n,k,d)$ is nonincreasing in $n$ (Theorem~2), the least length admitting an $[[n,3,3]]$ stabilizer code with generators of weight at most four was bounded between $11$ and $15$ in that work. Table~II also placed $W_{\mathrm{opt}}(12,3,3)$ between four and five \sourcecite{ref:458e-wei}{WHH+26}.
 
   \item Historical GitHub report (2026-09-24): Yuxuan Zhang (GitHub: yuxuanzhang1995) reported a candidate exclusion of weight-four generators for the eleven-qubit stabilizer-code question. \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/110}{Issue \#110}.
 
@@ -66,7 +66,7 @@ where $W(\mathcal S)$ is the least maximum weight over generating sets of the st
 
 \subsection*{Comment}
 
-The existing weight-five construction attains the lower bound. Thus the minimum possible largest weight in an independent generating set is five. The \href{https://qiqc-op.com/problem/op_ad474bf3083462b6/}{asymptotic distance bound} concerns arbitrary block lengths.
+The existing weight-five construction attains the lower bound. Thus the minimum possible largest weight in an independent generating set is five. By length monotonicity, the first length allowing weight four for three logical qubits at distance three lies between $12$ and $15$. The \href{https://qiqc-op.com/problem/op_ad474bf3083462b6/}{asymptotic distance bound} concerns arbitrary block lengths.
 
 \subsection*{Field}
 

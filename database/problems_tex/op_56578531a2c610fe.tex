@@ -60,7 +60,7 @@ Solved
 
 \subsection*{Source}
 
-Tajima and Takagi explicitly leave a tight channel-by-channel
+Tajima and Takagi left a tight channel-by-channel
 characterization of coherence and work costs for Gibbs-preserving operations
 open \sourcecite{ref:p37-tajima}{TT25}.
 
@@ -78,16 +78,9 @@ open \sourcecite{ref:p37-tajima}{TT25}.
   \sourcecite{ref:p37-faist-berta}{FBB21}.  These results do not determine
   either cost requested above for every Gibbs-preserving channel.
 
-  \item Some Gibbs-preserving channels cannot be implemented exactly by a
-  thermal operation aided by any finite amount of coherence.  For pairwise
-  reversible channels, lower bounds on
-  Eq.~\eqref{eq:p37-coherence-cost} scale as $1/\varepsilon^2$ and are
-  essentially attained by suitable examples
-  \sourcecite{ref:p37-tajima}{TT25}.  This disproves universal finite
-  coherence sufficiency but does not give a tight formula for arbitrary
-  channels.
+  \item Tajima and Takagi \sourcecite{ref:p37-tajima}{TT25} gave examples of Gibbs-preserving channels that require infinite coherence for exact implementation. For pairwise reversible channels with a nonzero obstruction in their bound, the coherence cost is at least of order $1/\varepsilon^2$. Their examples attain this scaling.
 
-  \item The preprint by Zhang \sourcecite{ref:p37-zha26}{Zha26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/206}{issue \#206}) gives separate variational characterizations of coherence and deterministic work. If the first inconsistent joint moment equation has order $k$, the coherence cost grows as $\Theta(\varepsilon^{-2/k})$ as $\varepsilon\to0$ (Section~3). If all orders are consistent, this cost stays bounded.
+  \item The preprint by Zhang \sourcecite{ref:p37-zha26}{Zha26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/206}{issue \#206}) gives separate variational characterizations of coherence and deterministic work. If the first inconsistent joint moment equation has order $k$, the coherence cost grows as $\Theta(\varepsilon^{-2/k})$ as $\varepsilon\to0$ (Section~3). If all orders are consistent, the coherence cost stays bounded as $\varepsilon$ approaches zero through positive values. Exact implementation still requires a separate positivity test.
 \end{itemize}
 
 \subsection*{References}
@@ -121,7 +114,7 @@ open \sourcecite{ref:p37-tajima}{TT25}.
 
 \subsection*{Comment}
 
-Exact finite-clock feasibility requires a separate positivity test. For deterministic work the allowed bath and the point at which the closure is taken matter. With a sharp battery these conventions can give different costs for the same channel.
+The battery is the only nonthermal resource in the work problem. Its initial and final states are prescribed pure energy eigenstates. With a finite bath, a deterministic transition must have zero energy shift. Work then costs zero if a finite thermal operation meets the error tolerance and is infinite otherwise. Allowing an infinite bath with a normal Gibbs state or taking the closure before imposing the battery condition can change the answer \sourcecite{ref:p37-zha26}{Zha26}, Section~4.
 
 \subsection*{Field}
 
