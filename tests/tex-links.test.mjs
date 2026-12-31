@@ -136,7 +136,7 @@ test("non-archive bibliography links preserve their authored labels and targets"
 
 test("arXiv buttons open the revisions printed in maintained bibliography entries", () => {
   for (const [problem, key, id] of [
-    ["op_43d4aca67bd52554", "KG26", "2608.15870v2"],
+    ["op_43d4aca67bd52554", "ABL+26", "2612.35474v1"],
     ["op_0c86d9293aba3b01", "RBR+26", "2508.04777v3"],
   ]) {
     const item = JSON.parse(fs.readFileSync(path.join(root, `database/problems_json/${problem}.json`)));

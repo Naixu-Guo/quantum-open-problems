@@ -35,7 +35,7 @@
     "relatedProblemIds": []
   },
   "title": "Secret key from every Bell-nonlocal behavior",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Cryptography",
     "Quantum Foundations"
@@ -51,7 +51,8 @@
     "Gisin posed the implication from Bell nonlocality to positive secret\n  key specifically for nonsignalling adversaries restricted to individual\n  attacks \\sourcecite{ref:p30-gisin}{Gis09}.",
     "Bell nonlocality is necessary for secrecy in this adversarial model,\n  and explicit nonlocal families admit positive-key protocols.  These results\n  do not prove sufficiency for every behavior that violates\n  Eq.~\\eqref{eq:p30-local-decomposition}\n  \\sourcecite{ref:p30-acin}{AGM06}.",
     "Some nonlocal correlations obtained from noisy two-qubit Werner\n  states have zero key rate for the broad class of standard\n  device-independent protocols that announce measurements before classical\n  postprocessing.  This is not an impossibility theorem for all protocols or\n  for the full individual nonsignalling-adversary model\n  \\sourcecite{ref:p30-farkas}{FBJLA21}.",
-    "Bipartite bound information exists for finite classical sources:\n  there are distributions with zero key rate and positive formation cost.\n  Those sources have no Bell inputs and hence do not settle the implication\n  for Bell-nonlocal behaviors \\sourcecite{ref:p30-pauwels}{PGR26}."
+    "Bipartite bound information exists for finite classical sources:\n  there are distributions with zero key rate and positive formation cost.\n  Those sources have no Bell inputs and hence do not settle the implication\n  for Bell-nonlocal behaviors \\sourcecite{ref:p30-pauwels}{PGR26}.",
+    "Yu-Xuan Zhang reported a counterexample in \\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/193}{issue \\#193} and the \\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/192#issuecomment-7673314178}{earlier discussion} \\sourcecite{ref:299c-z26}{Z26}. Theorems 1 and 2 of Zhang and Chen \\sourcecite{ref:299c-zc26}{ZC26} give binary quantum correlations with CHSH value $2+2q/3$ for $0<q\\leq10^{-6}$. A fixed individual nonsignalling attack gives zero secret key rate even with adaptive private settings and two way public communication."
   ],
   "references": [
     {
@@ -73,7 +74,17 @@
       "key": "PGR26",
       "label": "ref:p30-pauwels",
       "tex": "J. Pauwels, N. Gisin, and R. Renner, ``Bipartite Bound Information Exists,''\n  arXiv:2607.25838 (2026).\\newline\n  \\href{https://doi.org/10.48550/arXiv.2607.25838}{doi:10.48550/arXiv.2607.25838};\n  \\href{https://arxiv.org/abs/2607.25838}{arXiv:2607.25838}."
+    },
+    {
+      "key": "Z26",
+      "label": "ref:299c-z26",
+      "tex": "Yu-Xuan Zhang, ``Bell nonlocality does not imply distillable secret key'' (Zenodo preprint, 2026-12-13). \\href{https://doi.org/10.5281/zenodo.25155795}{doi:10.5281/zenodo.25155795}."
+    },
+    {
+      "key": "ZC26",
+      "label": "ref:299c-zc26",
+      "tex": "Yu-Xuan Zhang and Jing-Ling Chen, ``Bell Nonlocality without Distillable Secret Key'' (Zenodo preprint v3, 2026-12-16). \\href{https://doi.org/10.5281/zenodo.25298869}{doi:10.5281/zenodo.25298869}."
     }
   ],
-  "comment": "The unresolved implication concerns unrestricted protocols at the behavior\nlevel under arbitrary individual nonsignalling extensions.  Impossibility\nfor a standard protocol class and zero-key classical sources are strictly\nnarrower statements."
+  "comment": "The answer is negative. In the preprint \\sourcecite{ref:299c-zc26}{ZC26}, for every accepted public transcript, Eve's guessing probability is at least the square of the probability that Alice and Bob agree. As agreement tends to certainty, Eve can therefore predict the key with probability tending to one."
 }

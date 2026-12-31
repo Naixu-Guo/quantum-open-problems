@@ -22,7 +22,7 @@ the associated progress history.
 
 ## Sources required for new reports
 
-Except for the scoped catalog exception documented below, every new report of
+Except for the scoped catalog entries documented below, every new report of
 a resolution, partial result, computational finding, or new research claim in
 a correction or follow-up must include an archival link to
 the manuscript or paper reporting that result. An eligible source is:
@@ -55,7 +55,7 @@ to document an eligible preprint.
 The form lists supported sources. The shared source parser in
 [progress-sources.mjs](../shared/progress-sources.mjs) supplies the same URL
 rules to the browser, service, and catalog archival checks. The catalog-only
-exception below does not change that parser or the public intake rules. A paper
+exceptions below do not change that parser or the public intake rules. A paper
 without a DOI may use a supported stable publisher record. If its archival repository is not
 supported yet, request source support with the record link through the
 source-support route; the request does not itself submit new research progress.
@@ -83,9 +83,18 @@ results and their relevance while retaining the peer-review qualification
 and all three Unsolved designations. It does not make the PDF an archival
 source, certify its arguments, or assign another paper's DOI to it.
 
+[PR #232](https://github.com/Naixu-Guo/quantum-open-problems/pull/232)
+proposes a second exception for the [PDF of Anthropic Note 000220](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000220-quantum-entropy-new-inequality/quantum-entropy-new-inequality.pdf),
+released on 22 December 2026. It applies only to the progress entry on
+[the quantum Zhang–Yeung inequality](https://qiqc-op.com/problem/op_42d3766b44e3a89b/).
+The manuscript proves an inequality with 24 auxiliary systems and a penalty
+term. The unrestricted four-party question remains Unsolved. The entry uses
+the PDF at its release commit because no separate archival identifier has
+been verified for this manuscript.
+
 The [exception inventory](audits/catalog-source-exceptions.json) records the
 exact source URL, provenance URL, manuscript date, retrieval date, PDF SHA-256,
-reason, and the three problem IDs. Each permitted entry is bound to SHA-256
+reason, and the affected problem IDs. Each permitted entry is bound to SHA-256
 hashes of its progress text and the text of all its cited bibliography entries,
 in catalog order, after trimming and collapsing whitespace. A new claim,
 different problem, altered citation, or changed URL does not inherit the exception.
@@ -93,10 +102,10 @@ The check also rejects stale inventory entries, including when the corresponding
 catalog record is unchanged relative to the PR base.
 
 The PDF fingerprint identifies the retrieved version; CI does not download
-the mutable author URL or verify that its current bytes still match. A later
+the linked PDF or verify that its current bytes still match. A later
 document version requires a fresh provenance check and a reviewed inventory
 update. When an archival copy becomes available, cite it and retire the exception.
-Changes to this exception follow the ordinary code-owner review and merge
+Changes to these exceptions follow the ordinary code-owner review and merge
 process. There is no domain-wide allowlist or automatic exception for other
 author-hosted documents, and public submissions still require archival links.
 

@@ -22,22 +22,22 @@ Equation~\eqref{eq:eff5-1} asks for exact finite convex membership, with no effi
 
 \subsection*{Status}
 
-Unsolved
+Solved
 
 \subsection*{Source}
 
-This precise formulation is editor wording based on the unresolved direction and limitations documented in the cited primary literature \sourcecite{ref:eff5-bakshi26}{Bakshi26}; it is not presented as a verbatim conjecture of those authors.
+Section~4 of \sourcecite{ref:eff5-bakshi26}{Bakshi26} proposed extending exact PEPS mixtures beyond the separable regime. The question here asks for the stronger guarantee at every fixed positive temperature.
 
 \subsection*{Progress}
 
 \begin{itemize}
-  \item Provenance: an explicit direction, with a stronger formulation here. Section 4 of \sourcecite{ref:eff5-bakshi26}{Bakshi26} proposes exact constant-bond PEPS mixtures in temperature ranges extending beyond separability and discusses the challenge at lower temperatures. The all-finite-temperature universal statement above is a precise, stronger research formulation of that direction. It should not be attributed to the authors as an established conjecture.
+  \item At sufficiently high temperature, separability gives bond dimension one. This follows from the bounded-degree result \sourcecite{ref:eff5-bakshi24}{Bakshi24} and its extension to weighted long-range interactions \sourcecite{ref:eff5-putterman26}{Putterman26}.
 
-  \item A more conservative research objective is to establish a nontrivial uniform temperature range beyond the known separable regime, before attempting the universal statement.
+  \item Bakshi et al. \sourcecite{ref:eff5-bakshi26}{Bakshi26} asked how far the temperature range for constant bond dimension extends beyond the separable regime. This narrower question is distinct from the universal claim in Eq.~\eqref{eq:eff5-1}.
 
-  \item Established regimes and latest counterchecks. At sufficiently high temperature, separability already gives bond dimension one. The bounded-degree result \sourcecite{ref:eff5-bakshi24}{Bakshi24} and the July 2026 weighted long-range extension \sourcecite{ref:eff5-putterman26}{Putterman26} therefore exclude “existence of some high-temperature constant-bond representation” as an open problem.
+  \item In one dimension, exact constant-bond mixtures were established \sourcecite{ref:eff5-bakshi26}{Bakshi26}. Older higher-dimensional approximation results, including \sourcecite{ref:eff5-molnr15}{Molnr15}, allow bond dimension to depend on system size and approximation accuracy. They do not settle the exact uniform statement above.
 
-  \item In one dimension, exact constant-bond mixtures are now established \sourcecite{ref:eff5-bakshi26}{Bakshi26}. Older higher-dimensional approximation results, including \sourcecite{ref:eff5-molnr15}{Molnr15}, allow bond dimension to depend on system size and approximation accuracy. They do not settle the exact uniform statement above.
+  \item Theorem 1 of Zhang \sourcecite{ref:eff5-zha26}{Zha26} (\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/200}{issue \#200}) gives rectangular regions of the square lattice at one fixed positive temperature for which the logarithm of the Schmidt number across a vertical cut, divided by its length, is unbounded. Both the interaction range and the local strength are bounded by three.
 \end{itemize}
 
 \subsection*{References}
@@ -55,13 +55,14 @@ This precise formulation is editor wording based on the unresolved direction and
 
   \item[\textup{[Molnr15]}]\label{ref:eff5-molnr15}
   András Molnár, Norbert Schuch, Frank Verstraete, and J. Ignacio Cirac, \emph{Approximating Gibbs states of local Hamiltonians efficiently with PEPS}. \href{https://arxiv.org/abs/1406.2973}{arXiv:1406.2973}; \href{https://doi.org/10.1103/PhysRevB.91.045138}{Physical Review B 91, 045138 (2015)}. Use: higher-dimensional approximate representations with size/accuracy-dependent bond dimension.
+
+  \item[\textup{[Zha26]}]\label{ref:eff5-zha26}
+  Yuxuan Zhang, ``Unbounded bond dimension in exact PEPS mixtures at fixed temperature'' (Zenodo preprint v1.1, 2026-12-14). \href{https://doi.org/10.5281/zenodo.25247001}{doi:10.5281/zenodo.25247001}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-This remains an open research direction with qualified provenance: the literature directly supports the direction, while the universal all-temperature quantifier is a deliberate formulation used here. Neither a general theorem nor a counterexample is known for the displayed formulation.
-
-A rigorous negative answer could take the form of a fixed-$\beta$ sequence of normalized two-dimensional local Hamiltonians for which the required exact PEPS-mixture bond dimension diverges with system size.
+The answer is negative. Across a cut of length $h$, every mixture with PEPS bond dimension $\chi$ has Schmidt number at most $\chi^h$. The counterexample concerns exact representations.
 
 \subsection*{Field}
 

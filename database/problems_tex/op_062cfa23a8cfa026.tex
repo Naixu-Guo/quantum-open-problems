@@ -1,0 +1,62 @@
+% Problem record op_062cfa23a8cfa026. This TeX file is derived from
+% database/problems_json/op_062cfa23a8cfa026.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{Distance advantage from a sublinear number of shared Bell pairs}
+\label{sec:op_062cfa23a8cfa026}
+
+\paragraph{Problem.}
+Can a sublinear number of shared Bell pairs strictly increase the optimal asymptotic relative distance of qubit stabilizer codes at some fixed positive transmission rate?
+
+To send $k$ logical qubits using $n$ transmitted qubits, the sender and receiver initially share $c$ maximally entangled qubit pairs. The sender applies a Clifford unitary to the logical qubits, the sender’s halves of the pairs and $n-k-c\ge0$ auxiliary qubits initialized to $\ket{0}$. A Clifford unitary maps Pauli operators to Pauli operators by conjugation. The sender transmits all $n$ outputs. The receiver’s $c$ qubits are noiseless and the recovery may consume the shared entanglement.
+
+The distance $d$ is the smallest number of transmitted qubits whose erasure at some set of known positions prevents exact recovery. The recovery may use all surviving outputs, the erasure locations and the receiver’s halves of the pairs. It must restore the logical state including its correlations with any reference.
+
+For $0<R<1$, consider sequences with parameters $n_j,k_j,c_j,d_j$ indexed by $j$ such that $n_j\to\infty$ and $\liminf_{j\to\infty}k_j/n_j\ge R$. Let $\delta_{\mathrm{sub}}(R)$ be the supremum of $\liminf_{j\to\infty} d_j/n_j$ over these sequences with $c_j/n_j\to0$. Define $\delta_0(R)$ by requiring $c_j=0$ for every $j$.
+
+The target is $\delta_{\mathrm{sub}}(R)>\delta_0(R)$ for at least one such $R$.
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+Grassl's examples in \sourcecite{ref:062cfa23-grassl}{Gra21} show how a single shared pair can increase relative distance when sending one logical qubit. This question asks whether any such advantage survives at positive transmission rate when the number of shared pairs may grow sublinearly.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Grassl encodes the two bits of a teleportation outcome with a binary linear code. Repeating the length-three code $\ell$ times gives $n=3\ell$, $k=c=1$ and $d=2\ell$. The relative distance is $2/3$, while the transmission rate tends to zero (Figures 4 and 5 and the examples in \sourcecite{ref:062cfa23-grassl}{Gra21}).
+
+  \item Matsumoto and Özbudak construct codes with positive rate and positive relative distance at a prescribed limiting fraction of shared pairs, including zero. For qubits at zero limiting fraction, the rate guarantee in their Theorem 12, equation (29), agrees with one already achieved by ordinary stabilizer codes. Compare \sourcecite{ref:062cfa23-mo}{MO26} with Section 3.2, equation (8), of the preprint \sourcecite{ref:062cfa23-mat}{Mat02}.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[Gra21]}]\label{ref:062cfa23-grassl}
+  M. Grassl, ``Entanglement-assisted quantum communication beating the quantum Singleton bound,'' \emph{Physical Review A} \textbf{103}, L020601 (2021). \href{https://doi.org/10.1103/PhysRevA.103.L020601}{doi:10.1103/PhysRevA.103.L020601}. \href{https://arxiv.org/abs/2007.01249v1}{arXiv:2007.01249v1}.
+
+  \item[\textup{[MO26]}]\label{ref:062cfa23-mo}
+  R. Matsumoto and F. Özbudak, ``Asymptotically good construction of EAQECC with controlled amount of entanglement,'' arXiv preprint (2026). \href{https://arxiv.org/abs/2611.35348v1}{arXiv:2611.35348v1}.
+
+  \item[\textup{[Mat02]}]\label{ref:062cfa23-mat}
+  R. Matsumoto, ``Improvement of Ashikhmin--Litsyn--Tsfasman bound for quantum codes,'' \emph{IEEE Transactions on Information Theory} \textbf{48}(7), 2122--2124 (2002). \href{https://doi.org/10.1109/TIT.2002.1013156}{doi:10.1109/TIT.2002.1013156}. Section 3.2 of \href{https://arxiv.org/abs/quant-ph/0107129v3}{arXiv:quant-ph/0107129v3}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+The receiver's halves are protected from erasure. Counting them as extra transmitted qubits would expose them to new erasure patterns and could lower the distance. To rule out a gain one must match the assisted optimum at every fixed positive rate, including when $c$ grows without bound but $c/n$ tends to zero.
+
+\subsection*{Field}
+
+Quantum Error Correction; Quantum Information Theory
+
+\subsection*{Topic}
+
+Quantum coding theory; Entanglement-assisted communication
+
+\subsection*{ID}
+
+\texttt{op\_062cfa23a8cfa026}

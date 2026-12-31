@@ -1,0 +1,71 @@
+% Problem record op_61064b181571b5e3. This TeX file is derived from
+% database/problems_json/op_61064b181571b5e3.json by scripts/sync-tex.mjs; edit the JSON record
+% and rerun the script rather than editing this file.
+\section{The depolarizing threshold of the square toric code}
+\label{sec:op_61064b181571b5e3}
+
+\paragraph{Problem.}
+Consider maximum likelihood decoding of the square toric code under independent depolarizing noise with perfect syndrome measurements.
+
+For each integer $L\geq 3$, take an $L\times L$ square lattice with periodic boundaries and put one qubit on each edge. The stabilizer generators are products of Pauli $X$ on the edges incident to each vertex and products of Pauli $Z$ on the edges bounding each face. Their common $+1$ eigenspace encodes two qubits.
+
+Fix the error probability $p\in[0,3/4]$. Each qubit independently undergoes the identity with probability $1-p$ or one of the Pauli operators $X$, $Y$, $Z$ with probability $p/3$ each. The syndrome is the list of signs obtained by measuring the generators perfectly.
+
+Two Pauli errors are in the same class if they differ by a product of the generators, up to phase. Given the syndrome, the decoder chooses a class with the largest conditional probability, summing the probabilities of all errors in each class. It fails if the actual error belongs to a different class.
+
+Write $P_L(p)$ for this failure probability and define the threshold by
+\begin{equation}
+  p_{\mathrm{ML}}:=\sup\{p\in[0,3/4]:\lim_{L\to\infty}P_L(p)=0\}.
+  \label{eq:61064b18-threshold}
+\end{equation}
+
+For $0<x<1$, let $h_2(x):=-x\log_2 x-(1-x)\log_2(1-x)$ be the binary entropy in bits, with endpoint values defined by continuity. The hashing point $p_{\mathrm h}$ is the unique solution in $(0,3/4)$ of
+\begin{equation}
+  h_2(p_{\mathrm h})+p_{\mathrm h}\log_2 3=1.
+  \label{eq:61064b18-hashing}
+\end{equation}
+
+Does the decoding threshold $p_{\mathrm{ML}}$ equal the hashing point $p_{\mathrm h}$?
+
+\subsection*{Status}
+
+Unsolved
+
+\subsection*{Source}
+
+The \href{https://pubphys.com/problems/qi-fault-tolerance-noise-surface-code-hashing-bound}{PubPhys problem on the toric code} explicitly asks whether the threshold equals the hashing point. The comparison comes from the statistical mechanics analysis of Bombín and coauthors \sourcecite{ref:61064b18-bombin}{BAOKM12}.
+
+\subsection*{Progress}
+
+\begin{itemize}
+  \item Bombín and coauthors express the probability weights of competing error classes in terms of a disordered eight-vertex model. Their simulations give a threshold estimate of $0.189\pm0.003$, consistent with the duality prediction $p_{\mathrm h}\approx0.18929$ \sourcecite{ref:61064b18-bombin}{BAOKM12}, Sections~IV--VI.
+
+  \item Ohzeki obtains estimates of $0.18929$, $0.18886$, and $0.18852$ by applying duality to different finite clusters. These are the entries for depolarizing noise with zero loss in Table~II of \sourcecite{ref:61064b18-ohzeki}{Ohz12}. The table gives no bound on the error of the cluster approximation.
+\end{itemize}
+
+\subsection*{References}
+
+\begin{enumerate}[label={},leftmargin=4.8em,labelsep=0.5em]
+  \footnotesize
+  \item[\textup{[BAOKM12]}]\label{ref:61064b18-bombin}
+  H. Bombín, R. S. Andrist, M. Ohzeki, H. G. Katzgraber, and M. A. Martin-Delgado, ``Strong Resilience of Topological Codes to Depolarization,'' \emph{Physical Review X} \textbf{2}, 021004 (2012). \href{https://doi.org/10.1103/PhysRevX.2.021004}{doi:10.1103/PhysRevX.2.021004}. \href{https://arxiv.org/abs/1202.1852}{arXiv:1202.1852}.
+
+  \item[\textup{[Ohz12]}]\label{ref:61064b18-ohzeki}
+  M. Ohzeki, ``Error threshold estimates for surface code with loss of qubits,'' \emph{Physical Review A} \textbf{85}, 060301(R) (2012). \href{https://doi.org/10.1103/PhysRevA.85.060301}{doi:10.1103/PhysRevA.85.060301}. \href{https://arxiv.org/abs/1202.2593}{arXiv:1202.2593}.
+\end{enumerate}
+
+\subsection*{Comment}
+
+An arbitrarily small strict separation in either direction would settle the question. The \href{https://qiqc-op.com/problem/op_4830398d0c2feb5f/}{Pauli hashing rate problem} allows the code family to vary. Here the family is fixed and its two logical qubits give a rate that tends to zero.
+
+\subsection*{Field}
+
+Quantum Error Correction
+
+\subsection*{Topic}
+
+Quantum coding theory; Decoding algorithms
+
+\subsection*{ID}
+
+\texttt{op\_61064b181571b5e3}

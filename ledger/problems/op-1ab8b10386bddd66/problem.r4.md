@@ -1,0 +1,56 @@
+---
+id: "01M22MXHAJ50EYBHXWXX635JQK"
+type: "Problem"
+schemaVersion: "1.0"
+revision: 4
+createdBy: "01M1VDQX7KEACQQ8KY2HZ5DTFK"
+createdAt: "2026-12-23T08:13:56.914Z"
+role: "primary"
+parentProblemId: null
+parentClauseId: null
+origin: "derived"
+posed: null
+areaIds: ["quantum-information-theory"]
+topicIds: ["quantum-source-coding","channel-simulation"]
+keywords: []
+difficulty: "unrated"
+verificationCost: "unrated"
+relatedProblemIds: ["01M208AZBKSZTSQ6KS8YV38RFK"]
+title: "Visible quantum compression with free shared randomness at the Holevo rate"
+aliases: ["op-1ab8b10386bddd66","op_1ab8b10386bddd66","01M22MXHAJ50EYBHXWXX635JQK"]
+authoredCatalog: {"status":"Solved","sourcePath":"database/problems_json/op_1ab8b10386bddd66.json","record":{"schema":"qiqcop-zoo/record/3","id":"op_1ab8b10386bddd66","ulid":"01M22MXHAJ50EYBHXWXX635JQK","aliases":["op_1ab8b10386bddd66","01M22MXHAJ50EYBHXWXX635JQK","op-1ab8b10386bddd66"],"metadata":{"type":"Problem","schemaVersion":"1.0","revision":1,"createdBy":"01M1Q787QRVXGPCXG6KEQTF7N1","createdAt":"2026-09-09T08:35:27.186Z","role":"primary","parentProblemId":null,"parentClauseId":null,"origin":"derived","posed":null,"areaIds":["quantum-information-theory"],"topicIds":["quantum-source-coding","channel-simulation"],"keywords":[],"difficulty":"unrated","verificationCost":"unrated","relatedProblemIds":["01M208AZBKSZTSQ6KS8YV38RFK"]},"title":"Visible quantum compression with free shared randomness at the Holevo rate","status":"Solved","fields":["Quantum Information Theory"],"topics":["Quantum source coding","Channel simulation"],"statement":"Does free shared classical randomness make the Holevo information achievable for visible compression of every finite mixed-state ensemble? Let $p$ be a probability distribution with full support on a finite alphabet $\\mathcal X$, and let $W_x$ be density operators on a finite-dimensional system $B$. Alice knows the independent and identically distributed label sequence $x^n$, with probability $p^n(x^n)$; the target is $W_{x^n}:=\\bigotimes_{t=1}^nW_{x_t}$. Alice and Bob share a finite random variable $S_n$, independent of $x^n$, with arbitrary distribution $q_n$ and no bound on its size. For each seed $s$, Alice prepares a density operator $\\tau_{x^n,s}$ on a quantum message system $M_n$ and sends it through a noiseless quantum channel. Bob applies a completely positive trace-preserving map $\\mathcal D_{n,s}:\\mathcal L(M_n)\\to\\mathcal L(B^{\\otimes n})$. No initially shared entanglement or additional communication is available. The reproduced state and block error are\n\\begin{equation}\n \\widehat W_{x^n}:=\\sum_s q_n(s)\\mathcal D_{n,s}(\\tau_{x^n,s}),\\qquad\n \\varepsilon_n:=\\frac12\\sum_{x^n}p^n(x^n)\\|W_{x^n}-\\widehat W_{x^n}\\|_1.\n \\label{eq:h15-error}\n\\end{equation}\nThus the shared seed is averaged before taking the trace norm in Eq.~\\eqref{eq:h15-error}. Define the rate, in qubits per signal, and the ensemble Holevo information by\n\\begin{equation}\n R_{\\mathrm{vis},q,\\mathrm{cr}}(p,W):=\\inf_{\\{\\text{codes}:\\varepsilon_n\\to0\\}}\\limsup_{n\\to\\infty}\\frac1n\\log_2\\dim M_n,\n \\qquad\n \\chi(p,W):=S\\!\\left(\\sum_xp_xW_x\\right)-\\sum_xp_xS(W_x),\n \\label{eq:h15-rate}\n\\end{equation}\nwhere $S$ is the von Neumann entropy in bits. Is $R_{\\mathrm{vis},q,\\mathrm{cr}}(p,W)=\\chi(p,W)$ in Eq.~\\eqref{eq:h15-rate} for every ensemble, or is there a finite ensemble with a strict gap?","source":"This is the free-randomness communication-rate part of Winter's Conjecture~23, p.~11, with the visible quantum model defined in Eqs.~(15)--(16) of \\sourcecite{ref:h15-winter}{Win02}. The original conjecture additionally specifies a shared-randomness rate of $\\sum_xp_xS(W_x)$; the present question leaves that resource unrestricted and is consequently weaker.","progress":["The converse $R_{\\mathrm{vis},q,\\mathrm{cr}}(p,W)\\ge\\chi(p,W)$ follows from Holevo information and data processing, consistent with Winter's quantum lower bounds \\sourcecite{ref:h15-winter}{Win02}, Theorems~20--21. For the shared-randomness model specifically, independence of $S_n$ and the labels gives $I(X^n;M_nS_n)=I(X^n;M_n\\mid S_n)\\le\\log_2\\dim M_n$; vanishing block error and entropy continuity then yield the claimed asymptotic converse.","For the analogous protocol with a classical message, Nator and Pereg's Corollary~3 gives\n\\begin{equation}\n R_{\\mathrm{vis},c,\\mathrm{cr}}(p,W)=\\min_{P(u\\mid x),\\theta_u:\\,W_x=\\sum_uP(u\\mid x)\\theta_u}I(X;U),\n \\label{eq:h15-classical}\n\\end{equation}\nwhere $\\theta_u$ are density operators, $P_{XU}(x,u)=p_xP(u\\mid x)$, and one may take $|\\mathcal U|\\le |\\mathcal X|^2(\\dim B)^2+1$. Their joint-state trace-norm criterion, Eqs.~(3)--(4), equals Eq.~\\eqref{eq:h15-error} by the trace norm of block-diagonal operators \\sourcecite{ref:h15-nator}{NP24}. A classical message can be encoded in orthogonal quantum states, so Eq.~\\eqref{eq:h15-classical} is an upper bound on the quantum rate. For commuting $W_x$, this value is $\\chi(p,W)$, settling that subclass.","Without shared randomness, Hayashi's main theorem, Eq.~(8), identifies the visible qubit rate with $E_P^\\infty(\\omega_{XB})$, where $\\omega_{XB}=\\sum_xp_x|x\\rangle\\langle x|\\otimes W_x$, $E_P$ is the minimum entropy across a bipartition of a purification, and $E_P^\\infty(\\omega):=\\lim_{n\\to\\infty}E_P(\\omega^{\\otimes n})/n$. Ignoring shared randomness therefore gives the upper bound $R_{\\mathrm{vis},q,\\mathrm{cr}}\\le E_P^\\infty(\\omega_{XB})$. For pure signal states, Eq.~(10) gives $E_P^\\infty(\\omega_{XB})=S(\\sum_xp_xW_x)=\\chi(p,W)$, so that subclass is also settled \\sourcecite{ref:h15-hayashi}{Hay06}.","Theorem 1 of Zhang \\sourcecite{ref:h15-zha26}{Zha26} (\\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/207}{issue \\#207}) gives a uniform ensemble of $510$ four-qubit states with Holevo information one bit. Its visible compression rate is at least $(2/3)\\log_2(170/53)$ qubits per signal, even with unrestricted shared classical randomness."],"references":[{"key":"Win02","label":"ref:h15-winter","tex":"A. Winter, ``Compression of Sources of Probability Distributions and Density Operators,'' arXiv preprint (2002). \\href{https://arxiv.org/abs/quant-ph/0208131}{arXiv:quant-ph/0208131}."},{"key":"NP24","label":"ref:h15-nator","tex":"H. Nator and U. Pereg, ``Coordination Capacity for Classical-Quantum Correlations,'' in \\emph{2024 IEEE Information Theory Workshop (ITW)} (2024). \\href{https://doi.org/10.1109/ITW61385.2024.10807032}{doi:10.1109/ITW61385.2024.10807032}; \\href{https://arxiv.org/abs/2404.18297}{arXiv:2404.18297}."},{"key":"Hay06","label":"ref:h15-hayashi","tex":"M. Hayashi, ``Optimal Visible Compression Rate for Mixed States Is Determined by Entanglement of Purification,'' \\emph{Physical Review A} \\textbf{73}, 060301(R) (2006). \\href{https://doi.org/10.1103/PhysRevA.73.060301}{doi:10.1103/PhysRevA.73.060301}; \\href{https://arxiv.org/abs/quant-ph/0511267}{arXiv:quant-ph/0511267}."},{"key":"Zha26","label":"ref:h15-zha26","tex":"Yuxuan Zhang, ``A fixed-source gap above the Holevo rate for visible quantum compression'' (Zenodo preprint v1.1, 2026-12-14). \\href{https://doi.org/10.5281/zenodo.25247672}{doi:10.5281/zenodo.25247672}."}],"comment":"The lower bound exceeds one, disproving universal achievability at the Holevo rate. The ensemble stays fixed as the block length grows, and the decoder may act collectively."}}
+---
+## Source
+
+This is the free-randomness communication-rate part of Winter’s Conjecture 23, p. 11, with the visible quantum model defined in Eqs. (15)–(16) of [Win02](https://arxiv.org/abs/quant-ph/0208131). The original conjecture additionally specifies a shared-randomness rate of $\sum_xp_xS(W_x)$; the present question leaves that resource unrestricted and is consequently weaker.
+
+## Progress
+
+The converse $R_{\mathrm{vis},q,\mathrm{cr}}(p,W)\ge\chi(p,W)$ follows from Holevo information and data processing, consistent with Winter’s quantum lower bounds [Win02](https://arxiv.org/abs/quant-ph/0208131), Theorems 20–21. For the shared-randomness model specifically, independence of $S_n$ and the labels gives $I(X^n;M_nS_n)=I(X^n;M_n\mid S_n)\le\log_2\dim M_n$; vanishing block error and entropy continuity then yield the claimed asymptotic converse.
+
+For the analogous protocol with a classical message, Nator and Pereg’s Corollary 3 gives
+
+$$
+R_{\mathrm{vis},c,\mathrm{cr}}(p,W)=\min_{P(u\mid x),\theta_u:\,W_x=\sum_uP(u\mid x)\theta_u}I(X;U),
+\tag{3}
+$$
+
+where $\theta_u$ are density operators, $P_{XU}(x,u)=p_xP(u\mid x)$, and one may take $|\mathcal U|\le |\mathcal X|^2(\dim B)^2+1$. Their joint-state trace-norm criterion, Eqs. (3)–(4), equals Eq. (1) by the trace norm of block-diagonal operators [NP24](https://doi.org/10.1109/ITW61385.2024.10807032). A classical message can be encoded in orthogonal quantum states, so Eq. (3) is an upper bound on the quantum rate. For commuting $W_x$, this value is $\chi(p,W)$, settling that subclass.
+
+Without shared randomness, Hayashi’s main theorem, Eq. (8), identifies the visible qubit rate with $E_P^\infty(\omega_{XB})$, where $\omega_{XB}=\sum_xp_x|x\rangle\langle x|\otimes W_x$, $E_P$ is the minimum entropy across a bipartition of a purification, and $E_P^\infty(\omega):=\lim_{n\to\infty}E_P(\omega^{\otimes n})/n$. Ignoring shared randomness therefore gives the upper bound $R_{\mathrm{vis},q,\mathrm{cr}}\le E_P^\infty(\omega_{XB})$. For pure signal states, Eq. (10) gives $E_P^\infty(\omega_{XB})=S(\sum_xp_xW_x)=\chi(p,W)$, so that subclass is also settled [Hay06](https://doi.org/10.1103/PhysRevA.73.060301).
+
+Theorem 1 of Zhang [Zha26](https://doi.org/10.5281/zenodo.25247672) ([issue #207](https://github.com/Naixu-Guo/quantum-open-problems/issues/207)) gives a uniform ensemble of $510$ four-qubit states with Holevo information one bit. Its visible compression rate is at least $(2/3)\log_2(170/53)$ qubits per signal, even with unrestricted shared classical randomness.
+
+## Comment
+
+The lower bound exceeds one, disproving universal achievability at the Holevo rate. The ensemble stays fixed as the block length grows, and the decoder may act collectively.
+
+## References
+
+**Win02** A. Winter, “Compression of Sources of Probability Distributions and Density Operators,” arXiv preprint (2002). [arXiv:quant-ph/0208131](https://arxiv.org/abs/quant-ph/0208131).
+
+**NP24** H. Nator and U. Pereg, “Coordination Capacity for Classical-Quantum Correlations,” in *2024 IEEE Information Theory Workshop (ITW)* (2024). [doi:10.1109/ITW61385.2024.10807032](https://doi.org/10.1109/ITW61385.2024.10807032); [arXiv:2404.18297](https://arxiv.org/abs/2404.18297).
+
+**Hay06** M. Hayashi, “Optimal Visible Compression Rate for Mixed States Is Determined by Entanglement of Purification,” *Physical Review A* **73**, 060301(R) (2006). [doi:10.1103/PhysRevA.73.060301](https://doi.org/10.1103/PhysRevA.73.060301); [arXiv:quant-ph/0511267](https://arxiv.org/abs/quant-ph/0511267).
+
+**Zha26** Yuxuan Zhang, “A fixed-source gap above the Holevo rate for visible quantum compression” (Zenodo preprint v1.1, 2026-12-14). [doi:10.5281/zenodo.25247672](https://doi.org/10.5281/zenodo.25247672).

@@ -14,14 +14,15 @@ Let $\mathcal U_8$ be the fixed protocols built from stabilizer ancillas, Cliffo
 \label{eq:bc61-1}
 \end{equation}
 
-Acceptance may be zero on stabilizer inputs, and no magic catalyst is allowed. For a pure-state Bloch vector $(x,y,z)$, define $p_8^*(\psi)=\sup_{\Lambda\in\mathcal U_8}p_\Lambda(\psi)$ and $m_3(\psi)=(1-x^6-y^6-z^6)/2$. The proposed optimum is
+Acceptance may be zero on stabilizer inputs, and no magic catalyst is allowed. For a pure-state Bloch vector $(x,y,z)$, define $p_8^*(\psi)=\sup_{\Lambda\in\mathcal U_8}p_\Lambda(\psi)$ and $m_3(\psi)=(1-x^6-y^6-z^6)/2$. The original candidate for the optimum was
 
 \begin{equation}
 p_8^*(\psi)=\frac23m_3(\psi)
 \label{eq:bc61-2}
 \end{equation}
 
-Does Eq.~\eqref{eq:bc61-2} hold for every pure qubit $\psi$, with the target state fixed by Eq.~\eqref{eq:bc61-1}?
+The target is the exact value of $p_8^*(\psi)$ for every pure input $\psi$.
+Equation~\eqref{eq:bc61-2} has been ruled out for nonstabilizer inputs.
 
 \subsection*{Status}
 
@@ -29,23 +30,23 @@ Unsolved
 
 \subsection*{Source}
 
-The question is explicitly posed or retained as open in the cited primary literature \sourcecite{ref:bc61-rizzo26}{Rizzo26}.  The statement is rewritten here to make its hypotheses and success criterion self-contained.
+Rizzo and Leone left the optimal success probability for eight copies open
+\sourcecite{ref:bc61-rizzo26}{Rizzo26}. The success probability is optimized over protocols that work for every pure qubit input.
 
 \subsection*{Progress}
 
 \begin{itemize}
-  \item Rizzo and Leone establish
+  \item Rizzo and Leone established
 
 \begin{equation}
 \frac23m_3(\psi)\leq p_8^*(\psi)\leq\frac76m_3(\psi)
 \label{eq:bc61-3}
 \end{equation}
 
-and explicitly leave eight-copy optimality open \sourcecite{ref:bc61-rizzo26}{Rizzo26}. Equality with the lower bound is a candidate, not a published theorem or asserted consensus conjecture.
+and left the tightness of the lower bound open
+\sourcecite{ref:bc61-rizzo26}{Rizzo26}.
 
-The displayed definitions, constraints, and target bounds are recorded in Eqs.~\eqref{eq:bc61-3}.
-
-  \item Status: open in the August 2026 preprint; no subsequent resolution identified.
+  \item In \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/121}{issue \#121}, Yuxuan Zhang gives a fixed protocol with nine accepted branches. Each produces the exact CCZ state, and their probabilities sum to $m_3(\psi)$. Theorem~1 and Corollary~7 of \sourcecite{ref:bc61-zha26}{Zha26} give $m_3(\psi)\leq p_8^*(\psi)\leq \tfrac76 m_3(\psi)$. Since $m_3(\psi)>0$ for every nonstabilizer input, this disproves Eq.~\eqref{eq:bc61-2} for all such inputs.
 \end{itemize}
 
 \subsection*{References}
@@ -59,14 +60,15 @@ The displayed definitions, constraints, and target bounds are recorded in Eqs.~\
   K. Fang and Z.-W. Liu, \emph{One-shot distillation with constant overhead using catalysts}, Nature Communications 17, 6010 (2026); \href{https://arxiv.org/html/2410.14547v3}{arXiv:2410.14547v3}, September 2, 2026. See Definitions 1–2 and Theorem 7.
 
   \item[\textup{[Rizzo26]}]\label{ref:bc61-rizzo26}
-  J. Rizzo and L. Leone, \emph{Universal magic state concentration}, \href{https://arxiv.org/html/2608.13376v1}{arXiv:2608.13376v1}, August 13, 2026. See Theorem 7, Proposition 3, and the intervening optimality discussion.
+  J. Rizzo and L. Leone, \emph{Universal magic state concentration}, \href{https://arxiv.org/abs/2608.13376v1}{arXiv:2608.13376v1}, August 13, 2026. See Theorem 7, Proposition 3, and the intervening optimality discussion.
+
+  \item[\textup{[Zha26]}]\label{ref:bc61-zha26}
+  Yuxuan Zhang, ``Eight-copy universal CCZ concentration beyond the two-thirds candidate optimum'' (Zenodo manuscript collection v1.2, 2026-09-29. \href{https://zenodo.org/records/23032999/files/eight-copy-ccz-concentration.pdf}{Manuscript}). \href{https://doi.org/10.5281/zenodo.23032999}{doi:10.5281/zenodo.23032999}.
 \end{enumerate}
 
 \subsection*{Comment}
 
-This finite-copy question offers a bounded input space, but “universal” is essential: optimizing a circuit for one known input is a different task. Its short history warrants more caution about community prominence than longer-established magic-state problems.
-
-Here stabilizer protocols are built from stabilizer ancillas, Clifford unitaries, Pauli measurements, classical feedforward, and discarding; they are not arbitrary stabilizer-preserving channels \sourcecite{ref:bc61-zurel26}{Zurel26}\sourcecite{ref:bc61-fang26}{Fang26}.
+The bounds coincide at zero for the six stabilizer states. For nonstabilizer inputs, the exact optimum remains open. Any protocol improving the lower bound must still produce the target in Eq.~\eqref{eq:bc61-1} whenever it accepts. The protocol must use only stabilizer operations, without a magic catalyst \sourcecite{ref:bc61-zurel26}{Zurel26}, \sourcecite{ref:bc61-fang26}{Fang26}.
 
 \subsection*{Field}
 

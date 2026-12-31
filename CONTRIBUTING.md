@@ -22,7 +22,7 @@ mathematical symbols, equations, citations, and HTML presentation.
 
 For an existing problem, use [Submit a progress report](https://qiqc-op.com/contribute/progress/).
 Every new research report requires an archival manuscript or paper link.
-Catalog PRs additionally recognize only the exact source exception documented
+Catalog PRs additionally recognize only the exact source exceptions documented
 in the [research progress policy](docs/RESEARCH_PROGRESS_POLICY.md#scoped-catalog-source-exception);
 this does not change the public submission requirement.
 Existing GitHub research-progress reports remain directly linked in affected
@@ -275,8 +275,8 @@ For new progress in catalog PRs, run `npm run check-progress -- --base origin/ma
 before committing. Source links may appear in the progress item or the specific
 reference it cites. Historical entries must match their documented source
 version in the inventory. The check concerns sources, not proof correctness.
-The scoped catalog exception also binds the exact problem, progress text, cited
-references, and source URL; it does not classify author-hosted PDFs as archival.
+Each scoped catalog exception binds the exact problem, progress text, cited
+references, and source URL. Public submissions still require archival links.
 
 ## Required reviews and checks
 

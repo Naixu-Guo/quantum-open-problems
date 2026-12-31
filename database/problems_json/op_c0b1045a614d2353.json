@@ -33,7 +33,7 @@
     "relatedProblemIds": []
   },
   "title": "Delayed-onset additivity violation for minimum output R\\'enyi entropy",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Quantum Information Theory"
   ],
@@ -46,7 +46,8 @@
   "source": "Ruskai explicitly asks whether additivity can hold for all tensor powers\nbelow an integer $m$ and fail at the $m$th power\n\\sourcecite{ref:p57-ruskai}{Rus07}.  Equation~\\eqref{eq:p57-delayed-onset}\nuses the intended delayed-onset formulation $m\\geq3$, excluding the\ntautological one-copy-only condition obtained when $m=2$.",
   "progress": [
     "Derksen and Lovitz construct explicit finite-dimensional\n  self-channel violations\n  $S_{p,\\min}(\\Phi^{\\otimes2})<2S_{p,\\min}(\\Phi)$ for every $p>1$.\n  These examples resolve the literal $m=2$ reading, but fail the required\n  two-copy equality in Eq.~\\eqref{eq:p57-delayed-onset} for every\n  $m\\geq3$ \\sourcecite{ref:p57-derksen-lovitz}{DL26}.",
-    "Hastings disproved minimum-output von Neumann entropy additivity at\n  $p=1$ using finite-dimensional random channels.  The violation is already\n  witnessed at a two-channel tensor product and therefore does not provide a\n  channel that remains additive through every lower nontrivial power in\n  Eq.~\\eqref{eq:p57-delayed-onset}\n  \\sourcecite{ref:p57-hastings}{Has09}."
+    "Hastings disproved minimum-output von Neumann entropy additivity at\n  $p=1$ using finite-dimensional random channels.  The violation is already\n  witnessed at a two-channel tensor product and therefore does not provide a\n  channel that remains additive through every lower nontrivial power in\n  Eq.~\\eqref{eq:p57-delayed-onset}\n  \\sourcecite{ref:p57-hastings}{Has09}.",
+    "Theorem 1 of Zhang \\sourcecite{ref:p57-zha26}{Zha26} (\\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/120}{issue \\#120}) constructs a finite-dimensional channel at order $p=1/1000$ whose minimum output entropy doubles on two copies and is strictly less than three times its one-copy value on three copies."
   ],
   "references": [
     {
@@ -63,7 +64,12 @@
       "key": "Has09",
       "label": "ref:p57-hastings",
       "tex": "M. B. Hastings,\n  ``Superadditivity of Communication Capacity Using Entangled Inputs,''\n  \\emph{Nature Physics} \\textbf{5}, 255--257 (2009).\n  \\href{https://doi.org/10.1038/nphys1224}{doi:10.1038/nphys1224};\n  \\href{https://arxiv.org/abs/0809.3972}{arXiv:0809.3972}."
+    },
+    {
+      "key": "Zha26",
+      "label": "ref:p57-zha26",
+      "tex": "Yuxuan Zhang, ``Additivity of minimum output R\\'enyi entropy can fail first at three copies'' (Zenodo manuscript collection v1.2, 2026-09-29. \\href{https://zenodo.org/records/23032999/files/delayed-onset-additivity.pdf}{Manuscript}). \\href{https://doi.org/10.5281/zenodo.23032999}{doi:10.5281/zenodo.23032999}."
     }
   ],
-  "comment": "No channel is known to satisfy Eq.~\\eqref{eq:p57-delayed-onset}, and no\ngeneral theorem is known that promotes two-copy additivity to additivity of\nall self-tensor powers.  The unresolved issue is therefore the existence or\nimpossibility of a genuinely delayed first violation at some $m\\geq3$."
+  "comment": "The first violation occurs at $m=3$, the earliest order allowed by the question. The same channel is used in every tensor factor."
 }

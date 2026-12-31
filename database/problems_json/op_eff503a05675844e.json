@@ -31,7 +31,7 @@
     "relatedProblemIds": []
   },
   "title": "Exact constant-bond PEPS mixtures for two-dimensional Gibbs states",
-  "status": "Unsolved",
+  "status": "Solved",
   "fields": [
     "Quantum Many-Body Theory"
   ],
@@ -40,12 +40,12 @@
     "Tensor networks"
   ],
   "statement": "Is every fixed-temperature Gibbs state of a bounded finite-range qubit Hamiltonian on the square lattice an exact convex combination of PEPS with system-size-independent bond dimension?\n\nLet $\\Lambda$ be a finite rectangular square lattice and $H=\\sum_Xh_X$ satisfy $\\operatorname{diam}(X)\\leq R$ and $\\max_{v\\in\\Lambda}\\sum_{X\\ni v}\\|h_X\\|\\leq J$. Let $\\mathcal P_\\chi(\\Lambda)$ be the normalized pure PEPS on $\\Lambda$ with bond dimension at most $\\chi$.\n\nFor every fixed $0<\\beta<\\infty$, does a finite $\\chi(\\beta,R,J)$ exist, independent of $|\\Lambda|$ and $H$, such that\n\n\\begin{equation}\n\\frac{e^{-\\beta H}}{\\operatorname{Tr}(e^{-\\beta H})}\n\\in\\operatorname{conv}\\{|\\psi\\rangle\\langle\\psi|:\n\\psi\\in\\mathcal P_{\\chi(\\beta,R,J)}(\\Lambda)\\}?\n\\label{eq:eff5-1}\n\\end{equation}\n\nEquation~\\eqref{eq:eff5-1} asks for exact finite convex membership, with no efficiency requirement.",
-  "source": "This precise formulation is editor wording based on the unresolved direction and limitations documented in the cited primary literature \\sourcecite{ref:eff5-bakshi26}{Bakshi26}; it is not presented as a verbatim conjecture of those authors.",
+  "source": "Section~4 of \\sourcecite{ref:eff5-bakshi26}{Bakshi26} proposed extending exact PEPS mixtures beyond the separable regime. The question here asks for the stronger guarantee at every fixed positive temperature.",
   "progress": [
-    "Provenance: an explicit direction, with a stronger formulation here. Section 4 of \\sourcecite{ref:eff5-bakshi26}{Bakshi26} proposes exact constant-bond PEPS mixtures in temperature ranges extending beyond separability and discusses the challenge at lower temperatures. The all-finite-temperature universal statement above is a precise, stronger research formulation of that direction. It should not be attributed to the authors as an established conjecture.",
-    "A more conservative research objective is to establish a nontrivial uniform temperature range beyond the known separable regime, before attempting the universal statement.",
-    "Established regimes and latest counterchecks. At sufficiently high temperature, separability already gives bond dimension one. The bounded-degree result \\sourcecite{ref:eff5-bakshi24}{Bakshi24} and the July 2026 weighted long-range extension \\sourcecite{ref:eff5-putterman26}{Putterman26} therefore exclude “existence of some high-temperature constant-bond representation” as an open problem.",
-    "In one dimension, exact constant-bond mixtures are now established \\sourcecite{ref:eff5-bakshi26}{Bakshi26}. Older higher-dimensional approximation results, including \\sourcecite{ref:eff5-molnr15}{Molnr15}, allow bond dimension to depend on system size and approximation accuracy. They do not settle the exact uniform statement above."
+    "At sufficiently high temperature, separability gives bond dimension one. This follows from the bounded-degree result \\sourcecite{ref:eff5-bakshi24}{Bakshi24} and its extension to weighted long-range interactions \\sourcecite{ref:eff5-putterman26}{Putterman26}.",
+    "Bakshi et al. \\sourcecite{ref:eff5-bakshi26}{Bakshi26} asked how far the temperature range for constant bond dimension extends beyond the separable regime. This narrower question is distinct from the universal claim in Eq.~\\eqref{eq:eff5-1}.",
+    "In one dimension, exact constant-bond mixtures were established \\sourcecite{ref:eff5-bakshi26}{Bakshi26}. Older higher-dimensional approximation results, including \\sourcecite{ref:eff5-molnr15}{Molnr15}, allow bond dimension to depend on system size and approximation accuracy. They do not settle the exact uniform statement above.",
+    "Theorem 1 of Zhang \\sourcecite{ref:eff5-zha26}{Zha26} (\\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/200}{issue \\#200}) gives rectangular regions of the square lattice at one fixed positive temperature for which the logarithm of the Schmidt number across a vertical cut, divided by its length, is unbounded. Both the interaction range and the local strength are bounded by three."
   ],
   "references": [
     {
@@ -67,8 +67,13 @@
       "key": "Molnr15",
       "label": "ref:eff5-molnr15",
       "tex": "András Molnár, Norbert Schuch, Frank Verstraete, and J. Ignacio Cirac, \\emph{Approximating Gibbs states of local Hamiltonians efficiently with PEPS}. \\href{https://arxiv.org/abs/1406.2973}{arXiv:1406.2973}; \\href{https://doi.org/10.1103/PhysRevB.91.045138}{Physical Review B 91, 045138 (2015)}. Use: higher-dimensional approximate representations with size/accuracy-dependent bond dimension."
+    },
+    {
+      "key": "Zha26",
+      "label": "ref:eff5-zha26",
+      "tex": "Yuxuan Zhang, ``Unbounded bond dimension in exact PEPS mixtures at fixed temperature'' (Zenodo preprint v1.1, 2026-12-14). \\href{https://doi.org/10.5281/zenodo.25247001}{doi:10.5281/zenodo.25247001}."
     }
   ],
-  "comment": "This remains an open research direction with qualified provenance: the literature directly supports the direction, while the universal all-temperature quantifier is a deliberate formulation used here. Neither a general theorem nor a counterexample is known for the displayed formulation.\n\nA rigorous negative answer could take the form of a fixed-$\\beta$ sequence of normalized two-dimensional local Hamiltonians for which the required exact PEPS-mixture bond dimension diverges with system size.",
+  "comment": "The answer is negative. Across a cut of length $h$, every mixture with PEPS bond dimension $\\chi$ has Schmidt number at most $\\chi^h$. The counterexample concerns exact representations.",
   "contributors": []
 }
