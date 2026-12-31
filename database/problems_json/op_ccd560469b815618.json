@@ -45,7 +45,8 @@
     "Collins, Gisin, Linden, Massar, and Popescu introduced the\n  high-dimensional Bell family and the Fourier--phase measurement\n  construction underlying Eq.~\\eqref{eq:p24-cglmp-bases}\n  \\sourcecite{ref:p24-cglmp}{CGLMP02}.",
     "Zohren and Gill explicitly identify optimality of\n  Eq.~\\eqref{eq:p24-cglmp-bases} for the fixed state in\n  Eq.~\\eqref{eq:p24-maximally-entangled-state} as a longstanding conjecture\n  and provide numerical support.  They do not prove it for arbitrary $d$\n  \\sourcecite{ref:p24-zohren-gill}{ZG08}.",
     "For $d=3$, Lang, Vértesi, and Navascués obtained a semidefinite upper\n  bound on the optimum over maximally entangled states that differs from the\n  candidate value by about $10^{-10}$.  This numerical certification is not\n  an exact proof and does not address all dimensions\n  \\sourcecite{ref:p24-lang}{LVN14}.",
-    "Turturean and Bao \\sourcecite{ref:ccd5-tb26}{TB26} and Mishra and Senthilkumar \\sourcecite{ref:ccd5-ms26}{MS26} give proofs for projective measurements. In \\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/197}{issue \\#197}, Yu-Xuan Zhang reports the stronger result for arbitrary measurements with $d$ outcomes. Theorem 1 of the public preprint \\sourcecite{ref:ccd5-z26}{Z26} shows that the Fourier phase bases minimize $B_d$ for every $d\\geq3$ on the prescribed state and that equality forces projective measurements."
+    "Turturean and Bao \\sourcecite{ref:ccd5-tb26}{TB26} and Mishra and Senthilkumar \\sourcecite{ref:ccd5-ms26}{MS26} give proofs for projective measurements. In \\href{https://github.com/Naixu-Guo/quantum-open-problems/issues/197}{issue \\#197}, Yu-Xuan Zhang reports the stronger result for arbitrary measurements with $d$ outcomes. Theorem 1 of the public preprint \\sourcecite{ref:ccd5-z26}{Z26} shows that the Fourier phase bases minimize $B_d$ for every $d\\geq3$ on the prescribed state and that equality forces projective measurements.",
+    "Xiapeng Huang proves a bound for chained Bell inequalities with $N\\geq2$ settings per party and arbitrary $d$-outcome measurements in Theorem~1.1 of \\sourcecite{ref:ccd5-huang-rigidity}{H26a} (\\href{https://doi.org/10.5281/zenodo.25120353}{first version}, \\href{https://github.com/Naixu-Guo/quantum-open-problems/pull/232#issuecomment-8068644538}{GitHub report}). For $N=2$, the cost is exactly $B_d$. Allowing maximally entangled states of any finite Schmidt rank $n$ leaves the minimum unchanged. Equality is possible exactly when $n=dm$ for an integer $m\\geq1$. On the Schmidt supports, every minimizer then uses the projectors from Eq.~\\eqref{eq:p24-cglmp-bases} tensored with $I_m$, up to the symmetry $\\overline{W}\\otimes W$."
   ],
   "references": [
     {
@@ -77,7 +78,17 @@
       "key": "Z26",
       "label": "ref:ccd5-z26",
       "tex": "Yu-Xuan Zhang, ``Optimal CGLMP measurements among general POVMs'' (Zenodo preprint, 2026-12-14). \\href{https://doi.org/10.5281/zenodo.25184997}{doi:10.5281/zenodo.25184997}."
+    },
+    {
+      "key": "H26a",
+      "label": "ref:ccd5-huang-rigidity",
+      "tex": "Xiapeng Huang, ``Optimal measurements and rigidity for chained Bell inequalities on maximally entangled states,'' Theorem~1.1. Zenodo preprint, v3, 23 December 2026. \\href{https://doi.org/10.5281/zenodo.25562778}{doi:10.5281/zenodo.25562778}. \\href{https://github.com/AkihiM/bell-rigidity-lean/tree/8e91430fb1510d697a6ee74c5413941aa0c989e6}{Lean 4 formalization}."
+    },
+    {
+      "key": "H26b",
+      "label": "ref:ccd5-huang-tsirelson",
+      "tex": "Xiapeng Huang, ``Tsirelson bounds and self-testing for the CGLMP and Barrett--Kent--Pironio inequalities,'' Theorem~1.1. Zenodo preprint, v2, 22 December 2026. \\href{https://doi.org/10.5281/zenodo.25504273}{doi:10.5281/zenodo.25504273}. \\href{https://github.com/AkihiM/chained-bell-lean/tree/1c648639d20cc261ad5b6d9ee22bb2b85a8f0ecc}{Lean 4 formalization}."
     }
   ],
-  "comment": "The answer is affirmative for the fixed maximally entangled state. The preprint \\sourcecite{ref:ccd5-z26}{Z26} maximizes $I_d=4-2B_d/(d-1)$. Its common change of basis acts on Alice's transposed effects and Bob's effects. On the physical systems this gives the symmetry $\\overline{W}\\otimes W$ for a unitary $W$. Optimizing over shared states is a separate problem."
+  "comment": "The answer is affirmative for the fixed state in Eq.~\\eqref{eq:p24-maximally-entangled-state}. Zhang \\sourcecite{ref:ccd5-z26}{Z26} maximizes $I_d=4-2B_d/(d-1)$. A common unitary $W$ acting on Alice's transposed effects and Bob's effects corresponds to $\\overline{W}\\otimes W$ on the physical systems.\n\nIf the shared state may also vary, the same Fourier bases attain a strictly smaller value of $B_d$ for every $d\\geq3$. Huang \\sourcecite{ref:ccd5-huang-tsirelson}{H26b}, Theorem~1.1, gives an optimal state with unequal Schmidt coefficients. They form the positive unit eigenvector for the largest eigenvalue of the matrix in Eq.~(1.2) of that paper."
 }
