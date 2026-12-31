@@ -63,55 +63,33 @@ Smolin, which together leave the general Pauli-channel capacity undetermined
     \qquad 0\log_2 0:=0.
     \label{eq:p1-hashing-bound}
   \end{equation}
-  The quantity $1-H(\mathbf p)$ in Eq.~\eqref{eq:p1-hashing-bound} equals
-  $I_c(I/2,\Lambda_{\mathbf p})$, the coherent information at the maximally
-  mixed input (often called the symmetric coherent information), rather than
-  the optimized one-shot coherent information in general
+  Here $1-H(\mathbf p)=I_c(I/2,\Lambda_{\mathbf p})$.  The maximally mixed
+  input need not maximize coherent information
   \sourcecite{ref:p1-bennett}{BDSW96}, \sourcecite{ref:p1-devetak}{Dev05}.
 
-  \item The coherent-information rate in Eq.~\eqref{eq:p1-hashing-bound} is
-  achieved by efficient quantum polar codes for qubit Pauli channels.  The
-  first construction uses preshared entanglement (with zero consumption for
-  sufficiently low noise), while a later construction removes the need for
-  preshared entanglement \sourcecite{ref:p1-renes-2012}{RDR12},
+  \item Renes et al. constructed efficient quantum polar codes that achieve
+  the hashing rate, first with preshared entanglement
+  \sourcecite{ref:p1-renes-2012}{RDR12} and later without it
   \sourcecite{ref:p1-renes-2015}{RSDR15}.
 
-  \item In the depolarizing case, write $p_I=f$ and
-  $p_X=p_Y=p_Z=(1-f)/3$, and let $r:=(1-f)/3$ be the per-Pauli error
-  probability.  Krohn-Grimberghe constructed an explicit rank-two,
-  permutation-symmetric input across $45$ channel uses and certified in exact
-  rational arithmetic that its coherent information is positive at
-  $r=16239/250000=0.064956$.  Monotonicity under channel post-processing
-  therefore gives $\mathcal Q(\Lambda_{\mathbf p})>0$ whenever
-  $f\ge201283/250000=0.805132$.  In particular, throughout
-  $0.805132\le f<0.81071$ the capacity is positive although the hashing
-  expression in Eq.~\eqref{eq:p1-hashing-bound} is negative.  Table~1 of the
-  paper lists the preceding best printed positivity point as $r=0.064657$,
-  obtained by Agarwal et al. through symmetry-reduced coherent-information
-  optimization \sourcecite{ref:p1-agarwal-et-al}{AKL+26}.  The new point is
-  machine-checkable but is not claimed to be the exact capacity threshold
-  \sourcecite{ref:p1-krohn-grimberghe}{KG26}.
-
-  \item For the qubit depolarizing subfamily, numerical optimization over
-  channel extensions parameterized by the Stiefel manifold produces upper
-  bounds on $\mathcal Q(\Lambda_{\mathbf p})$ that strictly improve the
-  previously best flagged-extension bounds over the high-noise interval
-  studied.  The optimized bounds do not meet the known achievable rates, so
-  they narrow the capacity gap without determining the capacity.  The same
-  work also proves that its amortized channel coherent information equals the
-  ordinary one-shot channel coherent information for every channel, ruling
-  out that amortization as a route to a stronger capacity lower bound
+  \item Zhu et al. improved upper bounds on the capacity of the depolarizing
+  channel at high noise by numerically optimizing channel extensions.
+  They also showed that their amortized coherent information equals
+  the one-shot coherent information for every channel
   \sourcecite{ref:p1-zhu-mao-fang-wang}{ZMFW25}.
 
-  \item Kondra et al. obtained an efficiently computable, all-code
-  exponential strong-converse bound for every full-support qubit Pauli
-  channel.  For the depolarizing convention above, with total error
-  $\delta:=1-f$, their bound reduces to
-  $\mathcal Q(\Lambda_{\mathbf p})\le\max\{1-4\delta,0\}$; it is stricter
-  than the regularized channel Rains bound for $\delta\gtrsim0.15642$ and
-  vanishes at the antidegradability threshold $\delta=1/4$.  This sharpens
-  the high-noise converse but does not determine the capacity below that
-  threshold \sourcecite{ref:p1-kondra-et-al}{KBK+26}.
+  \item For depolarizing noise, let $p_X=p_Y=p_Z=r$, so the total error
+  probability is $3r$.  Dave Goel establishes positive capacity for
+  $r\leq 0.22139222/3\approx0.07379741$ using a quadratic witness on
+  three channel uses \sourcecite{ref:p1-goel}{Goe26}.  Ahmed et al. use a
+  Gaussian limit to prove positivity for $r<(2-\sqrt{2})/8\approx0.07322330$
+  \sourcecite{ref:p1-ahmed-et-al}{ABL+26}.
+
+  \item Kondra et al. proved an exponential strong-converse bound for qubit
+  Pauli channels with full support \sourcecite{ref:p1-kondra-et-al}{KBK+26}.
+  For the depolarizing channel, their bound
+  $\mathcal Q(\Lambda_{\mathbf p})\leq\max\{1-12r,0\}$ vanishes at the
+  antidegradability threshold $r=1/12$.
 \end{itemize}
 
 \subsection*{References}
@@ -153,23 +131,23 @@ Smolin, which together leave the general Pauli-channel capacity undetermined
   (1998). \href{https://doi.org/10.1103/PhysRevA.57.830}{doi:10.1103/PhysRevA.57.830};
   \href{https://arxiv.org/abs/quant-ph/9706061}{arXiv:quant-ph/9706061}.
 
-  \item[\textup{[AKL+26]}]\label{ref:p1-agarwal-et-al}
-  A. Agarwal, A. R. Kalra, S. Lee, D. Leung, L. Schaeffer, P. Sinha, and
-  G. Smith, ``Enhanced Quantum Capacity Thresholds from Symmetry,'' arXiv
-  preprint (2026).
-  \href{https://arxiv.org/abs/2605.09138}{arXiv:2605.09138}.
-
-  \item[\textup{[KG26]}]\label{ref:p1-krohn-grimberghe}
-  A. Krohn-Grimberghe,
-  ``A Certified Lower Bound on the Quantum-Capacity Threshold of the
-  Depolarizing Channel,'' arXiv preprint (2026).
-  \href{https://arxiv.org/abs/2608.15870}{arXiv:2608.15870v2}.
-
   \item[\textup{[ZMFW25]}]\label{ref:p1-zhu-mao-fang-wang}
   C. Zhu, H. Mao, K. Fang, and X. Wang,
   ``Geometric Optimization for Quantum Communication,'' arXiv preprint
   (2025).
   \href{https://arxiv.org/abs/2509.15106v1}{arXiv:2509.15106}.
+
+  \item[\textup{[Goe26]}]\label{ref:p1-goel}
+  D. Goel, ``A Universal Quadratic Criterion and Three-Use Witness
+  Prove Positive Depolarizing Capacity and Dimension-Free Distillation,''
+  preprint (2026), Sections~6.5--6.6.  Hexagon:2612.01781v2.
+  \href{https://hexagonmath.org/2612.01781v2}{Hexagon}.
+
+  \item[\textup{[ABL+26]}]\label{ref:p1-ahmed-et-al}
+  R. G. Ahmed, S. Bhalerao, S. Lee, F. Leditzky, D. Leung,
+  L. Schaeffer, and G. Smith, ``Quantum capacity of qubit channels
+  in Gaussian-land,'' arXiv preprint (2026), Table~1.
+  \href{https://arxiv.org/abs/2612.35474v1}{arXiv:2612.35474v1}.
 
   \item[\textup{[KBK+26]}]\label{ref:p1-kondra-et-al}
   T. V. Kondra, R. Brinster, H. Kampermann, D. Bru{\ss}, and N. Wyderka,
